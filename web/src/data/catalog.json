@@ -1,19 +1,19 @@
 {
-  "countedAt": "2026-11-28T13:37:35.390Z",
+  "countedAt": "2026-11-29T13:47:52.472Z",
   "totals": {
     "listings": {
-      "count": 314639,
+      "count": 314646,
       "atLeast": true
     },
     "free": {
-      "count": 312564,
+      "count": 312571,
       "atLeast": true
     },
     "cc0": {
       "count": 5511
     },
     "directDownload": {
-      "count": 308919,
+      "count": 308926,
       "atLeast": true
     },
     "addedLast30Days": 2,
@@ -28,10 +28,10 @@
       "count": 3906
     },
     "fx": {
-      "count": 13796
+      "count": 13797
     },
     "vocals": {
-      "count": 6148
+      "count": 6149
     },
     "other": {
       "count": 12896
@@ -67,7 +67,7 @@
   "byLicense": {
     "LicenseRef-BBC-RemArc": 33066,
     "CC0-1.0": 5511,
-    "Other (a cappellas)": 4492,
+    "Other (a cappellas)": 4493,
     "LicenseRef-Unknown": 4341,
     "LicenseRef-Free-Wave-Samples-licence": 2357,
     "CC BY / BY-SA / CC0 (a cappellas)": 1516,
@@ -116,12 +116,12 @@
       "homepage": "https://commons.wikimedia.org",
       "pricing": "free",
       "supportsDownload": true,
-      "total": 220363,
-      "free": 220363,
+      "total": 220366,
+      "free": 220366,
       "byCategory": {},
       "unit": "samples",
       "method": "MediaWiki search API: total hits in the File namespace for audio files, excluding MIDI, pronunciations and Lingua Libre recordings (still includes music and speech)",
-      "countedAt": "2026-11-28T13:37:35.390Z"
+      "countedAt": "2026-11-29T13:47:52.472Z"
     },
     {
       "id": "bbc",
@@ -167,7 +167,7 @@
       },
       "unit": "samples",
       "method": "BBC RemArc search API: total of an empty search; categories from /api/sfx/cached/categoryaggregations (mapped to ours)",
-      "countedAt": "2026-11-28T13:37:35.390Z"
+      "countedAt": "2026-11-29T13:47:52.472Z"
     },
     {
       "id": "ccmixter",
@@ -175,22 +175,22 @@
       "homepage": "https://ccmixter.org",
       "pricing": "free",
       "supportsDownload": true,
-      "total": 22011,
-      "free": 22011,
+      "total": 22014,
+      "free": 22014,
       "byCategory": {
-        "vocals": 6008
+        "vocals": 6009
       },
       "byLicense": {
         "CC BY / BY-SA / CC0 (a cappellas)": 1516,
-        "Other (a cappellas)": 4492
+        "Other (a cappellas)": 4493
       },
       "categories": {
-        "acappella": 6008,
-        "sample": 16003
+        "acappella": 6009,
+        "sample": 16005
       },
       "unit": "samples",
       "method": "ccMixter Query API f=count for tags=acappella and tags=sample (may overlap), and acappella with lic=open",
-      "countedAt": "2026-11-28T13:37:35.390Z"
+      "countedAt": "2026-11-29T13:47:52.472Z"
     },
     {
       "id": "opengameart",
@@ -209,7 +209,7 @@
         "Music": 10237
       },
       "method": "Result counts of the Sound Effect and Music listings (\"Displaying 1 - 24 of N\"), 10 s apart",
-      "countedAt": "2026-11-28T13:37:35.390Z"
+      "countedAt": "2026-11-29T13:47:52.472Z"
     },
     {
       "id": "orangefreesounds",
@@ -217,12 +217,12 @@
       "homepage": "https://orangefreesounds.com",
       "pricing": "free",
       "supportsDownload": true,
-      "total": 8295,
-      "free": 8295,
+      "total": 8296,
+      "free": 8296,
       "byCategory": {
         "drums": 269,
         "synth": 293,
-        "fx": 6446,
+        "fx": 6447,
         "other": 1224
       },
       "categories": {
@@ -231,11 +231,11 @@
         "Loops": 563,
         "Music": 1224,
         "News": 1,
-        "Sound Effects": 6446
+        "Sound Effects": 6447
       },
       "unit": "samples",
       "method": "X-WP-Total of the posts (minus paid packs and collections); categories from the WordPress category counts",
-      "countedAt": "2026-11-28T13:37:35.390Z"
+      "countedAt": "2026-11-29T13:47:52.472Z"
     },
     {
       "id": "strudel",
@@ -285,7 +285,7 @@
       },
       "unit": "samples",
       "method": "Every file in 8 allow-listed Strudel manifests",
-      "countedAt": "2026-11-28T13:37:35.390Z"
+      "countedAt": "2026-11-29T13:47:52.472Z"
     },
     {
       "id": "bigsoundbank",
@@ -299,7 +299,7 @@
       "byCategory": {},
       "unit": "samples",
       "method": "Result count of the site's search with an empty query (every sound)",
-      "countedAt": "2026-11-28T13:37:35.390Z"
+      "countedAt": "2026-11-29T13:47:52.472Z"
     },
     {
       "id": "internetarchive",
@@ -312,7 +312,7 @@
       "byCategory": {},
       "unit": "packs",
       "method": "advancedsearch.php numFound for audio items tagged as samples/SFX/loops with a CC0, PD, CC BY or CC BY-SA licenseurl, commercial publishers excluded",
-      "countedAt": "2026-11-28T13:37:35.390Z"
+      "countedAt": "2026-11-29T13:47:52.472Z"
     },
     {
       "id": "freewavesamples",
@@ -347,7 +347,7 @@
       },
       "unit": "samples",
       "method": "Sum of \"N samples of this type\" on the ten top-level /sample-type/ pages",
-      "countedAt": "2026-11-28T13:37:35.390Z"
+      "countedAt": "2026-11-29T13:47:52.472Z"
     },
     {
       "id": "blackoctopus",
@@ -361,7 +361,7 @@
       "byCategory": {},
       "unit": "packs",
       "method": "X-WP-Total of the WooCommerce Store API products, minus the Software and Hardware categories; free = the Free category",
-      "countedAt": "2026-11-28T13:37:35.390Z"
+      "countedAt": "2026-11-29T13:47:52.472Z"
     },
     {
       "id": "soundbible",
@@ -375,7 +375,7 @@
       "byCategory": {},
       "unit": "samples",
       "method": "Sound pages in soundbible.com/sitemap.xml (not kept current, so a lower bound)",
-      "countedAt": "2026-11-28T13:37:35.390Z"
+      "countedAt": "2026-11-29T13:47:52.472Z"
     },
     {
       "id": "ghosthack",
@@ -388,7 +388,11 @@
       "byCategory": {},
       "unit": "packs",
       "method": "Top-level product pages in ghosthack.de's sitemap (includes a few plugins and bundles)",
-      "countedAt": "2026-11-28T13:37:35.390Z"
+      "countedAt": "2026-11-28T13:37:35.390Z",
+      "stale": {
+        "since": "2026-11-28T13:37:35.390Z",
+        "error": "HTTP 503 for https://www.ghosthack.de/sitemap.xml"
+      }
     },
     {
       "id": "sampleradar",
@@ -427,7 +431,7 @@
       },
       "unit": "packs",
       "method": "Every listing in the source's catalogue",
-      "countedAt": "2026-11-28T13:37:35.390Z"
+      "countedAt": "2026-11-29T13:47:52.472Z"
     },
     {
       "id": "freepacks",
@@ -468,7 +472,7 @@
       "unit": "packs",
       "addedLast30Days": 2,
       "method": "Items in the free-pack feeds (99Sounds free sounds, BPB's latest free soundware posts, Reverb Machine's free products)",
-      "countedAt": "2026-11-28T13:37:35.390Z"
+      "countedAt": "2026-11-29T13:47:52.472Z"
     },
     {
       "id": "curated",
@@ -524,7 +528,7 @@
       },
       "unit": "packs",
       "method": "Every listing in the source's catalogue",
-      "countedAt": "2026-11-28T13:37:35.390Z"
+      "countedAt": "2026-11-29T13:47:52.472Z"
     },
     {
       "id": "zenodo",
@@ -558,7 +562,7 @@
       "unit": "packs",
       "addedLast30Days": 0,
       "method": "Every listing in the source's catalogue",
-      "countedAt": "2026-11-28T13:37:35.390Z"
+      "countedAt": "2026-11-29T13:47:52.472Z"
     },
     {
       "id": "kenney",
@@ -584,7 +588,7 @@
       },
       "unit": "packs",
       "method": "Every listing in the source's catalogue",
-      "countedAt": "2026-11-28T13:37:35.390Z"
+      "countedAt": "2026-11-29T13:47:52.472Z"
     }
   ],
   "linked": [
