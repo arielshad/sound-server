@@ -6,7 +6,7 @@
       "ambience"
     ]
   },
-  "updatedAt": "2026-11-18T13:28:36.726Z",
+  "updatedAt": "2026-11-30T16:14:06.532Z",
   "samples": [
     {
       "id": "soundbible:1266-City-Ambiance",
@@ -607,28 +607,6 @@
       "durationSec": 64.733
     },
     {
-      "id": "orangefreesounds:56252",
-      "provider": "orangefreesounds",
-      "title": "City Tram Passing By Doppler Effect Sound",
-      "category": "ambience",
-      "url": "https://orangefreesounds.com/city-tram-passing-by-doppler-effect-sound/",
-      "previewUrl": "https://orangefreesounds.com/wp-content/uploads/2026/04/City-tram-passing-by-doppler-effect-sound.mp3",
-      "downloadable": true,
-      "author": "Alexander",
-      "license": {
-        "id": "CC-BY-NC-4.0",
-        "name": "CC BY-NC 4.0",
-        "url": "https://creativecommons.org/licenses/by-nc/4.0/",
-        "verdict": "no",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "mp3"
-      ],
-      "durationSec": 9
-    },
-    {
       "id": "wikimediacommons:Hy-Վատիկան_(Vatican_City).ogg",
       "provider": "wikimediacommons",
       "title": "Hy-Վատիկան (Vatican City)",
@@ -806,6 +784,28 @@
         "mp3"
       ],
       "durationSec": 29.008
+    },
+    {
+      "id": "orangefreesounds:61054",
+      "provider": "orangefreesounds",
+      "title": "Horse Hooves Clopping Along A City Street Sound Effect",
+      "category": "ambience",
+      "url": "https://orangefreesounds.com/horse-hooves-clopping-along-a-city-street-sound-effect/",
+      "previewUrl": "https://orangefreesounds.com/wp-content/uploads/2026/11/Horse-hooves-clopping-along-a-city-street-sound-effect.mp3",
+      "downloadable": true,
+      "author": "Alexander",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "mp3"
+      ],
+      "durationSec": 11
     }
   ]
 }

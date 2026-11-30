@@ -6,31 +6,8 @@
       "fx.transition"
     ]
   },
-  "updatedAt": "2026-11-28T13:40:31.303Z",
+  "updatedAt": "2026-11-30T16:16:21.441Z",
   "samples": [
-    {
-      "id": "wikimediacommons:Sheffield_Indymedia_-_2011-07-09_Transition_Network_Conference_2011_-ttcon2011_-_5_Transition_and_Activism.vorb.oga",
-      "provider": "wikimediacommons",
-      "title": "Sheffield Indymedia - 2011-07-09 Transition Network Conference 2011 -ttcon2011 - 5 Transition and Activism.vorb",
-      "category": "fx.transition",
-      "url": "https://commons.wikimedia.org/wiki/File:Sheffield_Indymedia_-_2011-07-09_Transition_Network_Conference_2011_-ttcon2011_-_5_Transition_and_Activism.vorb.oga",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a4/Sheffield_Indymedia_-_2011-07-09_Transition_Network_Conference_2011_-ttcon2011_-_5_Transition_and_Activism.vorb.oga/Sheffield_Indymedia_-_2011-07-09_Transition_Network_Conference_2011_-ttcon2011_-_5_Transition_and_Activism.vorb.oga.mp3",
-      "downloadable": true,
-      "author": "Sheffield Indymedia",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 4310.988
-    },
     {
       "id": "orangefreesounds:58903",
       "provider": "orangefreesounds",
@@ -72,29 +49,6 @@
       "free": true
     },
     {
-      "id": "wikimediacommons:Sheffield_Indymedia_-_2011-07-09_Transition_Network_Conference_2011_-ttcon2011_-_6_Leadership_in_the_Transition_Movement.vorb.oga",
-      "provider": "wikimediacommons",
-      "title": "Sheffield Indymedia - 2011-07-09 Transition Network Conference 2011 -ttcon2011 - 6 Leadership in the Transition Movement.vorb",
-      "category": "fx.transition",
-      "url": "https://commons.wikimedia.org/wiki/File:Sheffield_Indymedia_-_2011-07-09_Transition_Network_Conference_2011_-ttcon2011_-_6_Leadership_in_the_Transition_Movement.vorb.oga",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/ff/Sheffield_Indymedia_-_2011-07-09_Transition_Network_Conference_2011_-ttcon2011_-_6_Leadership_in_the_Transition_Movement.vorb.oga/Sheffield_Indymedia_-_2011-07-09_Transition_Network_Conference_2011_-ttcon2011_-_6_Leadership_in_the_Transition_Movement.vorb.oga.mp3",
-      "downloadable": true,
-      "author": "Sheffield Indymedia",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 5100.513
-    },
-    {
       "id": "orangefreesounds:58657",
       "provider": "orangefreesounds",
       "title": "Deep Distant Roar With Rumbling Transition Sound Effect",
@@ -118,29 +72,6 @@
       "durationSec": 4
     },
     {
-      "id": "wikimediacommons:Sheffield_Indymedia_-_2010-06-12_Transition_Network_Conference_2010_-_1_Opening_Session.vorb.oga",
-      "provider": "wikimediacommons",
-      "title": "Sheffield Indymedia - 2010-06-12 Transition Network Conference 2010 - 1 Opening Session.vorb",
-      "category": "fx.transition",
-      "url": "https://commons.wikimedia.org/wiki/File:Sheffield_Indymedia_-_2010-06-12_Transition_Network_Conference_2010_-_1_Opening_Session.vorb.oga",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d5/Sheffield_Indymedia_-_2010-06-12_Transition_Network_Conference_2010_-_1_Opening_Session.vorb.oga/Sheffield_Indymedia_-_2010-06-12_Transition_Network_Conference_2010_-_1_Opening_Session.vorb.oga.mp3",
-      "downloadable": true,
-      "author": "Sheffield Indymedia",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 1760.653
-    },
-    {
       "id": "strudel:dirt-samples/ul/9",
       "provider": "strudel",
       "title": "Dirt-Samples · ul · 9",
@@ -157,29 +88,6 @@
       "formats": [
         "wav"
       ]
-    },
-    {
-      "id": "wikimediacommons:Sheffield_Indymedia_-_2011-07-09_Transition_Network_Conference_2011_-ttcon2011_-_7_Wild.vorb.oga",
-      "provider": "wikimediacommons",
-      "title": "Sheffield Indymedia - 2011-07-09 Transition Network Conference 2011 -ttcon2011 - 7 Wild.vorb",
-      "category": "fx.transition",
-      "url": "https://commons.wikimedia.org/wiki/File:Sheffield_Indymedia_-_2011-07-09_Transition_Network_Conference_2011_-ttcon2011_-_7_Wild.vorb.oga",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/12/Sheffield_Indymedia_-_2011-07-09_Transition_Network_Conference_2011_-ttcon2011_-_7_Wild.vorb.oga/Sheffield_Indymedia_-_2011-07-09_Transition_Network_Conference_2011_-ttcon2011_-_7_Wild.vorb.oga.mp3",
-      "downloadable": true,
-      "author": "Sheffield Indymedia",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 3157.368
     },
     {
       "id": "orangefreesounds:58883",
@@ -228,52 +136,6 @@
       "durationSec": 8
     },
     {
-      "id": "wikimediacommons:Sheffield_Indymedia_-_2010-06-13_Transition_as_a_Pattern_Language_-_Rob_Hopkins.vorb.oga",
-      "provider": "wikimediacommons",
-      "title": "Sheffield Indymedia - 2010-06-13 Transition as a Pattern Language - Rob Hopkins.vorb",
-      "category": "fx.transition",
-      "url": "https://commons.wikimedia.org/wiki/File:Sheffield_Indymedia_-_2010-06-13_Transition_as_a_Pattern_Language_-_Rob_Hopkins.vorb.oga",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/cc/Sheffield_Indymedia_-_2010-06-13_Transition_as_a_Pattern_Language_-_Rob_Hopkins.vorb.oga/Sheffield_Indymedia_-_2010-06-13_Transition_as_a_Pattern_Language_-_Rob_Hopkins.vorb.oga.mp3",
-      "downloadable": true,
-      "author": "Sheffield Indymedia",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 2983.549
-    },
-    {
-      "id": "wikimediacommons:Sheffield_Indymedia_-_2010-06-13_What_is_the_future_context_for_Transition_-_Sophy_Banks.vorb.oga",
-      "provider": "wikimediacommons",
-      "title": "Sheffield Indymedia - 2010-06-13 What is the future context for Transition - Sophy Banks.vorb",
-      "category": "fx.transition",
-      "url": "https://commons.wikimedia.org/wiki/File:Sheffield_Indymedia_-_2010-06-13_What_is_the_future_context_for_Transition_-_Sophy_Banks.vorb.oga",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b0/Sheffield_Indymedia_-_2010-06-13_What_is_the_future_context_for_Transition_-_Sophy_Banks.vorb.oga/Sheffield_Indymedia_-_2010-06-13_What_is_the_future_context_for_Transition_-_Sophy_Banks.vorb.oga.mp3",
-      "downloadable": true,
-      "author": "Sheffield Indymedia",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 1922.691
-    },
-    {
       "id": "orangefreesounds:58192",
       "provider": "orangefreesounds",
       "title": "Crispy Rainstick Transition Sound Effect",
@@ -295,29 +157,6 @@
         "mp3"
       ],
       "durationSec": 4
-    },
-    {
-      "id": "wikimediacommons:Sheffield_Indymedia_-_2011-07-09_Transition_Network_Conference_2011_-ttcon2011_-_4_Scaling_Up.vorb.oga",
-      "provider": "wikimediacommons",
-      "title": "Sheffield Indymedia - 2011-07-09 Transition Network Conference 2011 -ttcon2011 - 4 Scaling Up.vorb",
-      "category": "fx.transition",
-      "url": "https://commons.wikimedia.org/wiki/File:Sheffield_Indymedia_-_2011-07-09_Transition_Network_Conference_2011_-ttcon2011_-_4_Scaling_Up.vorb.oga",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f2/Sheffield_Indymedia_-_2011-07-09_Transition_Network_Conference_2011_-ttcon2011_-_4_Scaling_Up.vorb.oga/Sheffield_Indymedia_-_2011-07-09_Transition_Network_Conference_2011_-ttcon2011_-_4_Scaling_Up.vorb.oga.mp3",
-      "downloadable": true,
-      "author": "Sheffield Indymedia",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 4229.46
     },
     {
       "id": "orangefreesounds:58010",
@@ -343,29 +182,6 @@
       "durationSec": 8
     },
     {
-      "id": "wikimediacommons:Sheffield_Indymedia_-_2010-06-12_Transition_Network_Conference_2010_-_2_Open_Space_Introduction.vorb.oga",
-      "provider": "wikimediacommons",
-      "title": "Sheffield Indymedia - 2010-06-12 Transition Network Conference 2010 - 2 Open Space Introduction.vorb",
-      "category": "fx.transition",
-      "url": "https://commons.wikimedia.org/wiki/File:Sheffield_Indymedia_-_2010-06-12_Transition_Network_Conference_2010_-_2_Open_Space_Introduction.vorb.oga",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/64/Sheffield_Indymedia_-_2010-06-12_Transition_Network_Conference_2010_-_2_Open_Space_Introduction.vorb.oga/Sheffield_Indymedia_-_2010-06-12_Transition_Network_Conference_2010_-_2_Open_Space_Introduction.vorb.oga.mp3",
-      "downloadable": true,
-      "author": "Sheffield Indymedia",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 1867.912
-    },
-    {
       "id": "orangefreesounds:58422",
       "provider": "orangefreesounds",
       "title": "Heavy Stone Swoosh Transition Sound Effect",
@@ -387,29 +203,6 @@
         "mp3"
       ],
       "durationSec": 3
-    },
-    {
-      "id": "wikimediacommons:Sheffield_Indymedia_-_2011-07-09_Transition_Network_Conference_2011_-ttcon2011_-_1_Opening,_Mappings,_Sharing_news.vorb.oga",
-      "provider": "wikimediacommons",
-      "title": "Sheffield Indymedia - 2011-07-09 Transition Network Conference 2011 -ttcon2011 - 1 Opening, Mappings, Sharing news.vorb",
-      "category": "fx.transition",
-      "url": "https://commons.wikimedia.org/wiki/File:Sheffield_Indymedia_-_2011-07-09_Transition_Network_Conference_2011_-ttcon2011_-_1_Opening,_Mappings,_Sharing_news.vorb.oga",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d3/Sheffield_Indymedia_-_2011-07-09_Transition_Network_Conference_2011_-ttcon2011_-_1_Opening%2C_Mappings%2C_Sharing_news.vorb.oga/Sheffield_Indymedia_-_2011-07-09_Transition_Network_Conference_2011_-ttcon2011_-_1_Opening%2C_Mappings%2C_Sharing_news.vorb.oga.mp3",
-      "downloadable": true,
-      "author": "Sheffield Indymedia",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 3214.733
     },
     {
       "id": "orangefreesounds:58291",
@@ -435,52 +228,6 @@
       "durationSec": 7
     },
     {
-      "id": "wikimediacommons:Sheffield_Indymedia_-_2011-07-09_Transition_Network_Conference_2011_-ttcon2011_-_3_Update_on_Local_Currencies.vorb.oga",
-      "provider": "wikimediacommons",
-      "title": "Sheffield Indymedia - 2011-07-09 Transition Network Conference 2011 -ttcon2011 - 3 Update on Local Currencies.vorb",
-      "category": "fx.transition",
-      "url": "https://commons.wikimedia.org/wiki/File:Sheffield_Indymedia_-_2011-07-09_Transition_Network_Conference_2011_-ttcon2011_-_3_Update_on_Local_Currencies.vorb.oga",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/ca/Sheffield_Indymedia_-_2011-07-09_Transition_Network_Conference_2011_-ttcon2011_-_3_Update_on_Local_Currencies.vorb.oga/Sheffield_Indymedia_-_2011-07-09_Transition_Network_Conference_2011_-ttcon2011_-_3_Update_on_Local_Currencies.vorb.oga.mp3",
-      "downloadable": true,
-      "author": "Sheffield Indymedia",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 5641.665
-    },
-    {
-      "id": "wikimediacommons:Sheffield_Indymedia_-_2011-07-09_Transition_Network_Conference_2011_-ttcon2011_-_9_A_conversation_about_the_-Spanish_Revolution.vorb.oga",
-      "provider": "wikimediacommons",
-      "title": "Sheffield Indymedia - 2011-07-09 Transition Network Conference 2011 -ttcon2011 - 9 A conversation about the -Spanish Revolution.vorb",
-      "category": "fx.transition",
-      "url": "https://commons.wikimedia.org/wiki/File:Sheffield_Indymedia_-_2011-07-09_Transition_Network_Conference_2011_-ttcon2011_-_9_A_conversation_about_the_-Spanish_Revolution.vorb.oga",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/3f/Sheffield_Indymedia_-_2011-07-09_Transition_Network_Conference_2011_-ttcon2011_-_9_A_conversation_about_the_-Spanish_Revolution.vorb.oga/Sheffield_Indymedia_-_2011-07-09_Transition_Network_Conference_2011_-ttcon2011_-_9_A_conversation_about_the_-Spanish_Revolution.vorb.oga.mp3",
-      "downloadable": true,
-      "author": "Sheffield Indymedia",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 1943.458
-    },
-    {
       "id": "orangefreesounds:58233",
       "provider": "orangefreesounds",
       "title": "Eerie Dark Ambient Horror Transition Sound Effect",
@@ -502,75 +249,6 @@
         "mp3"
       ],
       "durationSec": 8
-    },
-    {
-      "id": "wikimediacommons:John_McCain_speaks_on_the_2016_Presidential_Transition.ogg",
-      "provider": "wikimediacommons",
-      "title": "John McCain speaks on the 2016 Presidential Transition",
-      "category": "fx.transition",
-      "url": "https://commons.wikimedia.org/wiki/File:John_McCain_speaks_on_the_2016_Presidential_Transition.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/20/John_McCain_speaks_on_the_2016_Presidential_Transition.ogg/John_McCain_speaks_on_the_2016_Presidential_Transition.ogg.mp3",
-      "downloadable": true,
-      "author": "C-Span",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 362.218
-    },
-    {
-      "id": "wikimediacommons:Sheffield_Indymedia_-_2011-07-09_Transition_Network_Conference_2011_-ttcon2011_-_2_Introducing_the_Ingredients_of_Transition_and_Transition_as_Cookery.vorb.oga",
-      "provider": "wikimediacommons",
-      "title": "Sheffield Indymedia - 2011-07-09 Transition Network Conference 2011 -ttcon2011 - 2 Introducing the Ingredients of Transition and Transition as Cookery.vorb",
-      "category": "fx.transition",
-      "url": "https://commons.wikimedia.org/wiki/File:Sheffield_Indymedia_-_2011-07-09_Transition_Network_Conference_2011_-ttcon2011_-_2_Introducing_the_Ingredients_of_Transition_and_Transition_as_Cookery.vorb.oga",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/5c/Sheffield_Indymedia_-_2011-07-09_Transition_Network_Conference_2011_-ttcon2011_-_2_Introducing_the_Ingredients_of_Transition_and_Transition_as_Cookery.vorb.oga/Sheffield_Indymedia_-_2011-07-09_Transition_Network_Conference_2011_-ttcon2011_-_2_Introducing_the_Ingredients_of_Transition_and_Transition_as_Cookery.vorb.oga.mp3",
-      "downloadable": true,
-      "author": "Sheffield Indymedia",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 3237.721
-    },
-    {
-      "id": "wikimediacommons:Sheffield_Indymedia_-_2009-11-06_Transition_North_Conference_-_2_Transition_North_closing_plenary_session.vorb.oga",
-      "provider": "wikimediacommons",
-      "title": "Sheffield Indymedia - 2009-11-06 Transition North Conference - 2 Transition North closing plenary session.vorb",
-      "category": "fx.transition",
-      "url": "https://commons.wikimedia.org/wiki/File:Sheffield_Indymedia_-_2009-11-06_Transition_North_Conference_-_2_Transition_North_closing_plenary_session.vorb.oga",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d3/Sheffield_Indymedia_-_2009-11-06_Transition_North_Conference_-_2_Transition_North_closing_plenary_session.vorb.oga/Sheffield_Indymedia_-_2009-11-06_Transition_North_Conference_-_2_Transition_North_closing_plenary_session.vorb.oga.mp3",
-      "downloadable": true,
-      "author": "Sheffield Indymedia",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 2817.358
     },
     {
       "id": "openverse:6a568562-42d6-43eb-93f2-9c662dbc9e52",
@@ -828,6 +506,242 @@
         "mp3"
       ],
       "durationSec": 6
+    },
+    {
+      "id": "ghosthack:cinematic-essentials-transitions",
+      "provider": "ghosthack",
+      "title": "Cinematic Essentials - Transitions",
+      "category": "fx.transition",
+      "url": "https://www.ghosthack.de/cinematic-essentials-transitions",
+      "previewUrl": "https://www.ghosthack.de/media/05/86/8c/1666953101/cinematic-essentials-transitions_demo0.mp3",
+      "downloadable": false,
+      "form": "pack",
+      "thumbnailUrl": "https://www.ghosthack.de/media/08/d0/67/1687278336/Cinematic_Essentials_-_TransitionsProduct3.jpg",
+      "author": "Ghosthack",
+      "license": {
+        "id": "LicenseRef-Ghosthack-licence",
+        "name": "Ghosthack licence",
+        "url": "https://www.ghosthack.de/Information/General-Terms-Conditions/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": false,
+      "formats": [
+        "wav"
+      ]
+    },
+    {
+      "id": "orangefreesounds:59709",
+      "provider": "orangefreesounds",
+      "title": "Cinematic Sci-Fi Riser Transition Sound Effect",
+      "category": "fx.transition",
+      "url": "https://orangefreesounds.com/cinematic-sci-fi-riser-transition-sound-effect/",
+      "previewUrl": "https://orangefreesounds.com/wp-content/uploads/2026/10/Cinematic-sci-fi-riser-transition-sound-effect.mp3",
+      "downloadable": true,
+      "form": "one-shot",
+      "author": "Alexander",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "mp3"
+      ],
+      "durationSec": 5
+    },
+    {
+      "id": "openverse:220845ad-c820-44a3-b4e6-296ba68c21f0",
+      "provider": "openverse",
+      "title": "Electrical Transition",
+      "category": "fx.transition",
+      "url": "https://freesound.org/people/qubodup/sounds/211639",
+      "previewUrl": "https://cdn.freesound.org/previews/211/211639_71257-hq.mp3",
+      "downloadable": true,
+      "form": "one-shot",
+      "author": "qubodup",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "flac"
+      ],
+      "durationSec": 4.173
+    },
+    {
+      "id": "openverse:93ece915-43a4-416c-b0a1-ad45863fab90",
+      "provider": "openverse",
+      "title": "Piano Transition [ 1 ]",
+      "category": "fx.transition",
+      "url": "https://freesound.org/people/NenadSimic/sounds/169087",
+      "previewUrl": "https://cdn.freesound.org/previews/169/169087_2514850-hq.mp3",
+      "downloadable": true,
+      "form": "one-shot",
+      "author": "NenadSimic",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 4.732
+    },
+    {
+      "id": "openverse:82f18240-d747-498c-bc22-5799b1217cc2",
+      "provider": "openverse",
+      "title": "Worrying Transition",
+      "category": "fx.transition",
+      "url": "https://freesound.org/people/qubodup/sounds/188964",
+      "previewUrl": "https://cdn.freesound.org/previews/188/188964_71257-hq.mp3",
+      "downloadable": true,
+      "form": "one-shot",
+      "author": "qubodup",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "flac"
+      ],
+      "durationSec": 10.24
+    },
+    {
+      "id": "openverse:b5e33047-56d6-415a-9b82-68d53fc44e2c",
+      "provider": "openverse",
+      "title": "cinematic transitions -12.aif",
+      "category": "fx.transition",
+      "url": "https://freesound.org/people/badvibezproductionz/sounds/178373",
+      "previewUrl": "https://cdn.freesound.org/previews/178/178373_980951-hq.mp3",
+      "downloadable": true,
+      "author": "badvibezproductionz",
+      "license": {
+        "id": "CC-BY-3.0",
+        "name": "CC BY 3.0",
+        "url": "https://creativecommons.org/licenses/by/3.0/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "aiff"
+      ],
+      "durationSec": 56
+    },
+    {
+      "id": "openverse:88091b22-a47c-430a-9656-12876475e51a",
+      "provider": "openverse",
+      "title": "cinematic transitions session02.aif",
+      "category": "fx.transition",
+      "url": "https://freesound.org/people/badvibezproductionz/sounds/178418",
+      "previewUrl": "https://cdn.freesound.org/previews/178/178418_980951-hq.mp3",
+      "downloadable": true,
+      "author": "badvibezproductionz",
+      "license": {
+        "id": "CC-BY-3.0",
+        "name": "CC BY 3.0",
+        "url": "https://creativecommons.org/licenses/by/3.0/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "aiff"
+      ],
+      "durationSec": 72
+    },
+    {
+      "id": "openverse:a56d4de8-63b9-4f8d-b625-87c3efc17c97",
+      "provider": "openverse",
+      "title": "Transition,pitch-shift,distortion,positive.wav",
+      "category": "fx.transition",
+      "url": "https://freesound.org/people/CJDeets/sounds/449643",
+      "previewUrl": "https://cdn.freesound.org/previews/449/449643_8074450-hq.mp3",
+      "downloadable": true,
+      "form": "one-shot",
+      "author": "CJDeets",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 11.355
+    },
+    {
+      "id": "openverse:4fa8b0ea-a459-4101-aec4-3ddb5e68b8ab",
+      "provider": "openverse",
+      "title": "Short Flashback Transition",
+      "category": "fx.transition",
+      "url": "https://freesound.org/people/SoshJam/sounds/582411",
+      "previewUrl": "https://cdn.freesound.org/previews/582/582411_6312896-hq.mp3",
+      "downloadable": true,
+      "form": "one-shot",
+      "author": "SoshJam",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 3.308
+    },
+    {
+      "id": "openverse:ba3840f8-4d7e-4a46-a135-15e370bc172d",
+      "provider": "openverse",
+      "title": "Glitch Transition",
+      "category": "fx.transition",
+      "url": "https://freesound.org/people/qubodup/sounds/221509",
+      "previewUrl": "https://cdn.freesound.org/previews/221/221509_71257-hq.mp3",
+      "downloadable": true,
+      "form": "one-shot",
+      "author": "qubodup",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "flac"
+      ],
+      "durationSec": 10.616
     }
   ]
 }

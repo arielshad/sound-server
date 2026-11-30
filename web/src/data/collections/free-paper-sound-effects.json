@@ -6,7 +6,7 @@
       "foley"
     ]
   },
-  "updatedAt": "2026-10-23T09:41:37.081Z",
+  "updatedAt": "2026-11-30T16:15:08.161Z",
   "samples": [
     {
       "id": "openverse:13c3b941-feb0-4e77-b7c7-3b3fb965b538",
@@ -30,29 +30,6 @@
         "wav"
       ],
       "durationSec": 3.142
-    },
-    {
-      "id": "wikimediacommons:Book_paper_pages_assorted.ogg",
-      "provider": "wikimediacommons",
-      "title": "Book paper pages assorted",
-      "category": "foley",
-      "url": "https://commons.wikimedia.org/wiki/File:Book_paper_pages_assorted.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/79/Book_paper_pages_assorted.ogg/Book_paper_pages_assorted.ogg.mp3",
-      "downloadable": true,
-      "author": "stephan",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 77.949
     },
     {
       "id": "soundbible:1930-Clean-Paper-Rip",
@@ -141,30 +118,6 @@
       "durationSec": 0.5
     },
     {
-      "id": "wikimediacommons:Paper_Radio_-_Introduction.opus",
-      "provider": "wikimediacommons",
-      "title": "Paper Radio - Introduction",
-      "category": "foley",
-      "url": "https://commons.wikimedia.org/wiki/File:Paper_Radio_-_Introduction.opus",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/41/Paper_Radio_-_Introduction.opus/Paper_Radio_-_Introduction.opus.mp3",
-      "downloadable": true,
-      "author": "Paper Radio",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "opus",
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 58.122
-    },
-    {
       "id": "soundbible:1925-Slow-Paper-Rip",
       "provider": "soundbible",
       "title": "Slow Paper Rip",
@@ -250,30 +203,6 @@
       "durationSec": 0.437
     },
     {
-      "id": "wikimediacommons:Paper_Radio_-_Typewriters.opus",
-      "provider": "wikimediacommons",
-      "title": "Paper Radio - Typewriters",
-      "category": "foley",
-      "url": "https://commons.wikimedia.org/wiki/File:Paper_Radio_-_Typewriters.opus",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/8c/Paper_Radio_-_Typewriters.opus/Paper_Radio_-_Typewriters.opus.mp3",
-      "downloadable": true,
-      "author": "Paper Radio",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "opus",
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 60.051
-    },
-    {
       "id": "soundbible:214-Tearing-Paper",
       "provider": "soundbible",
       "title": "Tearing Paper",
@@ -340,30 +269,6 @@
         "wav"
       ],
       "durationSec": 0.5
-    },
-    {
-      "id": "wikimediacommons:Paper_Radio_-_HOOT!.opus",
-      "provider": "wikimediacommons",
-      "title": "Paper Radio - HOOT!",
-      "category": "foley",
-      "url": "https://commons.wikimedia.org/wiki/File:Paper_Radio_-_HOOT!.opus",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/27/Paper_Radio_-_HOOT%21.opus/Paper_Radio_-_HOOT%21.opus.mp3",
-      "downloadable": true,
-      "author": "Paper Radio",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "opus",
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 59.789
     },
     {
       "id": "soundbible:1537-Stapling-Paper",
@@ -433,30 +338,6 @@
       "durationSec": 15.06
     },
     {
-      "id": "wikimediacommons:Paper_Radio_-_Opuntia.opus",
-      "provider": "wikimediacommons",
-      "title": "Paper Radio - Opuntia",
-      "category": "foley",
-      "url": "https://commons.wikimedia.org/wiki/File:Paper_Radio_-_Opuntia.opus",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/59/Paper_Radio_-_Opuntia.opus/Paper_Radio_-_Opuntia.opus.mp3",
-      "downloadable": true,
-      "author": "Paper Radio",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "opus",
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 60.421
-    },
-    {
       "id": "openverse:9f96d0d6-36b1-4f00-a931-a21c8ef39093",
       "provider": "openverse",
       "title": "Ripping Paper",
@@ -504,53 +385,6 @@
       "durationSec": 1
     },
     {
-      "id": "wikimediacommons:Hy-Դատարկ_թուղթ_(Blank_piece_of_paper).ogg",
-      "provider": "wikimediacommons",
-      "title": "Hy-Դատարկ թուղթ (Blank piece of paper)",
-      "category": "foley",
-      "url": "https://commons.wikimedia.org/wiki/File:Hy-%D4%B4%D5%A1%D5%BF%D5%A1%D6%80%D5%AF_%D5%A9%D5%B8%D6%82%D5%B2%D5%A9_(Blank_piece_of_paper).ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d0/Hy-%D4%B4%D5%A1%D5%BF%D5%A1%D6%80%D5%AF_%D5%A9%D5%B8%D6%82%D5%B2%D5%A9_%28Blank_piece_of_paper%29.ogg/Hy-%D4%B4%D5%A1%D5%BF%D5%A1%D6%80%D5%AF_%D5%A9%D5%B8%D6%82%D5%B2%D5%A9_%28Blank_piece_of_paper%29.ogg.mp3",
-      "downloadable": true,
-      "author": "Speaker: Lusine Hakobyan Authors of the article",
-      "license": {
-        "id": "CC-BY-SA-4.0",
-        "name": "CC BY-SA 4.0",
-        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "verdict": "restricted",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 312.701
-    },
-    {
-      "id": "wikimediacommons:Paper_Radio_-_NASWA.opus",
-      "provider": "wikimediacommons",
-      "title": "Paper Radio - NASWA",
-      "category": "foley",
-      "url": "https://commons.wikimedia.org/wiki/File:Paper_Radio_-_NASWA.opus",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/db/Paper_Radio_-_NASWA.opus/Paper_Radio_-_NASWA.opus.mp3",
-      "downloadable": true,
-      "author": "Paper Radio",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "opus",
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 78.707
-    },
-    {
       "id": "openverse:a3579360-d26d-4e99-9161-b76160eaacda",
       "provider": "openverse",
       "title": "Paper rip 1",
@@ -572,30 +406,6 @@
         "wav"
       ],
       "durationSec": 26.61
-    },
-    {
-      "id": "wikimediacommons:Paper_Radio_-_Organizational_Newsletters.opus",
-      "provider": "wikimediacommons",
-      "title": "Paper Radio - Organizational Newsletters",
-      "category": "foley",
-      "url": "https://commons.wikimedia.org/wiki/File:Paper_Radio_-_Organizational_Newsletters.opus",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e0/Paper_Radio_-_Organizational_Newsletters.opus/Paper_Radio_-_Organizational_Newsletters.opus.mp3",
-      "downloadable": true,
-      "author": "Paper Radio",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "opus",
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 59.507
     },
     {
       "id": "openverse:1671ffcd-5419-46f4-8455-0f1f422e22fc",
@@ -621,30 +431,6 @@
       "durationSec": 9.645
     },
     {
-      "id": "wikimediacommons:Paper_Radio_-_Half_Gifts.opus",
-      "provider": "wikimediacommons",
-      "title": "Paper Radio - Half Gifts",
-      "category": "foley",
-      "url": "https://commons.wikimedia.org/wiki/File:Paper_Radio_-_Half_Gifts.opus",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/44/Paper_Radio_-_Half_Gifts.opus/Paper_Radio_-_Half_Gifts.opus.mp3",
-      "downloadable": true,
-      "author": "Paper Radio",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "opus",
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 63.373
-    },
-    {
       "id": "openverse:182abb8c-4c45-4572-b569-2321068b6528",
       "provider": "openverse",
       "title": "En-uk-paper",
@@ -666,30 +452,6 @@
         "ogg"
       ],
       "durationSec": 1.25
-    },
-    {
-      "id": "wikimediacommons:Paper_Radio_-_Community_Zines.opus",
-      "provider": "wikimediacommons",
-      "title": "Paper Radio - Community Zines",
-      "category": "foley",
-      "url": "https://commons.wikimedia.org/wiki/File:Paper_Radio_-_Community_Zines.opus",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c9/Paper_Radio_-_Community_Zines.opus/Paper_Radio_-_Community_Zines.opus.mp3",
-      "downloadable": true,
-      "author": "Paper Radio",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "opus",
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 65.773
     },
     {
       "id": "openverse:7092906e-188e-4593-88b8-882b7e1fd4a1",
@@ -716,30 +478,6 @@
       "durationSec": 1.181
     },
     {
-      "id": "wikimediacommons:Paper_Radio_-_Node_Pajomo.opus",
-      "provider": "wikimediacommons",
-      "title": "Paper Radio - Node Pajomo",
-      "category": "foley",
-      "url": "https://commons.wikimedia.org/wiki/File:Paper_Radio_-_Node_Pajomo.opus",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/74/Paper_Radio_-_Node_Pajomo.opus/Paper_Radio_-_Node_Pajomo.opus.mp3",
-      "downloadable": true,
-      "author": "Paper Radio",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "opus",
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 59.974
-    },
-    {
       "id": "openverse:05745fd2-cbfe-4677-a67c-348712d7adc7",
       "provider": "openverse",
       "title": "paper slide.wav",
@@ -762,30 +500,6 @@
         "wav"
       ],
       "durationSec": 1.389
-    },
-    {
-      "id": "wikimediacommons:Paper_Radio_-_Snowy_Egret.opus",
-      "provider": "wikimediacommons",
-      "title": "Paper Radio - Snowy Egret",
-      "category": "foley",
-      "url": "https://commons.wikimedia.org/wiki/File:Paper_Radio_-_Snowy_Egret.opus",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/65/Paper_Radio_-_Snowy_Egret.opus/Paper_Radio_-_Snowy_Egret.opus.mp3",
-      "downloadable": true,
-      "author": "Paper Radio",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "opus",
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 64.052
     },
     {
       "id": "openverse:e6d40e6b-6b0b-4af9-93f5-47db1bdf8b5f",
@@ -811,28 +525,270 @@
       "durationSec": 87.964
     },
     {
-      "id": "wikimediacommons:Paper_Radio_-_The_Reluctant_Famulus.opus",
-      "provider": "wikimediacommons",
-      "title": "Paper Radio - The Reluctant Famulus",
+      "id": "bbc:07045125",
+      "provider": "bbc",
+      "title": "Sanding, paper folded then sheet of plywood.",
       "category": "foley",
-      "url": "https://commons.wikimedia.org/wiki/File:Paper_Radio_-_The_Reluctant_Famulus.opus",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/25/Paper_Radio_-_The_Reluctant_Famulus.opus/Paper_Radio_-_The_Reluctant_Famulus.opus.mp3",
+      "url": "https://sound-effects.bbcrewind.co.uk/search?q=07045125",
+      "previewUrl": "https://sound-effects-media.bbcrewind.co.uk/mp3/07045125.mp3",
       "downloadable": true,
-      "author": "Paper Radio",
       "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "id": "LicenseRef-BBC-RemArc",
+        "name": "BBC RemArc licence",
+        "url": "https://sound-effects.bbcrewind.co.uk/licensing",
+        "verdict": "no",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "durationSec": 92.04
+    },
+    {
+      "id": "bbc:07061074",
+      "provider": "bbc",
+      "title": "Paper disposal plant - bailing machine",
+      "category": "foley",
+      "url": "https://sound-effects.bbcrewind.co.uk/search?q=07061074",
+      "previewUrl": "https://sound-effects-media.bbcrewind.co.uk/mp3/07061074.mp3",
+      "downloadable": true,
+      "license": {
+        "id": "LicenseRef-BBC-RemArc",
+        "name": "BBC RemArc licence",
+        "url": "https://sound-effects.bbcrewind.co.uk/licensing",
+        "verdict": "no",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "durationSec": 243.733
+    },
+    {
+      "id": "bbc:07061072",
+      "provider": "bbc",
+      "title": "Conveyor belt being fed paper by tractor.",
+      "category": "foley",
+      "url": "https://sound-effects.bbcrewind.co.uk/search?q=07061072",
+      "previewUrl": "https://sound-effects-media.bbcrewind.co.uk/mp3/07061072.mp3",
+      "downloadable": true,
+      "license": {
+        "id": "LicenseRef-BBC-RemArc",
+        "name": "BBC RemArc licence",
+        "url": "https://sound-effects.bbcrewind.co.uk/licensing",
+        "verdict": "no",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "durationSec": 243.153
+    },
+    {
+      "id": "bbc:07032347",
+      "provider": "bbc",
+      "title": "Wharf, cargo of paper loaded into barges.",
+      "category": "foley",
+      "url": "https://sound-effects.bbcrewind.co.uk/search?q=07032347",
+      "previewUrl": "https://sound-effects-media.bbcrewind.co.uk/mp3/07032347.mp3",
+      "downloadable": true,
+      "license": {
+        "id": "LicenseRef-BBC-RemArc",
+        "name": "BBC RemArc licence",
+        "url": "https://sound-effects.bbcrewind.co.uk/licensing",
+        "verdict": "no",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "durationSec": 391.537
+    },
+    {
+      "id": "bbc:07033051",
+      "provider": "bbc",
+      "title": "Papermaking, hand sorting paper, rejecting imperfect sheets.",
+      "category": "foley",
+      "url": "https://sound-effects.bbcrewind.co.uk/search?q=07033051",
+      "previewUrl": "https://sound-effects-media.bbcrewind.co.uk/mp3/07033051.mp3",
+      "downloadable": true,
+      "license": {
+        "id": "LicenseRef-BBC-RemArc",
+        "name": "BBC RemArc licence",
+        "url": "https://sound-effects.bbcrewind.co.uk/licensing",
+        "verdict": "no",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "durationSec": 197.239
+    },
+    {
+      "id": "bbc:07045124",
+      "provider": "bbc",
+      "title": "Sanding, paper folded then small piece of wood.",
+      "category": "foley",
+      "url": "https://sound-effects.bbcrewind.co.uk/search?q=07045124",
+      "previewUrl": "https://sound-effects-media.bbcrewind.co.uk/mp3/07045124.mp3",
+      "downloadable": true,
+      "license": {
+        "id": "LicenseRef-BBC-RemArc",
+        "name": "BBC RemArc licence",
+        "url": "https://sound-effects.bbcrewind.co.uk/licensing",
+        "verdict": "no",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "durationSec": 47.147
+    },
+    {
+      "id": "bbc:07029100",
+      "provider": "bbc",
+      "title": "Electric Typewriter: Close Perspective, loading & unloading paper.",
+      "category": "foley",
+      "url": "https://sound-effects.bbcrewind.co.uk/search?q=07029100",
+      "previewUrl": "https://sound-effects-media.bbcrewind.co.uk/mp3/07029100.mp3",
+      "downloadable": true,
+      "license": {
+        "id": "LicenseRef-BBC-RemArc",
+        "name": "BBC RemArc licence",
+        "url": "https://sound-effects.bbcrewind.co.uk/licensing",
+        "verdict": "no",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "durationSec": 9.258
+    },
+    {
+      "id": "bbc:07054185",
+      "provider": "bbc",
+      "title": "Building coal fire using paper, kindling & bellows.",
+      "category": "foley",
+      "url": "https://sound-effects.bbcrewind.co.uk/search?q=07054185",
+      "previewUrl": "https://sound-effects-media.bbcrewind.co.uk/mp3/07054185.mp3",
+      "downloadable": true,
+      "license": {
+        "id": "LicenseRef-BBC-RemArc",
+        "name": "BBC RemArc licence",
+        "url": "https://sound-effects.bbcrewind.co.uk/licensing",
+        "verdict": "no",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "durationSec": 382.84
+    },
+    {
+      "id": "bbc:07061073",
+      "provider": "bbc",
+      "title": "General atmos - forklift, saw cutting paper & bailing machine in background",
+      "category": "foley",
+      "url": "https://sound-effects.bbcrewind.co.uk/search?q=07061073",
+      "previewUrl": "https://sound-effects-media.bbcrewind.co.uk/mp3/07061073.mp3",
+      "downloadable": true,
+      "license": {
+        "id": "LicenseRef-BBC-RemArc",
+        "name": "BBC RemArc licence",
+        "url": "https://sound-effects.bbcrewind.co.uk/licensing",
+        "verdict": "no",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "durationSec": 242.84
+    },
+    {
+      "id": "bbc:07044048",
+      "provider": "bbc",
+      "title": "Teleprinter Room atmosphere, with telex machines, tearing of paper, distant typewriters & telephones. (Recorded at The Times.)",
+      "category": "foley",
+      "url": "https://sound-effects.bbcrewind.co.uk/search?q=07044048",
+      "previewUrl": "https://sound-effects-media.bbcrewind.co.uk/mp3/07044048.mp3",
+      "downloadable": true,
+      "license": {
+        "id": "LicenseRef-BBC-RemArc",
+        "name": "BBC RemArc licence",
+        "url": "https://sound-effects.bbcrewind.co.uk/licensing",
+        "verdict": "no",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "durationSec": 123.293
+    },
+    {
+      "id": "openverse:00a674ce-e90f-4fe1-9b9f-e7544a88543c",
+      "provider": "openverse",
+      "title": "Sand on Paper, Dragged - Short",
+      "category": "foley",
+      "url": "https://freesound.org/people/crashoverride6/sounds/146407",
+      "previewUrl": "https://cdn.freesound.org/previews/146/146407_1274078-hq.mp3",
+      "downloadable": true,
+      "author": "crashoverride6",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
         "verdict": "yes",
         "attributionRequired": false
       },
       "free": true,
       "formats": [
-        "opus",
         "mp3",
-        "ogg"
+        "wav"
       ],
-      "durationSec": 61.989
+      "durationSec": 6.416
+    },
+    {
+      "id": "openverse:30d3f72b-0328-4eb4-96f9-472e9b0bb39c",
+      "provider": "openverse",
+      "title": "Papers Rustling",
+      "category": "foley",
+      "url": "https://freesound.org/people/f4ngy/sounds/240789",
+      "previewUrl": "https://cdn.freesound.org/previews/240/240789_4107740-hq.mp3",
+      "downloadable": true,
+      "author": "f4ngy",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 3.97
     }
   ]
 }

@@ -6,7 +6,7 @@
       "ambience"
     ]
   },
-  "updatedAt": "2026-10-24T09:09:21.236Z",
+  "updatedAt": "2026-11-30T16:14:33.347Z",
   "samples": [
     {
       "id": "wikimediacommons:Emmelie_de_Forest_ESC2013_presentation.ogg",
@@ -556,30 +556,6 @@
       "durationSec": 76
     },
     {
-      "id": "wikimediacommons:Red_capped-forest_warbler_call_(artisornis_metopias).wav",
-      "provider": "wikimediacommons",
-      "title": "Red capped-forest warbler call (artisornis metopias)",
-      "category": "ambience",
-      "url": "https://commons.wikimedia.org/wiki/File:Red_capped-forest_warbler_call_(artisornis_metopias).wav",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/8c/Red_capped-forest_warbler_call_%28artisornis_metopias%29.wav/Red_capped-forest_warbler_call_%28artisornis_metopias%29.wav.mp3",
-      "downloadable": true,
-      "author": "Mikael Bauer",
-      "license": {
-        "id": "CC-BY-SA-4.0",
-        "name": "CC BY-SA 4.0",
-        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "verdict": "restricted",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "wav",
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 21.518
-    },
-    {
       "id": "orangefreesounds:50782",
       "provider": "orangefreesounds",
       "title": "Thunderstorm In The Forest Sound Effect",
@@ -803,6 +779,29 @@
         "wav"
       ],
       "durationSec": 300.629
+    },
+    {
+      "id": "bbc:NHU9707899",
+      "provider": "bbc",
+      "title": "forest atmos w/ bats",
+      "category": "ambience",
+      "url": "https://sound-effects.bbcrewind.co.uk/search?q=NHU9707899",
+      "previewUrl": "https://sound-effects-media.bbcrewind.co.uk/mp3/NHU9707899.mp3",
+      "downloadable": true,
+      "author": "Mike Salisbury",
+      "license": {
+        "id": "LicenseRef-BBC-RemArc",
+        "name": "BBC RemArc licence",
+        "url": "https://sound-effects.bbcrewind.co.uk/licensing",
+        "verdict": "no",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "durationSec": 118.773
     }
   ]
 }
