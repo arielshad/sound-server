@@ -6,7 +6,7 @@
       "fx.noise"
     ]
   },
-  "updatedAt": "2026-11-17T13:54:58.228Z",
+  "updatedAt": "2026-12-01T23:15:15.652Z",
   "samples": [
     {
       "id": "wikimediacommons:20220623_Noise_pollution._Tomaszów_Mazowiecki_(60,000_population_town),_residential_area.oga",
@@ -280,28 +280,6 @@
         "mp3"
       ],
       "durationSec": 5.503
-    },
-    {
-      "id": "orangefreesounds:55878",
-      "provider": "orangefreesounds",
-      "title": "Loud Street Sweeper Machine Sound Effect – Urban Cleaning Vehicle Noise",
-      "category": "fx.noise",
-      "url": "https://orangefreesounds.com/loud-street-sweeper-machine-sound-effect-urban-cleaning-vehicle-noise/",
-      "previewUrl": "https://orangefreesounds.com/wp-content/uploads/2026/03/Loud-street-sweeper-machine-sound-effect-urban-cleaning-vehicle-noise.mp3",
-      "downloadable": true,
-      "author": "Alexander",
-      "license": {
-        "id": "CC-BY-NC-4.0",
-        "name": "CC BY-NC 4.0",
-        "url": "https://creativecommons.org/licenses/by-nc/4.0/",
-        "verdict": "no",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "mp3"
-      ],
-      "durationSec": 62
     },
     {
       "id": "soundbible:484-Chewbacca-Wookie-Noise",
@@ -744,6 +722,30 @@
         "mp3"
       ],
       "durationSec": 34
+    },
+    {
+      "id": "openverse:fff5f7a6-e891-4c3a-8fd7-b76e2e9bd3cc",
+      "provider": "openverse",
+      "title": "LP Noise 1.wav",
+      "category": "fx.noise",
+      "url": "https://freesound.org/people/lonemonk/sounds/39711",
+      "previewUrl": "https://cdn.freesound.org/previews/39/39711_230160-hq.mp3",
+      "downloadable": true,
+      "form": "one-shot",
+      "author": "lonemonk",
+      "license": {
+        "id": "CC-BY-3.0",
+        "name": "CC BY 3.0",
+        "url": "https://creativecommons.org/licenses/by/3.0/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 9.634
     }
   ]
 }

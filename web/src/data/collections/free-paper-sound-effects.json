@@ -6,7 +6,7 @@
       "foley"
     ]
   },
-  "updatedAt": "2026-11-30T16:15:08.161Z",
+  "updatedAt": "2026-12-01T23:14:05.080Z",
   "samples": [
     {
       "id": "openverse:13c3b941-feb0-4e77-b7c7-3b3fb965b538",
@@ -789,6 +789,29 @@
         "wav"
       ],
       "durationSec": 3.97
+    },
+    {
+      "id": "wikimediacommons:Book_paper_pages_assorted.ogg",
+      "provider": "wikimediacommons",
+      "title": "Book paper pages assorted",
+      "category": "foley",
+      "url": "https://commons.wikimedia.org/wiki/File:Book_paper_pages_assorted.ogg",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/79/Book_paper_pages_assorted.ogg/Book_paper_pages_assorted.ogg.mp3",
+      "downloadable": true,
+      "author": "stephan",
+      "license": {
+        "id": "CC-PDM-1.0",
+        "name": "Public domain",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "ogg",
+        "mp3"
+      ],
+      "durationSec": 77.949
     }
   ]
 }

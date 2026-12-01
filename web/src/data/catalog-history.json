@@ -1588,5 +1588,46 @@
       "zenodo": 16,
       "kenney": 10
     }
+  },
+  {
+    "date": "2026-12-01",
+    "listings": 314938,
+    "free": 312860,
+    "byCategory": {
+      "ambience": 25384,
+      "foley": 3906,
+      "fx": 13803,
+      "vocals": 6148,
+      "other": 12902,
+      "drums": 5275,
+      "synth": 1361,
+      "bass": 428,
+      "keys": 332,
+      "mallets": 266,
+      "brass": 114,
+      "woodwind": 268,
+      "strings": 414,
+      "guitar": 139
+    },
+    "sources": {
+      "openverse": 4603460,
+      "wikimediacommons": 220640,
+      "bbc": 33066,
+      "ccmixter": 22016,
+      "opengameart": 11976,
+      "orangefreesounds": 8300,
+      "strudel": 7244,
+      "bigsoundbank": 3584,
+      "internetarchive": 2538,
+      "freewavesamples": 2357,
+      "blackoctopus": 1472,
+      "soundbible": 718,
+      "ghosthack": 614,
+      "sampleradar": 287,
+      "freepacks": 53,
+      "curated": 47,
+      "zenodo": 16,
+      "kenney": 10
+    }
   }
 ]
