@@ -6,7 +6,7 @@
       "ambience"
     ]
   },
-  "updatedAt": "2026-11-30T16:14:06.532Z",
+  "updatedAt": "2026-12-07T16:20:56.118Z",
   "samples": [
     {
       "id": "soundbible:1266-City-Ambiance",
@@ -515,28 +515,6 @@
       "durationSec": 300.032
     },
     {
-      "id": "orangefreesounds:54983",
-      "provider": "orangefreesounds",
-      "title": "Rainy City Traffic Sound – Cars Driving On Wet Pavement",
-      "category": "ambience",
-      "url": "https://orangefreesounds.com/rainy-city-traffic-sound-cars-driving-on-wet-pavement/",
-      "previewUrl": "https://orangefreesounds.com/wp-content/uploads/2026/01/Rainy-city-traffic-sound-cars-driving-on-wet-pavement.mp3",
-      "downloadable": true,
-      "author": "Alexander",
-      "license": {
-        "id": "CC-BY-NC-4.0",
-        "name": "CC BY-NC 4.0",
-        "url": "https://creativecommons.org/licenses/by-nc/4.0/",
-        "verdict": "no",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "mp3"
-      ],
-      "durationSec": 199
-    },
-    {
       "id": "wikimediacommons:Emergency_broadcast_in_Tsu_city_180815.opus",
       "provider": "wikimediacommons",
       "title": "Emergency broadcast in Tsu city 180815",
@@ -806,6 +784,28 @@
         "mp3"
       ],
       "durationSec": 11
+    },
+    {
+      "id": "orangefreesounds:60888",
+      "provider": "orangefreesounds",
+      "title": "Rain Falling On City Street Sound Effect",
+      "category": "ambience",
+      "url": "https://orangefreesounds.com/rain-falling-on-city-street-sound-effect/",
+      "previewUrl": "https://orangefreesounds.com/wp-content/uploads/2026/11/Rain-falling-on-city-street-sound-effect.mp3",
+      "downloadable": true,
+      "author": "Alexander",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "mp3"
+      ],
+      "durationSec": 33
     }
   ]
 }

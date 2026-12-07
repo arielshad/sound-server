@@ -6,7 +6,7 @@
       "ambience"
     ]
   },
-  "updatedAt": "2026-11-27T14:23:22.878Z",
+  "updatedAt": "2026-12-07T16:24:26.996Z",
   "samples": [
     {
       "id": "openverse:6b072076-066b-45b6-9695-367a6260c96d",
@@ -641,28 +641,6 @@
       "free": true
     },
     {
-      "id": "orangefreesounds:57220",
-      "provider": "orangefreesounds",
-      "title": "Approaching Storm Wind In Trees – Rain And Hail Ambience Sound Effect",
-      "category": "ambience",
-      "url": "https://orangefreesounds.com/approaching-storm-wind-in-trees-rain-and-hail-ambience-sound-effect/",
-      "previewUrl": "https://orangefreesounds.com/wp-content/uploads/2026/06/Approaching-storm-wind-in-trees-rain-and-hail-ambience-sound-effect.mp3",
-      "downloadable": true,
-      "author": "Alexander",
-      "license": {
-        "id": "CC-BY-NC-4.0",
-        "name": "CC BY-NC 4.0",
-        "url": "https://creativecommons.org/licenses/by-nc/4.0/",
-        "verdict": "no",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "mp3"
-      ],
-      "durationSec": 31
-    },
-    {
       "id": "openverse:fb6ef108-844d-458f-b194-8f368aa21228",
       "provider": "openverse",
       "title": "gentle soft rain night.WAV",
@@ -772,6 +750,28 @@
         "mp3"
       ],
       "durationSec": 44.957
+    },
+    {
+      "id": "bbc:07005210",
+      "provider": "bbc",
+      "title": "Heavy rain, on turf and trees.",
+      "category": "ambience",
+      "url": "https://sound-effects.bbcrewind.co.uk/search?q=07005210",
+      "previewUrl": "https://sound-effects-media.bbcrewind.co.uk/mp3/07005210.mp3",
+      "downloadable": true,
+      "license": {
+        "id": "LicenseRef-BBC-RemArc",
+        "name": "BBC RemArc licence",
+        "url": "https://sound-effects.bbcrewind.co.uk/licensing",
+        "verdict": "no",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "durationSec": 367.923
     }
   ]
 }
