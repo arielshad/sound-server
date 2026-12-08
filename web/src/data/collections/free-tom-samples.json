@@ -6,7 +6,7 @@
       "drums.tom"
     ]
   },
-  "updatedAt": "2026-10-24T09:12:11.711Z",
+  "updatedAt": "2026-12-08T16:04:08.820Z",
   "samples": [
     {
       "id": "wikimediacommons:Tom_Kenny_The_SpongeBob_Musical_interview.ogg",
@@ -668,28 +668,6 @@
       ]
     },
     {
-      "id": "strudel:vcsl/tom_rim/3",
-      "provider": "strudel",
-      "title": "VCSL · tom_rim · 3",
-      "category": "drums.tom",
-      "url": "https://github.com/sgossner/VCSL/blob/master/Membranophones/Struck%20Membranophones/Tom%201/TomH_rimS_v2_rr2_Mid.wav",
-      "previewUrl": "https://raw.githubusercontent.com/sgossner/VCSL/master/Membranophones/Struck%20Membranophones/Tom%201/TomH_rimS_v2_rr2_Mid.wav",
-      "downloadable": true,
-      "form": "one-shot",
-      "author": "Versilian Studios",
-      "license": {
-        "id": "CC0-1.0",
-        "name": "CC0 1.0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "wav"
-      ]
-    },
-    {
       "id": "openverse:83a6eca5-e659-4193-aced-0190c9a57fdd",
       "provider": "openverse",
       "title": "Yamaha Oak Custom Tom Mid.wav",
@@ -807,6 +785,29 @@
         "wav"
       ],
       "durationSec": 2.319
+    },
+    {
+      "id": "ghosthack:producer-essentials-toms",
+      "provider": "ghosthack",
+      "title": "Producer Essentials - Toms",
+      "category": "drums.tom",
+      "url": "https://www.ghosthack.de/producer-essentials-toms",
+      "previewUrl": "https://www.ghosthack.de/media/12/84/c8/1704465209/producer-essentials-toms-fills.mp3",
+      "downloadable": false,
+      "form": "pack",
+      "thumbnailUrl": "https://www.ghosthack.de/media/63/bf/5d/1702307133/producer-essentials-toms.jpg",
+      "author": "Ghosthack",
+      "license": {
+        "id": "LicenseRef-Ghosthack-licence",
+        "name": "Ghosthack licence",
+        "url": "https://www.ghosthack.de/Information/General-Terms-Conditions/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": false,
+      "formats": [
+        "wav"
+      ]
     }
   ]
 }

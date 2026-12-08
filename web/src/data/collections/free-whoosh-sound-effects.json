@@ -6,7 +6,7 @@
       "fx.sweep"
     ]
   },
-  "updatedAt": "2026-10-24T09:12:57.650Z",
+  "updatedAt": "2026-12-08T16:04:57.058Z",
   "samples": [
     {
       "id": "orangefreesounds:58841",
@@ -488,29 +488,6 @@
       "durationSec": 3
     },
     {
-      "id": "orangefreesounds:52560",
-      "provider": "orangefreesounds",
-      "title": "Ghost Whoosh Sound Effect",
-      "category": "fx.sweep",
-      "url": "https://orangefreesounds.com/ghost-whoosh-sound-effect/",
-      "previewUrl": "https://orangefreesounds.com/wp-content/uploads/2025/09/Ghost-whoosh-sound-effect.mp3",
-      "downloadable": true,
-      "form": "one-shot",
-      "author": "Alexander",
-      "license": {
-        "id": "CC-BY-NC-4.0",
-        "name": "CC BY-NC 4.0",
-        "url": "https://creativecommons.org/licenses/by-nc/4.0/",
-        "verdict": "no",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "mp3"
-      ],
-      "durationSec": 4
-    },
-    {
       "id": "orangefreesounds:55592",
       "provider": "orangefreesounds",
       "title": "Cartoon Slide Whistle Zip Whoosh Sound Effect",
@@ -789,6 +766,29 @@
         "wav"
       ],
       "durationSec": 2.344
+    },
+    {
+      "id": "orangefreesounds:61210",
+      "provider": "orangefreesounds",
+      "title": "Sci-Fi Transition Sweep And Whoosh Sound Effect",
+      "category": "fx.sweep",
+      "url": "https://orangefreesounds.com/sci-fi-transition-sweep-and-whoosh-sound-effect/",
+      "previewUrl": "https://orangefreesounds.com/wp-content/uploads/2026/12/Sci-fi-transition-sweep-and-whoosh-sound-effect.mp3",
+      "downloadable": true,
+      "form": "one-shot",
+      "author": "Alexander",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "mp3"
+      ],
+      "durationSec": 8
     }
   ]
 }
