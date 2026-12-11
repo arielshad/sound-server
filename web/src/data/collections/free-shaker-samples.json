@@ -6,7 +6,7 @@
       "drums.perc"
     ]
   },
-  "updatedAt": "2026-12-10T20:19:16.792Z",
+  "updatedAt": "2026-12-11T21:29:34.652Z",
   "samples": [
     {
       "id": "strudel:vcsl/shaker_large/0",
@@ -646,6 +646,29 @@
         "wav"
       ],
       "durationSec": 0.187
+    },
+    {
+      "id": "wikimediacommons:Eggshaker_Solo.ogg",
+      "provider": "wikimediacommons",
+      "title": "Eggshaker Solo",
+      "category": "drums.perc",
+      "url": "https://commons.wikimedia.org/wiki/File:Eggshaker_Solo.ogg",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/82/Eggshaker_Solo.ogg/Eggshaker_Solo.ogg.mp3",
+      "downloadable": true,
+      "author": "Paddy",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "verdict": "restricted",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "ogg",
+        "mp3"
+      ],
+      "durationSec": 59.214
     }
   ]
 }
