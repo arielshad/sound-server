@@ -6,7 +6,7 @@
       "drums.tom"
     ]
   },
-  "updatedAt": "2026-12-08T16:04:08.820Z",
+  "updatedAt": "2026-12-12T20:13:13.786Z",
   "samples": [
     {
       "id": "wikimediacommons:Tom_Kenny_The_SpongeBob_Musical_interview.ogg",
@@ -787,27 +787,28 @@
       "durationSec": 2.319
     },
     {
-      "id": "ghosthack:producer-essentials-toms",
-      "provider": "ghosthack",
-      "title": "Producer Essentials - Toms",
+      "id": "openverse:2320b4ba-d64b-4b6a-a449-82afbc976288",
+      "provider": "openverse",
+      "title": "prac - tom light.wav",
       "category": "drums.tom",
-      "url": "https://www.ghosthack.de/producer-essentials-toms",
-      "previewUrl": "https://www.ghosthack.de/media/12/84/c8/1704465209/producer-essentials-toms-fills.mp3",
-      "downloadable": false,
-      "form": "pack",
-      "thumbnailUrl": "https://www.ghosthack.de/media/63/bf/5d/1702307133/producer-essentials-toms.jpg",
-      "author": "Ghosthack",
+      "url": "https://freesound.org/people/TicTacShutUp/sounds/448",
+      "previewUrl": "https://cdn.freesound.org/previews/0/448_196-hq.mp3",
+      "downloadable": true,
+      "form": "one-shot",
+      "author": "TicTacShutUp",
       "license": {
-        "id": "LicenseRef-Ghosthack-licence",
-        "name": "Ghosthack licence",
-        "url": "https://www.ghosthack.de/Information/General-Terms-Conditions/",
-        "verdict": "yes",
-        "attributionRequired": false
+        "id": "CC-BY-4.0",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
       },
-      "free": false,
+      "free": true,
       "formats": [
+        "mp3",
         "wav"
-      ]
+      ],
+      "durationSec": 3.053
     }
   ]
 }

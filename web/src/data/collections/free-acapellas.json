@@ -6,7 +6,7 @@
       "vocals.acapella"
     ]
   },
-  "updatedAt": "2026-11-03T12:23:24.895Z",
+  "updatedAt": "2026-12-12T20:08:53.175Z",
   "samples": [
     {
       "id": "wikimediacommons:Acapella_Himne_F.C._Barcelona.ogg",
@@ -556,121 +556,6 @@
         "mp3"
       ],
       "durationSec": 74.822
-    },
-    {
-      "id": "ghosthack:urban-flow-rap-acapellas",
-      "provider": "ghosthack",
-      "title": "Urban Flow - Rap Acapellas",
-      "category": "vocals.acapella",
-      "url": "https://www.ghosthack.de/urban-flow-rap-acapellas",
-      "previewUrl": "https://www.ghosthack.de/media/de/9a/78/1712314397/urban-flow-rap-acapellas_demo-Demitri.mp3",
-      "downloadable": false,
-      "form": "pack",
-      "thumbnailUrl": "https://www.ghosthack.de/media/81/3e/06/1710404174/urban-flow-rap-acapellas.jpg",
-      "author": "Ghosthack",
-      "license": {
-        "id": "LicenseRef-Ghosthack-licence",
-        "name": "Ghosthack licence",
-        "url": "https://www.ghosthack.de/Information/General-Terms-Conditions/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": false,
-      "formats": [
-        "wav"
-      ]
-    },
-    {
-      "id": "ghosthack:insomnia-edm-acapellas",
-      "provider": "ghosthack",
-      "title": "Insomnia: EDM Acapellas",
-      "category": "vocals.acapella",
-      "url": "https://www.ghosthack.de/insomnia-edm-acapellas",
-      "previewUrl": "https://www.ghosthack.de/media/80/9e/a4/1697036415/insomnia-edm-acapellas_sale-demo.mp3",
-      "downloadable": false,
-      "form": "pack",
-      "thumbnailUrl": "https://www.ghosthack.de/media/1f/93/b9/1696931493/insomnia-edm-acapellas.jpg",
-      "author": "Ghosthack",
-      "license": {
-        "id": "LicenseRef-Ghosthack-licence",
-        "name": "Ghosthack licence",
-        "url": "https://www.ghosthack.de/Information/General-Terms-Conditions/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": false,
-      "formats": [
-        "wav"
-      ]
-    },
-    {
-      "id": "ghosthack:alleys-acapella-collection",
-      "provider": "ghosthack",
-      "title": "Alleys Acapella Collection",
-      "category": "vocals.acapella",
-      "url": "https://www.ghosthack.de/alleys-acapella-collection",
-      "previewUrl": "https://www.ghosthack.de/media/cf/94/ff/1700657043/alleys-acapella-collection-joy.mp3",
-      "downloadable": false,
-      "form": "pack",
-      "thumbnailUrl": "https://www.ghosthack.de/media/5b/66/fc/1700651163/alleys-acapella-collection.jpg",
-      "author": "Ghosthack",
-      "license": {
-        "id": "LicenseRef-Ghosthack-licence",
-        "name": "Ghosthack licence",
-        "url": "https://www.ghosthack.de/Information/General-Terms-Conditions/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": false,
-      "formats": [
-        "wav"
-      ]
-    },
-    {
-      "id": "ghosthack:ultimate-acapella-collection",
-      "provider": "ghosthack",
-      "title": "Ultimate Acapella Collection",
-      "category": "vocals.acapella",
-      "url": "https://www.ghosthack.de/ultimate-acapella-collection",
-      "previewUrl": "https://www.ghosthack.de/media/7a/95/ff/1666953455/ultimate-acapella-collection_demo4.mp3",
-      "downloadable": false,
-      "form": "pack",
-      "thumbnailUrl": "https://www.ghosthack.de/media/b3/d3/ba/1687278113/Ultimate_Acapella_Collection_trans.jpg",
-      "author": "Ghosthack",
-      "license": {
-        "id": "LicenseRef-Ghosthack-licence",
-        "name": "Ghosthack licence",
-        "url": "https://www.ghosthack.de/Information/General-Terms-Conditions/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": false,
-      "formats": [
-        "wav"
-      ]
-    },
-    {
-      "id": "ghosthack:emotions-acapella-collection",
-      "provider": "ghosthack",
-      "title": "Emotions - Acapella Collection",
-      "category": "vocals.acapella",
-      "url": "https://www.ghosthack.de/emotions-acapella-collection",
-      "previewUrl": "https://www.ghosthack.de/media/e9/b2/47/1666953307/emotions-acapella-collection_demo0.mp3",
-      "downloadable": false,
-      "form": "pack",
-      "thumbnailUrl": "https://www.ghosthack.de/media/e2/a5/28/1687278205/Emotions_-_Product_trans.jpg",
-      "author": "Ghosthack",
-      "license": {
-        "id": "LicenseRef-Ghosthack-licence",
-        "name": "Ghosthack licence",
-        "url": "https://www.ghosthack.de/Information/General-Terms-Conditions/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": false,
-      "formats": [
-        "wav"
-      ]
     }
   ]
 }

@@ -6,7 +6,7 @@
       "bass.808"
     ]
   },
-  "updatedAt": "2026-11-03T12:23:21.016Z",
+  "updatedAt": "2026-12-12T20:08:42.106Z",
   "samples": [
     {
       "id": "openverse:2ab36d14-6be7-4777-b47c-03f398f3fcf8",
@@ -254,29 +254,6 @@
         "verdict": "check-terms"
       },
       "free": true,
-      "formats": [
-        "wav"
-      ]
-    },
-    {
-      "id": "ghosthack:producer-essentials-808s",
-      "provider": "ghosthack",
-      "title": "Producer Essentials - 808s",
-      "category": "bass.808",
-      "url": "https://www.ghosthack.de/producer-essentials-808s",
-      "previewUrl": "https://www.ghosthack.de/media/78/91/55/1704465292/producer-essentials-808s-full-demo.mp3",
-      "downloadable": false,
-      "form": "pack",
-      "thumbnailUrl": "https://www.ghosthack.de/media/a8/c9/02/1703083626/producer-essentials-808s.jpg",
-      "author": "Ghosthack",
-      "license": {
-        "id": "LicenseRef-Ghosthack-licence",
-        "name": "Ghosthack licence",
-        "url": "https://www.ghosthack.de/Information/General-Terms-Conditions/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": false,
       "formats": [
         "wav"
       ]

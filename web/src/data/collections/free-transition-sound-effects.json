@@ -6,7 +6,7 @@
       "fx.transition"
     ]
   },
-  "updatedAt": "2026-12-01T23:15:02.410Z",
+  "updatedAt": "2026-12-12T20:13:26.027Z",
   "samples": [
     {
       "id": "orangefreesounds:58903",
@@ -157,29 +157,6 @@
         "mp3"
       ],
       "durationSec": 4
-    },
-    {
-      "id": "orangefreesounds:58010",
-      "provider": "orangefreesounds",
-      "title": "Sci-Fi Intro Transition Sound Effect – Futuristic Cinematic Transition",
-      "category": "fx.transition",
-      "url": "https://orangefreesounds.com/sci-fi-intro-transition-sound-effect-futuristic-cinematic-transition/",
-      "previewUrl": "https://orangefreesounds.com/wp-content/uploads/2026/08/Sci-fi-intro-transition-sound-effect-futuristic-cinematic-transition.mp3",
-      "downloadable": true,
-      "form": "one-shot",
-      "author": "Alexander",
-      "license": {
-        "id": "CC-BY-NC-4.0",
-        "name": "CC BY-NC 4.0",
-        "url": "https://creativecommons.org/licenses/by-nc/4.0/",
-        "verdict": "no",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "mp3"
-      ],
-      "durationSec": 8
     },
     {
       "id": "orangefreesounds:58422",
@@ -416,29 +393,6 @@
       "durationSec": 8
     },
     {
-      "id": "ghosthack:cinematic-essentials-transitions-volume-2",
-      "provider": "ghosthack",
-      "title": "Cinematic Essentials - Transitions Volume 2",
-      "category": "fx.transition",
-      "url": "https://www.ghosthack.de/cinematic-essentials-transitions-volume-2",
-      "previewUrl": "https://www.ghosthack.de/media/cd/4e/77/1716818476/cinematic-essentials-transitions-vol-2_demo0.mp3",
-      "downloadable": false,
-      "form": "pack",
-      "thumbnailUrl": "https://www.ghosthack.de/media/a1/19/96/1716817024/cinematic-essentials-transitions-vol-2.jpg",
-      "author": "Ghosthack",
-      "license": {
-        "id": "LicenseRef-Ghosthack-licence",
-        "name": "Ghosthack licence",
-        "url": "https://www.ghosthack.de/Information/General-Terms-Conditions/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": false,
-      "formats": [
-        "wav"
-      ]
-    },
-    {
       "id": "orangefreesounds:60230",
       "provider": "orangefreesounds",
       "title": "Free Magical Chime Swoosh Transition Sound Effect",
@@ -506,29 +460,6 @@
         "mp3"
       ],
       "durationSec": 6
-    },
-    {
-      "id": "ghosthack:cinematic-essentials-transitions",
-      "provider": "ghosthack",
-      "title": "Cinematic Essentials - Transitions",
-      "category": "fx.transition",
-      "url": "https://www.ghosthack.de/cinematic-essentials-transitions",
-      "previewUrl": "https://www.ghosthack.de/media/05/86/8c/1666953101/cinematic-essentials-transitions_demo0.mp3",
-      "downloadable": false,
-      "form": "pack",
-      "thumbnailUrl": "https://www.ghosthack.de/media/08/d0/67/1687278336/Cinematic_Essentials_-_TransitionsProduct3.jpg",
-      "author": "Ghosthack",
-      "license": {
-        "id": "LicenseRef-Ghosthack-licence",
-        "name": "Ghosthack licence",
-        "url": "https://www.ghosthack.de/Information/General-Terms-Conditions/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": false,
-      "formats": [
-        "wav"
-      ]
     },
     {
       "id": "orangefreesounds:59709",
@@ -834,6 +765,75 @@
         "mp3"
       ],
       "durationSec": 3157.368
+    },
+    {
+      "id": "wikimediacommons:Sheffield_Indymedia_-_2010-06-13_What_is_the_future_context_for_Transition_-_Sophy_Banks.vorb.oga",
+      "provider": "wikimediacommons",
+      "title": "Sheffield Indymedia - 2010-06-13 What is the future context for Transition - Sophy Banks.vorb",
+      "category": "fx.transition",
+      "url": "https://commons.wikimedia.org/wiki/File:Sheffield_Indymedia_-_2010-06-13_What_is_the_future_context_for_Transition_-_Sophy_Banks.vorb.oga",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b0/Sheffield_Indymedia_-_2010-06-13_What_is_the_future_context_for_Transition_-_Sophy_Banks.vorb.oga/Sheffield_Indymedia_-_2010-06-13_What_is_the_future_context_for_Transition_-_Sophy_Banks.vorb.oga.mp3",
+      "downloadable": true,
+      "author": "Sheffield Indymedia",
+      "license": {
+        "id": "CC-PDM-1.0",
+        "name": "Public domain",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "ogg",
+        "mp3"
+      ],
+      "durationSec": 1922.691
+    },
+    {
+      "id": "wikimediacommons:Sheffield_Indymedia_-_2010-06-13_Transition_as_a_Pattern_Language_-_Rob_Hopkins.vorb.oga",
+      "provider": "wikimediacommons",
+      "title": "Sheffield Indymedia - 2010-06-13 Transition as a Pattern Language - Rob Hopkins.vorb",
+      "category": "fx.transition",
+      "url": "https://commons.wikimedia.org/wiki/File:Sheffield_Indymedia_-_2010-06-13_Transition_as_a_Pattern_Language_-_Rob_Hopkins.vorb.oga",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/cc/Sheffield_Indymedia_-_2010-06-13_Transition_as_a_Pattern_Language_-_Rob_Hopkins.vorb.oga/Sheffield_Indymedia_-_2010-06-13_Transition_as_a_Pattern_Language_-_Rob_Hopkins.vorb.oga.mp3",
+      "downloadable": true,
+      "author": "Sheffield Indymedia",
+      "license": {
+        "id": "CC-PDM-1.0",
+        "name": "Public domain",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "ogg",
+        "mp3"
+      ],
+      "durationSec": 2983.549
+    },
+    {
+      "id": "orangefreesounds:60940",
+      "provider": "orangefreesounds",
+      "title": "Chimes Transition Sound Effect – Bell & Metallic Pulse",
+      "category": "fx.transition",
+      "url": "https://orangefreesounds.com/chimes-transition-sound-effect-bell-metallic-pulse/",
+      "previewUrl": "https://orangefreesounds.com/wp-content/uploads/2026/11/Chimes-transition-sound-effect-bell-metallic-pulse.mp3",
+      "downloadable": true,
+      "form": "one-shot",
+      "author": "Alexander",
+      "license": {
+        "id": "CC-BY-NC-4.0",
+        "name": "CC BY-NC 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "verdict": "no",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "mp3"
+      ],
+      "durationSec": 10
     }
   ]
 }

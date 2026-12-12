@@ -6,7 +6,7 @@
       "fx.impact"
     ]
   },
-  "updatedAt": "2026-10-23T04:44:36.495Z",
+  "updatedAt": "2026-12-12T20:10:14.421Z",
   "samples": [
     {
       "id": "openverse:210a2965-2408-40d4-a1fc-97caed05f251",
@@ -712,28 +712,6 @@
       "durationSec": 48.026
     },
     {
-      "id": "orangefreesounds:56430",
-      "provider": "orangefreesounds",
-      "title": "Cinematic Sci-Fi Braam Impact Sound Effect",
-      "category": "fx.impact",
-      "url": "https://orangefreesounds.com/cinematic-sci-fi-braam-impact-sound-effect/",
-      "previewUrl": "https://orangefreesounds.com/wp-content/uploads/2026/04/Cinematic-sci-fi-braam-impact-sound-effect.mp3",
-      "downloadable": true,
-      "author": "Alexander",
-      "license": {
-        "id": "CC-BY-NC-4.0",
-        "name": "CC BY-NC 4.0",
-        "url": "https://creativecommons.org/licenses/by-nc/4.0/",
-        "verdict": "no",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "mp3"
-      ],
-      "durationSec": 14
-    },
-    {
       "id": "soundbible:995-Jab",
       "provider": "soundbible",
       "title": "Jab",
@@ -771,6 +749,29 @@
         "verdict": "check-terms"
       },
       "free": true
+    },
+    {
+      "id": "wikimediacommons:Wikipedia_-_Environmental_impact_of_fashion.mp3",
+      "provider": "wikimediacommons",
+      "title": "Wikipedia - Environmental impact of fashion",
+      "category": "fx.impact",
+      "url": "https://commons.wikimedia.org/wiki/File:Wikipedia_-_Environmental_impact_of_fashion.mp3",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/Wikipedia_-_Environmental_impact_of_fashion.mp3",
+      "downloadable": true,
+      "author": "Authors of the Wikipedia article (also the AI tools - see SoniTranslate readme)",
+      "license": {
+        "id": "CC-PDM-1.0",
+        "name": "Public domain",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "ogg"
+      ],
+      "durationSec": 974.42
     }
   ]
 }
