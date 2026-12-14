@@ -9,31 +9,8 @@
       "one-shot"
     ]
   },
-  "updatedAt": "2026-12-03T04:21:26.813Z",
+  "updatedAt": "2026-12-14T21:42:02.480Z",
   "samples": [
-    {
-      "id": "wikimediacommons:Wikipedia_guitar_solo.ogg",
-      "provider": "wikimediacommons",
-      "title": "Wikipedia guitar solo",
-      "category": "guitar",
-      "url": "https://commons.wikimedia.org/wiki/File:Wikipedia_guitar_solo.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b6/Wikipedia_guitar_solo.ogg/Wikipedia_guitar_solo.ogg.mp3",
-      "downloadable": true,
-      "author": "Leechfoot",
-      "license": {
-        "id": "CC0-1.0",
-        "name": "CC0 1.0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 42.005
-    },
     {
       "id": "openverse:b6e0691b-820d-4e19-95c9-c3816d5f9071",
       "provider": "openverse",
@@ -80,29 +57,6 @@
       ]
     },
     {
-      "id": "wikimediacommons:Guitar_amp_feedback_-_low_rumble.ogg",
-      "provider": "wikimediacommons",
-      "title": "Guitar amp feedback - low rumble",
-      "category": "guitar",
-      "url": "https://commons.wikimedia.org/wiki/File:Guitar_amp_feedback_-_low_rumble.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/3c/Guitar_amp_feedback_-_low_rumble.ogg/Guitar_amp_feedback_-_low_rumble.ogg.mp3",
-      "downloadable": true,
-      "author": "Skimel",
-      "license": {
-        "id": "CC-BY-4.0",
-        "name": "CC BY 4.0",
-        "url": "https://creativecommons.org/licenses/by/4.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 20.859
-    },
-    {
       "id": "openverse:e2e3a1d5-13d6-473f-b497-3f6a857f2394",
       "provider": "openverse",
       "title": "guitar feedback 2.mp3",
@@ -123,30 +77,6 @@
         "mp3"
       ],
       "durationSec": 27.756
-    },
-    {
-      "id": "wikimediacommons:Electric_guitar_lick_in_the_style_of_Chuck_Berry.wav",
-      "provider": "wikimediacommons",
-      "title": "Electric guitar lick in the style of Chuck Berry",
-      "category": "guitar",
-      "url": "https://commons.wikimedia.org/wiki/File:Electric_guitar_lick_in_the_style_of_Chuck_Berry.wav",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/91/Electric_guitar_lick_in_the_style_of_Chuck_Berry.wav/Electric_guitar_lick_in_the_style_of_Chuck_Berry.wav.mp3",
-      "downloadable": true,
-      "author": "Include.aliment",
-      "license": {
-        "id": "CC-BY-SA-4.0",
-        "name": "CC BY-SA 4.0",
-        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "verdict": "restricted",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "wav",
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 5.619
     },
     {
       "id": "strudel:vcsl/strumstick/1",
@@ -194,29 +124,6 @@
       "durationSec": 3.914
     },
     {
-      "id": "wikimediacommons:Steel_guitar_solo_in_Ryūkōka.ogg",
-      "provider": "wikimediacommons",
-      "title": "Steel guitar solo in Ryūkōka",
-      "category": "guitar",
-      "url": "https://commons.wikimedia.org/wiki/File:Steel_guitar_solo_in_Ry%C5%ABk%C5%8Dka.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/88/Steel_guitar_solo_in_Ry%C5%ABk%C5%8Dka.ogg/Steel_guitar_solo_in_Ry%C5%ABk%C5%8Dka.ogg.mp3",
-      "downloadable": true,
-      "author": "Gasybeaugosse2020",
-      "license": {
-        "id": "CC-BY-4.0",
-        "name": "CC BY 4.0",
-        "url": "https://creativecommons.org/licenses/by/4.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 10.042
-    },
-    {
       "id": "strudel:vcsl/strumstick/2",
       "provider": "strudel",
       "title": "VCSL · strumstick F#2 · 2",
@@ -262,29 +169,6 @@
       "durationSec": 10.704
     },
     {
-      "id": "wikimediacommons:Double_tracked_distorted_electric_guitar_playing_chords.ogg",
-      "provider": "wikimediacommons",
-      "title": "Double tracked distorted electric guitar playing chords",
-      "category": "guitar",
-      "url": "https://commons.wikimedia.org/wiki/File:Double_tracked_distorted_electric_guitar_playing_chords.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/36/Double_tracked_distorted_electric_guitar_playing_chords.ogg/Double_tracked_distorted_electric_guitar_playing_chords.ogg.mp3",
-      "downloadable": true,
-      "author": "Skimel",
-      "license": {
-        "id": "CC-BY-SA-4.0",
-        "name": "CC BY-SA 4.0",
-        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "verdict": "restricted",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 14.378
-    },
-    {
       "id": "strudel:vcsl/strumstick/3",
       "provider": "strudel",
       "title": "VCSL · strumstick G2 · 3",
@@ -327,29 +211,6 @@
         "mp3"
       ],
       "durationSec": 4.402
-    },
-    {
-      "id": "wikimediacommons:Electric_guitar_neck_humbucker_(hotrail)_-_full_vs_split.ogg",
-      "provider": "wikimediacommons",
-      "title": "Electric guitar neck humbucker (hotrail) - full vs split",
-      "category": "guitar",
-      "url": "https://commons.wikimedia.org/wiki/File:Electric_guitar_neck_humbucker_(hotrail)_-_full_vs_split.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/ee/Electric_guitar_neck_humbucker_%28hotrail%29_-_full_vs_split.ogg/Electric_guitar_neck_humbucker_%28hotrail%29_-_full_vs_split.ogg.mp3",
-      "downloadable": true,
-      "author": "Skimel",
-      "license": {
-        "id": "CC-BY-SA-4.0",
-        "name": "CC BY-SA 4.0",
-        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "verdict": "restricted",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 6.5
     },
     {
       "id": "strudel:vcsl/strumstick/4",
@@ -397,30 +258,6 @@
       "durationSec": 6.833
     },
     {
-      "id": "wikimediacommons:Audio_files_of_spanish_guitar_chords_14.wav",
-      "provider": "wikimediacommons",
-      "title": "Audio files of spanish guitar chords 14",
-      "category": "guitar",
-      "url": "https://commons.wikimedia.org/wiki/File:Audio_files_of_spanish_guitar_chords_14.wav",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/eb/Audio_files_of_spanish_guitar_chords_14.wav/Audio_files_of_spanish_guitar_chords_14.wav.mp3",
-      "downloadable": true,
-      "author": "Wilfredo Rodríguez (Wilfredor)",
-      "license": {
-        "id": "CC0-1.0",
-        "name": "CC0 1.0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "wav",
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 7.721
-    },
-    {
       "id": "strudel:vcsl/strumstick/5",
       "provider": "strudel",
       "title": "VCSL · strumstick B2 · 5",
@@ -466,30 +303,6 @@
       "durationSec": 10.712
     },
     {
-      "id": "wikimediacommons:Audio_files_of_spanish_guitar_chords_05.wav",
-      "provider": "wikimediacommons",
-      "title": "Audio files of spanish guitar chords 05",
-      "category": "guitar",
-      "url": "https://commons.wikimedia.org/wiki/File:Audio_files_of_spanish_guitar_chords_05.wav",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7c/Audio_files_of_spanish_guitar_chords_05.wav/Audio_files_of_spanish_guitar_chords_05.wav.mp3",
-      "downloadable": true,
-      "author": "Wilfredo Rodríguez (Wilfredor)",
-      "license": {
-        "id": "CC0-1.0",
-        "name": "CC0 1.0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "wav",
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 56.377
-    },
-    {
       "id": "strudel:vcsl/strumstick/6",
       "provider": "strudel",
       "title": "VCSL · strumstick C#3 · 6",
@@ -510,30 +323,6 @@
       "formats": [
         "wav"
       ]
-    },
-    {
-      "id": "wikimediacommons:Audio_files_of_spanish_guitar_chords_29.wav",
-      "provider": "wikimediacommons",
-      "title": "Audio files of spanish guitar chords 29",
-      "category": "guitar",
-      "url": "https://commons.wikimedia.org/wiki/File:Audio_files_of_spanish_guitar_chords_29.wav",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/94/Audio_files_of_spanish_guitar_chords_29.wav/Audio_files_of_spanish_guitar_chords_29.wav.mp3",
-      "downloadable": true,
-      "author": "Wilfredo Rodríguez (Wilfredor)",
-      "license": {
-        "id": "CC0-1.0",
-        "name": "CC0 1.0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "wav",
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 65.252
     },
     {
       "id": "openverse:3280c195-54cf-427d-b7af-2f3f69a40b43",
@@ -581,30 +370,6 @@
       ]
     },
     {
-      "id": "wikimediacommons:Audio_files_of_spanish_guitar_chords_21.wav",
-      "provider": "wikimediacommons",
-      "title": "Audio files of spanish guitar chords 21",
-      "category": "guitar",
-      "url": "https://commons.wikimedia.org/wiki/File:Audio_files_of_spanish_guitar_chords_21.wav",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/ea/Audio_files_of_spanish_guitar_chords_21.wav/Audio_files_of_spanish_guitar_chords_21.wav.mp3",
-      "downloadable": true,
-      "author": "Wilfredo Rodríguez (Wilfredor)",
-      "license": {
-        "id": "CC0-1.0",
-        "name": "CC0 1.0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "wav",
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 32.021
-    },
-    {
       "id": "openverse:ac9e80d7-a4fd-4a51-a0a8-43a87445fb53",
       "provider": "openverse",
       "title": "Classical guitar scale",
@@ -646,30 +411,6 @@
       "formats": [
         "wav"
       ]
-    },
-    {
-      "id": "wikimediacommons:Audio_files_of_spanish_guitar_chords_02.wav",
-      "provider": "wikimediacommons",
-      "title": "Audio files of spanish guitar chords 02",
-      "category": "guitar",
-      "url": "https://commons.wikimedia.org/wiki/File:Audio_files_of_spanish_guitar_chords_02.wav",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/ce/Audio_files_of_spanish_guitar_chords_02.wav/Audio_files_of_spanish_guitar_chords_02.wav.mp3",
-      "downloadable": true,
-      "author": "Wilfredo Rodríguez (Wilfredor)",
-      "license": {
-        "id": "CC0-1.0",
-        "name": "CC0 1.0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "wav",
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 236.05
     },
     {
       "id": "openverse:fdc1ed14-f61b-4235-970b-6614e1c1b49a",
@@ -716,30 +457,6 @@
       ]
     },
     {
-      "id": "wikimediacommons:Audio_files_of_spanish_guitar_chords_13.wav",
-      "provider": "wikimediacommons",
-      "title": "Audio files of spanish guitar chords 13",
-      "category": "guitar",
-      "url": "https://commons.wikimedia.org/wiki/File:Audio_files_of_spanish_guitar_chords_13.wav",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/24/Audio_files_of_spanish_guitar_chords_13.wav/Audio_files_of_spanish_guitar_chords_13.wav.mp3",
-      "downloadable": true,
-      "author": "Wilfredo Rodríguez (Wilfredor)",
-      "license": {
-        "id": "CC0-1.0",
-        "name": "CC0 1.0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "wav",
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 201.249
-    },
-    {
       "id": "openverse:884ef54a-59cb-4759-a11e-bc0249b54e59",
       "provider": "openverse",
       "title": "Guitar Standard Tuning",
@@ -784,30 +501,6 @@
       ]
     },
     {
-      "id": "wikimediacommons:Audio_files_of_spanish_guitar_chords_18.wav",
-      "provider": "wikimediacommons",
-      "title": "Audio files of spanish guitar chords 18",
-      "category": "guitar",
-      "url": "https://commons.wikimedia.org/wiki/File:Audio_files_of_spanish_guitar_chords_18.wav",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/41/Audio_files_of_spanish_guitar_chords_18.wav/Audio_files_of_spanish_guitar_chords_18.wav.mp3",
-      "downloadable": true,
-      "author": "Wilfredo Rodríguez (Wilfredor)",
-      "license": {
-        "id": "CC0-1.0",
-        "name": "CC0 1.0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "wav",
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 7.592
-    },
-    {
       "id": "openverse:697ede37-530e-4d50-bf86-91a96b2c18c9",
       "provider": "openverse",
       "title": "Guitar Riff",
@@ -829,6 +522,72 @@
         "wav"
       ],
       "durationSec": 5.241
+    },
+    {
+      "id": "strudel:vcsl/strumstick/11",
+      "provider": "strudel",
+      "title": "VCSL · strumstick C#4 · 11",
+      "category": "guitar",
+      "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Strumstick/Finger/Strumstick_Finger_Str3_Main_C%234_vl3_rr1.wav",
+      "previewUrl": "https://raw.githubusercontent.com/sgossner/VCSL/master/Chordophones/Composite%20Chordophones/Strumstick/Finger/Strumstick_Finger_Str3_Main_C%234_vl3_rr1.wav",
+      "downloadable": true,
+      "form": "one-shot",
+      "author": "Versilian Studios",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "wav"
+      ]
+    },
+    {
+      "id": "strudel:vcsl/strumstick/12",
+      "provider": "strudel",
+      "title": "VCSL · strumstick D4 · 12",
+      "category": "guitar",
+      "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Strumstick/Finger/Strumstick_Finger_Str3_Main_D4_vl3_rr1.wav",
+      "previewUrl": "https://raw.githubusercontent.com/sgossner/VCSL/master/Chordophones/Composite%20Chordophones/Strumstick/Finger/Strumstick_Finger_Str3_Main_D4_vl3_rr1.wav",
+      "downloadable": true,
+      "form": "one-shot",
+      "author": "Versilian Studios",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "wav"
+      ]
+    },
+    {
+      "id": "strudel:vcsl/strumstick/13",
+      "provider": "strudel",
+      "title": "VCSL · strumstick E3 · 13",
+      "category": "guitar",
+      "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Strumstick/Finger/Strumstick_Finger_Str3_Main_E3_vl3_rr1.wav",
+      "previewUrl": "https://raw.githubusercontent.com/sgossner/VCSL/master/Chordophones/Composite%20Chordophones/Strumstick/Finger/Strumstick_Finger_Str3_Main_E3_vl3_rr1.wav",
+      "downloadable": true,
+      "form": "one-shot",
+      "author": "Versilian Studios",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "wav"
+      ]
     }
   ]
 }

@@ -6,77 +6,8 @@
       "brass"
     ]
   },
-  "updatedAt": "2026-10-24T09:08:24.424Z",
+  "updatedAt": "2026-12-14T21:40:44.552Z",
   "samples": [
-    {
-      "id": "wikimediacommons:America_the_Beautiful_-_Brass_Quintet_-_United_States_Navy_Band.opus",
-      "provider": "wikimediacommons",
-      "title": "America the Beautiful - Brass Quintet - United States Navy Band",
-      "category": "brass",
-      "url": "https://commons.wikimedia.org/wiki/File:America_the_Beautiful_-_Brass_Quintet_-_United_States_Navy_Band.opus",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/67/America_the_Beautiful_-_Brass_Quintet_-_United_States_Navy_Band.opus/America_the_Beautiful_-_Brass_Quintet_-_United_States_Navy_Band.opus.mp3",
-      "downloadable": true,
-      "author": "Composition: Samuel A. Ward Lyrics: Katharine Lee Bates Arrangement: Senior Chief Musician Scott Silbert Performance: Un",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "opus",
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 153.045
-    },
-    {
-      "id": "wikimediacommons:Félix_Blume_-_Death_in_Haiti_-_Bonus_Disc_-_08_Maestro_Nadera's_Brass_Band_-_PARDON.ogg",
-      "provider": "wikimediacommons",
-      "title": "Félix Blume - Death in Haiti - Bonus Disc - 08 Maestro Nadera's Brass Band - PARDON",
-      "category": "brass",
-      "url": "https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Blume_-_Death_in_Haiti_-_Bonus_Disc_-_08_Maestro_Nadera%27s_Brass_Band_-_PARDON.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/62/F%C3%A9lix_Blume_-_Death_in_Haiti_-_Bonus_Disc_-_08_Maestro_Nadera%27s_Brass_Band_-_PARDON.ogg/F%C3%A9lix_Blume_-_Death_in_Haiti_-_Bonus_Disc_-_08_Maestro_Nadera%27s_Brass_Band_-_PARDON.ogg.mp3",
-      "downloadable": true,
-      "author": "Félix Blume",
-      "license": {
-        "id": "CC-BY-3.0",
-        "name": "CC BY 3.0",
-        "url": "https://creativecommons.org/licenses/by/3.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 259.632
-    },
-    {
-      "id": "wikimediacommons:A_Welsh_Posy_-_Nfd_Brass_Band.ogg",
-      "provider": "wikimediacommons",
-      "title": "A Welsh Posy - Nfd Brass Band",
-      "category": "brass",
-      "url": "https://commons.wikimedia.org/wiki/File:A_Welsh_Posy_-_Nfd_Brass_Band.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/19/A_Welsh_Posy_-_Nfd_Brass_Band.ogg/A_Welsh_Posy_-_Nfd_Brass_Band.ogg.mp3",
-      "downloadable": true,
-      "license": {
-        "id": "CC-BY-SA-3.0",
-        "name": "CC BY-SA 3.0",
-        "url": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "verdict": "restricted",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 30
-    },
     {
       "id": "strudel:dirt-samples/sax/0",
       "provider": "strudel",
@@ -94,29 +25,6 @@
       "formats": [
         "wav"
       ]
-    },
-    {
-      "id": "wikimediacommons:Félix_Blume_-_Death_in_Haiti_-_Bonus_Disc_-_10_Maestro_Walter's_Brass_Band_-_MISÉRICORDE_INSONDABLE.ogg",
-      "provider": "wikimediacommons",
-      "title": "Félix Blume - Death in Haiti - Bonus Disc - 10 Maestro Walter's Brass Band - MISÉRICORDE INSONDABLE",
-      "category": "brass",
-      "url": "https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Blume_-_Death_in_Haiti_-_Bonus_Disc_-_10_Maestro_Walter%27s_Brass_Band_-_MIS%C3%89RICORDE_INSONDABLE.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c7/F%C3%A9lix_Blume_-_Death_in_Haiti_-_Bonus_Disc_-_10_Maestro_Walter%27s_Brass_Band_-_MIS%C3%89RICORDE_INSONDABLE.ogg/F%C3%A9lix_Blume_-_Death_in_Haiti_-_Bonus_Disc_-_10_Maestro_Walter%27s_Brass_Band_-_MIS%C3%89RICORDE_INSONDABLE.ogg.mp3",
-      "downloadable": true,
-      "author": "Félix Blume",
-      "license": {
-        "id": "CC-BY-3.0",
-        "name": "CC BY 3.0",
-        "url": "https://creativecommons.org/licenses/by/3.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 112.897
     },
     {
       "id": "strudel:dirt-samples/sax/1",
@@ -137,29 +45,6 @@
       ]
     },
     {
-      "id": "wikimediacommons:Illinois_Brass_Band_-_05_-_Douglas_Mephistopheles.ogg",
-      "provider": "wikimediacommons",
-      "title": "Illinois Brass Band - 05 - Douglas Mephistopheles",
-      "category": "brass",
-      "url": "https://commons.wikimedia.org/wiki/File:Illinois_Brass_Band_-_05_-_Douglas_Mephistopheles.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/fc/Illinois_Brass_Band_-_05_-_Douglas_Mephistopheles.ogg/Illinois_Brass_Band_-_05_-_Douglas_Mephistopheles.ogg.mp3",
-      "downloadable": true,
-      "author": "Illinois Brass Band",
-      "license": {
-        "id": "CC0-1.0",
-        "name": "CC0 1.0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 195.976
-    },
-    {
       "id": "strudel:dirt-samples/sax/2",
       "provider": "strudel",
       "title": "Dirt-Samples · sax · 2",
@@ -176,29 +61,6 @@
       "formats": [
         "wav"
       ]
-    },
-    {
-      "id": "wikimediacommons:Félix_Blume_-_Death_in_Haiti_-_Bonus_Disc_-_03_Maestro_Walter's_Brass_Band_-_TRAVÈSE_DEZÈ_A.ogg",
-      "provider": "wikimediacommons",
-      "title": "Félix Blume - Death in Haiti - Bonus Disc - 03 Maestro Walter's Brass Band - TRAVÈSE DEZÈ A",
-      "category": "brass",
-      "url": "https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Blume_-_Death_in_Haiti_-_Bonus_Disc_-_03_Maestro_Walter%27s_Brass_Band_-_TRAV%C3%88SE_DEZ%C3%88_A.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/5f/F%C3%A9lix_Blume_-_Death_in_Haiti_-_Bonus_Disc_-_03_Maestro_Walter%27s_Brass_Band_-_TRAV%C3%88SE_DEZ%C3%88_A.ogg/F%C3%A9lix_Blume_-_Death_in_Haiti_-_Bonus_Disc_-_03_Maestro_Walter%27s_Brass_Band_-_TRAV%C3%88SE_DEZ%C3%88_A.ogg.mp3",
-      "downloadable": true,
-      "author": "Félix Blume",
-      "license": {
-        "id": "CC-BY-3.0",
-        "name": "CC BY 3.0",
-        "url": "https://creativecommons.org/licenses/by/3.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 330.255
     },
     {
       "id": "strudel:dirt-samples/sax/3",
@@ -219,29 +81,6 @@
       ]
     },
     {
-      "id": "wikimediacommons:Es_ist_ein_Ros_entsprungen_brass_ensemble.ogg",
-      "provider": "wikimediacommons",
-      "title": "Es ist ein Ros entsprungen brass ensemble",
-      "category": "brass",
-      "url": "https://commons.wikimedia.org/wiki/File:Es_ist_ein_Ros_entsprungen_brass_ensemble.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/eb/Es_ist_ein_Ros_entsprungen_brass_ensemble.ogg/Es_ist_ein_Ros_entsprungen_brass_ensemble.ogg.mp3",
-      "downloadable": true,
-      "author": "Michel Rondeau",
-      "license": {
-        "id": "CC-BY-SA-3.0",
-        "name": "CC BY-SA 3.0",
-        "url": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "verdict": "restricted",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 131.776
-    },
-    {
       "id": "strudel:dirt-samples/sax/4",
       "provider": "strudel",
       "title": "Dirt-Samples · sax · 4",
@@ -258,28 +97,6 @@
       "formats": [
         "wav"
       ]
-    },
-    {
-      "id": "wikimediacommons:Gwyr_Harlech_-_Nfd_Brass_Band.ogg",
-      "provider": "wikimediacommons",
-      "title": "Gwyr Harlech - Nfd Brass Band",
-      "category": "brass",
-      "url": "https://commons.wikimedia.org/wiki/File:Gwyr_Harlech_-_Nfd_Brass_Band.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/42/Gwyr_Harlech_-_Nfd_Brass_Band.ogg/Gwyr_Harlech_-_Nfd_Brass_Band.ogg.mp3",
-      "downloadable": true,
-      "license": {
-        "id": "CC-BY-SA-3.0",
-        "name": "CC BY-SA 3.0",
-        "url": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "verdict": "restricted",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 30
     },
     {
       "id": "strudel:dirt-samples/sax/5",
@@ -300,29 +117,6 @@
       ]
     },
     {
-      "id": "wikimediacommons:Félix_Blume_-_Death_in_Haiti_-_Bonus_Disc_-_14_Maestro_Midouin's_Brass_Band_-_LA_SEMENCE_D'ICI_BAS.ogg",
-      "provider": "wikimediacommons",
-      "title": "Félix Blume - Death in Haiti - Bonus Disc - 14 Maestro Midouin's Brass Band - LA SEMENCE D'ICI BAS",
-      "category": "brass",
-      "url": "https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Blume_-_Death_in_Haiti_-_Bonus_Disc_-_14_Maestro_Midouin%27s_Brass_Band_-_LA_SEMENCE_D%27ICI_BAS.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/9b/F%C3%A9lix_Blume_-_Death_in_Haiti_-_Bonus_Disc_-_14_Maestro_Midouin%27s_Brass_Band_-_LA_SEMENCE_D%27ICI_BAS.ogg/F%C3%A9lix_Blume_-_Death_in_Haiti_-_Bonus_Disc_-_14_Maestro_Midouin%27s_Brass_Band_-_LA_SEMENCE_D%27ICI_BAS.ogg.mp3",
-      "downloadable": true,
-      "author": "Félix Blume",
-      "license": {
-        "id": "CC-BY-3.0",
-        "name": "CC BY 3.0",
-        "url": "https://creativecommons.org/licenses/by/3.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 258.935
-    },
-    {
       "id": "strudel:dirt-samples/sax/6",
       "provider": "strudel",
       "title": "Dirt-Samples · sax · 6",
@@ -339,29 +133,6 @@
       "formats": [
         "wav"
       ]
-    },
-    {
-      "id": "wikimediacommons:Félix_Blume_-_Death_in_Haiti_-_Bonus_Disc_-_17_Maestro_Walter's_Brass_Band,_Final_March_-_JEZI_OU_KONNEN.ogg",
-      "provider": "wikimediacommons",
-      "title": "Félix Blume - Death in Haiti - Bonus Disc - 17 Maestro Walter's Brass Band, Final March - JEZI OU KONNEN",
-      "category": "brass",
-      "url": "https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Blume_-_Death_in_Haiti_-_Bonus_Disc_-_17_Maestro_Walter%27s_Brass_Band,_Final_March_-_JEZI_OU_KONNEN.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/6e/F%C3%A9lix_Blume_-_Death_in_Haiti_-_Bonus_Disc_-_17_Maestro_Walter%27s_Brass_Band%2C_Final_March_-_JEZI_OU_KONNEN.ogg/F%C3%A9lix_Blume_-_Death_in_Haiti_-_Bonus_Disc_-_17_Maestro_Walter%27s_Brass_Band%2C_Final_March_-_JEZI_OU_KONNEN.ogg.mp3",
-      "downloadable": true,
-      "author": "Félix Blume",
-      "license": {
-        "id": "CC-BY-3.0",
-        "name": "CC BY 3.0",
-        "url": "https://creativecommons.org/licenses/by/3.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 93.482
     },
     {
       "id": "strudel:vcsl/saxello/0",
@@ -386,28 +157,6 @@
       ]
     },
     {
-      "id": "wikimediacommons:Suo-Gan_-_Nfd_Brass_Band.ogg",
-      "provider": "wikimediacommons",
-      "title": "Suo-Gan - Nfd Brass Band",
-      "category": "brass",
-      "url": "https://commons.wikimedia.org/wiki/File:Suo-Gan_-_Nfd_Brass_Band.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/27/Suo-Gan_-_Nfd_Brass_Band.ogg/Suo-Gan_-_Nfd_Brass_Band.ogg.mp3",
-      "downloadable": true,
-      "license": {
-        "id": "CC-BY-SA-3.0",
-        "name": "CC BY-SA 3.0",
-        "url": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "verdict": "restricted",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 30
-    },
-    {
       "id": "strudel:vcsl/saxello/1",
       "provider": "strudel",
       "title": "VCSL · saxello A#3 · 1",
@@ -430,29 +179,6 @@
       ]
     },
     {
-      "id": "wikimediacommons:America_-_Ceremonial_Brass_-_United_States_Air_Force_Band.mp3",
-      "provider": "wikimediacommons",
-      "title": "America - Ceremonial Brass - United States Air Force Band",
-      "category": "brass",
-      "url": "https://commons.wikimedia.org/wiki/File:America_-_Ceremonial_Brass_-_United_States_Air_Force_Band.mp3",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/2/22/America_-_Ceremonial_Brass_-_United_States_Air_Force_Band.mp3",
-      "downloadable": true,
-      "author": "Composition: Jari Villanueva, traditional; Performance: United States Air Force Band, Ceremonial Brass and Concert Band;",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 141.33
-    },
-    {
       "id": "strudel:dirt-samples/sax/7",
       "provider": "strudel",
       "title": "Dirt-Samples · sax · 7",
@@ -469,28 +195,6 @@
       "formats": [
         "wav"
       ]
-    },
-    {
-      "id": "wikimediacommons:Hunting_of_the_Hare_-_Nfd_Brass_Band.ogg",
-      "provider": "wikimediacommons",
-      "title": "Hunting of the Hare - Nfd Brass Band",
-      "category": "brass",
-      "url": "https://commons.wikimedia.org/wiki/File:Hunting_of_the_Hare_-_Nfd_Brass_Band.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/bb/Hunting_of_the_Hare_-_Nfd_Brass_Band.ogg/Hunting_of_the_Hare_-_Nfd_Brass_Band.ogg.mp3",
-      "downloadable": true,
-      "license": {
-        "id": "CC-BY-SA-3.0",
-        "name": "CC BY-SA 3.0",
-        "url": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "verdict": "restricted",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 30
     },
     {
       "id": "strudel:vcsl/saxello/2",
@@ -513,29 +217,6 @@
       "formats": [
         "wav"
       ]
-    },
-    {
-      "id": "wikimediacommons:El_Capitan_-_Ceremonial_Brass_-_United_States_Air_Force_Band.mp3",
-      "provider": "wikimediacommons",
-      "title": "El Capitan - Ceremonial Brass - United States Air Force Band",
-      "category": "brass",
-      "url": "https://commons.wikimedia.org/wiki/File:El_Capitan_-_Ceremonial_Brass_-_United_States_Air_Force_Band.mp3",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/4/42/El_Capitan_-_Ceremonial_Brass_-_United_States_Air_Force_Band.mp3",
-      "downloadable": true,
-      "author": "Composition: John Philip Sousa; Performance: United States Air Force Band, Ceremonial Brass and Concert Band; Recording:",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 145.875
     },
     {
       "id": "strudel:vcsl/saxello/3",
@@ -625,28 +306,6 @@
         "wav"
       ],
       "durationSec": 4.117
-    },
-    {
-      "id": "openverse:418b700c-540f-49c8-a680-a9b2be5cdfc3",
-      "provider": "openverse",
-      "title": "National anthem of the Khmer Republic (brass instrumental)",
-      "category": "brass",
-      "url": "https://commons.wikimedia.org/w/index.php?curid=176333662",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/National_anthem_of_the_Khmer_Republic_%28brass_instrumental%29.ogg",
-      "downloadable": true,
-      "author": "MakeLife2013Again",
-      "license": {
-        "id": "CC0-1.0",
-        "name": "CC0 1.0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "ogg"
-      ],
-      "durationSec": 39.999
     },
     {
       "id": "openverse:5d44dcfe-3c83-4401-97fc-d1846a58621e",
@@ -786,6 +445,170 @@
         "mp3"
       ],
       "durationSec": 40.791
+    },
+    {
+      "id": "openverse:b7c356a3-59c5-4813-baf8-06b16383844e",
+      "provider": "openverse",
+      "title": "Brass band plays mixture of Russian hit songs at the riverfront of Astana, Jul 16, XY mics.wav",
+      "category": "brass",
+      "url": "https://freesound.org/people/gladkiy/sounds/350355",
+      "previewUrl": "https://cdn.freesound.org/previews/350/350355_2364707-hq.mp3",
+      "downloadable": true,
+      "form": "one-shot",
+      "author": "gladkiy",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 353.051
+    },
+    {
+      "id": "openverse:24f50ab6-5913-4ea5-bdfe-76be6a578e7d",
+      "provider": "openverse",
+      "title": "ORGAN-BRASS END IN G 001.wav",
+      "category": "brass",
+      "url": "https://freesound.org/people/sandyrb/sounds/85894",
+      "previewUrl": "https://cdn.freesound.org/previews/85/85894_14771-hq.mp3",
+      "downloadable": true,
+      "author": "sandyrb",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 4.579
+    },
+    {
+      "id": "openverse:d5fc353b-19b1-4901-9111-a5fe52ccfb8b",
+      "provider": "openverse",
+      "title": "Brass bullet shell casing drop onto concrete, multiple takes",
+      "category": "brass",
+      "url": "https://freesound.org/people/Eipeiknip/sounds/210102",
+      "previewUrl": "https://cdn.freesound.org/previews/210/210102_3278936-hq.mp3",
+      "downloadable": true,
+      "form": "one-shot",
+      "author": "Eipeiknip",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "mp3"
+      ],
+      "durationSec": 14.041
+    },
+    {
+      "id": "openverse:b1597417-58cb-4f66-b7bb-66d234ccf974",
+      "provider": "openverse",
+      "title": "Brass Wedding Band - China.wav",
+      "category": "brass",
+      "url": "https://freesound.org/people/RTB45/sounds/185552",
+      "previewUrl": "https://cdn.freesound.org/previews/185/185552_2409224-hq.mp3",
+      "downloadable": true,
+      "author": "RTB45",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 409.646
+    },
+    {
+      "id": "openverse:53522d44-d3af-47c0-aeba-0e9b6b3e4327",
+      "provider": "openverse",
+      "title": "01047 brass orchestra marching in.wav",
+      "category": "brass",
+      "url": "https://freesound.org/people/Robinhood76/sounds/72694",
+      "previewUrl": "https://cdn.freesound.org/previews/72/72694_321967-hq.mp3",
+      "downloadable": true,
+      "author": "Robinhood76",
+      "license": {
+        "id": "CC-BY-NC-4.0",
+        "name": "CC BY-NC 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "verdict": "no",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 253.947
+    },
+    {
+      "id": "openverse:c0427aba-5349-4fed-82a1-c5d966bda3b5",
+      "provider": "openverse",
+      "title": "Orchestral Brass Hits, note E, 140BPM",
+      "category": "brass",
+      "url": "https://freesound.org/people/copyc4t/sounds/248244",
+      "previewUrl": "https://cdn.freesound.org/previews/248/248244_1904290-hq.mp3",
+      "downloadable": true,
+      "form": "loop",
+      "author": "copyc4t",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "bpm": 140,
+      "durationSec": 10.284
+    },
+    {
+      "id": "openverse:4067cb7d-a9a8-4c33-acd4-3990e496251d",
+      "provider": "openverse",
+      "title": "04457 dangerous cinematic brass theme.wav",
+      "category": "brass",
+      "url": "https://freesound.org/people/Robinhood76/sounds/189269",
+      "previewUrl": "https://cdn.freesound.org/previews/189/189269_321967-hq.mp3",
+      "downloadable": true,
+      "author": "Robinhood76",
+      "license": {
+        "id": "CC-BY-NC-4.0",
+        "name": "CC BY-NC 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "verdict": "no",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 24.988
     }
   ]
 }

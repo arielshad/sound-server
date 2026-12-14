@@ -6,31 +6,8 @@
       "synth.pad"
     ]
   },
-  "updatedAt": "2026-10-23T09:44:41.556Z",
+  "updatedAt": "2026-12-14T21:44:52.645Z",
   "samples": [
-    {
-      "id": "wikimediacommons:Patro_nia_(PAD).ogg",
-      "provider": "wikimediacommons",
-      "title": "Patro nia (PAD)",
-      "category": "synth.pad",
-      "url": "https://commons.wikimedia.org/wiki/File:Patro_nia_(PAD).ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/74/Patro_nia_%28PAD%29.ogg/Patro_nia_%28PAD%29.ogg.mp3",
-      "downloadable": true,
-      "author": "Petr Adam Dohnálek",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 32.824
-    },
     {
       "id": "orangefreesounds:56930",
       "provider": "orangefreesounds",
@@ -91,32 +68,6 @@
         "verdict": "check-terms"
       },
       "free": true
-    },
-    {
-      "id": "wikimediacommons:Papercut_PAD_100_bpm.wav",
-      "provider": "wikimediacommons",
-      "title": "Papercut PAD 100 bpm",
-      "category": "synth.pad",
-      "url": "https://commons.wikimedia.org/wiki/File:Papercut_PAD_100_bpm.wav",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/31/Papercut_PAD_100_bpm.wav/Papercut_PAD_100_bpm.wav.mp3",
-      "downloadable": true,
-      "form": "loop",
-      "author": "The Rubicon Delta",
-      "license": {
-        "id": "CC-BY-3.0",
-        "name": "CC BY 3.0",
-        "url": "https://creativecommons.org/licenses/by/3.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "wav",
-        "mp3",
-        "ogg"
-      ],
-      "bpm": 100,
-      "durationSec": 76.8
     },
     {
       "id": "orangefreesounds:46131",
@@ -180,29 +131,6 @@
       "free": true
     },
     {
-      "id": "wikimediacommons:Dark_Pad_(ISRC_USUAN1100269).mp3",
-      "provider": "wikimediacommons",
-      "title": "Dark Pad (ISRC USUAN1100269)",
-      "category": "synth.pad",
-      "url": "https://commons.wikimedia.org/wiki/File:Dark_Pad_(ISRC_USUAN1100269).mp3",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Dark_Pad_%28ISRC_USUAN1100269%29.mp3",
-      "downloadable": true,
-      "author": "Kevin MacLeod",
-      "license": {
-        "id": "CC-BY-3.0",
-        "name": "CC BY 3.0",
-        "url": "https://creativecommons.org/licenses/by/3.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 64.653
-    },
-    {
       "id": "orangefreesounds:41081",
       "provider": "orangefreesounds",
       "title": "5th Pad Synth loop 120 bpm",
@@ -262,29 +190,6 @@
         "verdict": "check-terms"
       },
       "free": true
-    },
-    {
-      "id": "wikimediacommons:Paddy_Pad_(Antti_Luode).mp3",
-      "provider": "wikimediacommons",
-      "title": "Paddy Pad (Antti Luode)",
-      "category": "synth.pad",
-      "url": "https://commons.wikimedia.org/wiki/File:Paddy_Pad_(Antti_Luode).mp3",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/2/26/Paddy_Pad_%28Antti_Luode%29.mp3",
-      "downloadable": true,
-      "author": "Antti Luode",
-      "license": {
-        "id": "CC-BY-3.0",
-        "name": "CC BY 3.0",
-        "url": "https://creativecommons.org/licenses/by/3.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 242.651
     },
     {
       "id": "orangefreesounds:28436",
@@ -349,29 +254,6 @@
       "free": true
     },
     {
-      "id": "wikimediacommons:Gated_pad_(Antti_Luode).mp3",
-      "provider": "wikimediacommons",
-      "title": "Gated pad (Antti Luode)",
-      "category": "synth.pad",
-      "url": "https://commons.wikimedia.org/wiki/File:Gated_pad_(Antti_Luode).mp3",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Gated_pad_%28Antti_Luode%29.mp3",
-      "downloadable": true,
-      "author": "Antti Luode",
-      "license": {
-        "id": "CC-BY-3.0",
-        "name": "CC BY 3.0",
-        "url": "https://creativecommons.org/licenses/by/3.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 190.224
-    },
-    {
       "id": "orangefreesounds:2630",
       "provider": "orangefreesounds",
       "title": "Air Pad Synth Loop",
@@ -417,30 +299,6 @@
       ]
     },
     {
-      "id": "wikimediacommons:Pad_-_searching_(Gravity_Sound).wav",
-      "provider": "wikimediacommons",
-      "title": "Pad - searching (Gravity Sound)",
-      "category": "synth.pad",
-      "url": "https://commons.wikimedia.org/wiki/File:Pad_-_searching_(Gravity_Sound).wav",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/9c/Pad_-_searching_%28Gravity_Sound%29.wav/Pad_-_searching_%28Gravity_Sound%29.wav.mp3",
-      "downloadable": true,
-      "author": "Gravity Sound",
-      "license": {
-        "id": "CC-BY-4.0",
-        "name": "CC BY 4.0",
-        "url": "https://creativecommons.org/licenses/by/4.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "wav",
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 14.328
-    },
-    {
       "id": "strudel:dough-samples/pad/2",
       "provider": "strudel",
       "title": "Dough Samples · pad · 2",
@@ -458,29 +316,6 @@
       "formats": [
         "wav"
       ]
-    },
-    {
-      "id": "wikimediacommons:Cinematic_Pad_(Antti_Luode).mp3",
-      "provider": "wikimediacommons",
-      "title": "Cinematic Pad (Antti Luode)",
-      "category": "synth.pad",
-      "url": "https://commons.wikimedia.org/wiki/File:Cinematic_Pad_(Antti_Luode).mp3",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/4/46/Cinematic_Pad_%28Antti_Luode%29.mp3",
-      "downloadable": true,
-      "author": "Antti Luode",
-      "license": {
-        "id": "CC-BY-3.0",
-        "name": "CC BY 3.0",
-        "url": "https://creativecommons.org/licenses/by/3.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 277.159
     },
     {
       "id": "strudel:dough-samples/pad/3",
@@ -502,29 +337,6 @@
       ]
     },
     {
-      "id": "wikimediacommons:Chorus_on_synth_pad_(Surge_vst_+_amplitube_digital_chorus_stereo).ogg",
-      "provider": "wikimediacommons",
-      "title": "Chorus on synth pad (Surge vst + amplitube digital chorus stereo)",
-      "category": "synth.pad",
-      "url": "https://commons.wikimedia.org/wiki/File:Chorus_on_synth_pad_(Surge_vst_%2B_amplitube_digital_chorus_stereo).ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/61/Chorus_on_synth_pad_%28Surge_vst_%2B_amplitube_digital_chorus_stereo%29.ogg/Chorus_on_synth_pad_%28Surge_vst_%2B_amplitube_digital_chorus_stereo%29.ogg.mp3",
-      "downloadable": true,
-      "author": "Skimel",
-      "license": {
-        "id": "CC-BY-SA-4.0",
-        "name": "CC BY-SA 4.0",
-        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "verdict": "restricted",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 14.5
-    },
-    {
       "id": "strudel:dough-samples/pad/4",
       "provider": "strudel",
       "title": "Dough Samples · pad · 4",
@@ -542,30 +354,6 @@
       "formats": [
         "wav"
       ]
-    },
-    {
-      "id": "wikimediacommons:Pad_-_stranded_in_space_(Gravity_Sound).wav",
-      "provider": "wikimediacommons",
-      "title": "Pad - stranded in space (Gravity Sound)",
-      "category": "synth.pad",
-      "url": "https://commons.wikimedia.org/wiki/File:Pad_-_stranded_in_space_(Gravity_Sound).wav",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/19/Pad_-_stranded_in_space_%28Gravity_Sound%29.wav/Pad_-_stranded_in_space_%28Gravity_Sound%29.wav.mp3",
-      "downloadable": true,
-      "author": "Gravity Sound",
-      "license": {
-        "id": "CC-BY-4.0",
-        "name": "CC BY 4.0",
-        "url": "https://creativecommons.org/licenses/by/4.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "wav",
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 14.328
     },
     {
       "id": "orangefreesounds:13645",
@@ -613,30 +401,6 @@
       ]
     },
     {
-      "id": "wikimediacommons:Artemis_II_Live_Launch_Coverage_-_Pad_CS6_(KSC-20260401-AU-LMM01-0001-Artemis_II_Live_Launch_Coverage_Pad_CS6).wav",
-      "provider": "wikimediacommons",
-      "title": "Artemis II Live Launch Coverage - Pad CS6 (KSC-20260401-AU-LMM01-0001-Artemis II Live Launch Coverage Pad CS6)",
-      "category": "synth.pad",
-      "url": "https://commons.wikimedia.org/wiki/File:Artemis_II_Live_Launch_Coverage_-_Pad_CS6_(KSC-20260401-AU-LMM01-0001-Artemis_II_Live_Launch_Coverage_Pad_CS6).wav",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/1b/Artemis_II_Live_Launch_Coverage_-_Pad_CS6_%28KSC-20260401-AU-LMM01-0001-Artemis_II_Live_Launch_Coverage_Pad_CS6%29.wav/Artemis_II_Live_Launch_Coverage_-_Pad_CS6_%28KSC-20260401-AU-LMM01-0001-Artemis_II_Live_Launch_Coverage_Pad_CS6%29.wav.mp3",
-      "downloadable": true,
-      "author": "NASA Kennedy Space Center",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "wav",
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 884.088
-    },
-    {
       "id": "strudel:dough-samples/pad/6",
       "provider": "strudel",
       "title": "Dough Samples · pad · 6",
@@ -654,30 +418,6 @@
       "formats": [
         "wav"
       ]
-    },
-    {
-      "id": "wikimediacommons:Artemis_II_Live_Launch_Coverage_-_Pad_Camera_Site_2_(KSC-20260401-AU-LMM01-0001-Artemis_II_Live_Launch_Coverage_Pad_CS2).wav",
-      "provider": "wikimediacommons",
-      "title": "Artemis II Live Launch Coverage - Pad Camera Site 2 (KSC-20260401-AU-LMM01-0001-Artemis II Live Launch Coverage Pad CS2)",
-      "category": "synth.pad",
-      "url": "https://commons.wikimedia.org/wiki/File:Artemis_II_Live_Launch_Coverage_-_Pad_Camera_Site_2_(KSC-20260401-AU-LMM01-0001-Artemis_II_Live_Launch_Coverage_Pad_CS2).wav",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/fe/Artemis_II_Live_Launch_Coverage_-_Pad_Camera_Site_2_%28KSC-20260401-AU-LMM01-0001-Artemis_II_Live_Launch_Coverage_Pad_CS2%29.wav/Artemis_II_Live_Launch_Coverage_-_Pad_Camera_Site_2_%28KSC-20260401-AU-LMM01-0001-Artemis_II_Live_Launch_Coverage_Pad_CS2%29.wav.mp3",
-      "downloadable": true,
-      "author": "NASA Kennedy Space Center",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "wav",
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 896.856
     },
     {
       "id": "strudel:dough-samples/pad/7",
@@ -699,30 +439,6 @@
       ]
     },
     {
-      "id": "wikimediacommons:Artemis_II_Live_Launch_Coverage_-_Pad_Camera_Site_1_(KSC-20260401-AU-LMM01-0001-Artemis_II_Live_Launch_Coverage_Pad_CS1).wav",
-      "provider": "wikimediacommons",
-      "title": "Artemis II Live Launch Coverage - Pad Camera Site 1 (KSC-20260401-AU-LMM01-0001-Artemis II Live Launch Coverage Pad CS1)",
-      "category": "synth.pad",
-      "url": "https://commons.wikimedia.org/wiki/File:Artemis_II_Live_Launch_Coverage_-_Pad_Camera_Site_1_(KSC-20260401-AU-LMM01-0001-Artemis_II_Live_Launch_Coverage_Pad_CS1).wav",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/ef/Artemis_II_Live_Launch_Coverage_-_Pad_Camera_Site_1_%28KSC-20260401-AU-LMM01-0001-Artemis_II_Live_Launch_Coverage_Pad_CS1%29.wav/Artemis_II_Live_Launch_Coverage_-_Pad_Camera_Site_1_%28KSC-20260401-AU-LMM01-0001-Artemis_II_Live_Launch_Coverage_Pad_CS1%29.wav.mp3",
-      "downloadable": true,
-      "author": "NASA Kennedy Space Center",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "wav",
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 896.856
-    },
-    {
       "id": "strudel:dough-samples/pad/8",
       "provider": "strudel",
       "title": "Dough Samples · pad · 8",
@@ -742,30 +458,6 @@
       ]
     },
     {
-      "id": "wikimediacommons:SpaceX_CLPS_IM-2_Live_Launch_Coverage_-_Pad_Mic_1_(1),_Pad_Mic_2_(2)_(KSC-20250226-AU-ILW01-0002-SpaceX_CLPS_IM-2_Live_Launch_Coverage_PadMic-1_PadMic-2).wav",
-      "provider": "wikimediacommons",
-      "title": "SpaceX CLPS IM-2 Live Launch Coverage - Pad Mic 1 (1), Pad Mic 2 (2) (KSC-20250226-AU-ILW01-0002-SpaceX CLPS IM-2 Live Launch Coverage PadMic-1 PadMic-2)",
-      "category": "synth.pad",
-      "url": "https://commons.wikimedia.org/wiki/File:SpaceX_CLPS_IM-2_Live_Launch_Coverage_-_Pad_Mic_1_(1),_Pad_Mic_2_(2)_(KSC-20250226-AU-ILW01-0002-SpaceX_CLPS_IM-2_Live_Launch_Coverage_PadMic-1_PadMic-2).wav",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c1/SpaceX_CLPS_IM-2_Live_Launch_Coverage_-_Pad_Mic_1_%281%29%2C_Pad_Mic_2_%282%29_%28KSC-20250226-AU-ILW01-0002-SpaceX_CLPS_IM-2_Live_Launch_Coverage_PadMic-1_PadMic-2%29.wav/SpaceX_CLPS_IM-2_Live_Launch_Coverage_-_Pad_Mic_1_%281%29%2C_Pad_Mic_2_%282%29_%28KSC-20250226-AU-ILW01-0002-SpaceX_CLPS_IM-2_Live_Launch_Coverage_PadMic-1_PadMic-2%29.wav.mp3",
-      "downloadable": true,
-      "author": "NASA Kennedy Space Center",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "wav",
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 260.629
-    },
-    {
       "id": "strudel:dough-samples/pad/9",
       "provider": "strudel",
       "title": "Dough Samples · pad · 9",
@@ -783,6 +475,302 @@
       "formats": [
         "wav"
       ]
+    },
+    {
+      "id": "openverse:68e950c0-a4e0-47b8-a337-a7453e4a2c5f",
+      "provider": "openverse",
+      "title": "Angelic Pad Loop.wav",
+      "category": "synth.pad",
+      "url": "https://freesound.org/people/PhonZz/sounds/242773",
+      "previewUrl": "https://cdn.freesound.org/previews/242/242773_3946286-hq.mp3",
+      "downloadable": true,
+      "form": "loop",
+      "author": "PhonZz",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 1088
+    },
+    {
+      "id": "openverse:f5ff968a-81de-4071-b814-f1b6ffb7996e",
+      "provider": "openverse",
+      "title": "Stars Collide - Blur Pad 1.wav",
+      "category": "synth.pad",
+      "url": "https://freesound.org/people/Karma-Ron/sounds/238623",
+      "previewUrl": "https://cdn.freesound.org/previews/238/238623_16058-hq.mp3",
+      "downloadable": true,
+      "author": "Karma-Ron",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 42.904
+    },
+    {
+      "id": "openverse:d078643e-ef6c-448d-a671-eda2fa6f1c8e",
+      "provider": "openverse",
+      "title": "meditation pad",
+      "category": "synth.pad",
+      "url": "https://freesound.org/people/artefakt/sounds/342599",
+      "previewUrl": "https://cdn.freesound.org/previews/342/342599_14304-hq.mp3",
+      "downloadable": true,
+      "author": "artefakt",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 166
+    },
+    {
+      "id": "openverse:40a92218-2149-411f-8ee0-50a092a4f621",
+      "provider": "openverse",
+      "title": "Football Practice Huddle, Pad Hits & Sack.wav",
+      "category": "synth.pad",
+      "url": "https://freesound.org/people/phillyfan972/sounds/322927",
+      "previewUrl": "https://cdn.freesound.org/previews/322/322927_2383873-hq.mp3",
+      "downloadable": true,
+      "form": "one-shot",
+      "author": "phillyfan972",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 29.329
+    },
+    {
+      "id": "opengameart:spherator-fm-vst-vst3-audio-unit-4-operator-frequency-modulation-synthesizer-leads-pads",
+      "provider": "opengameart",
+      "title": "Spherator FM VST VST3 Audio Unit. 4-Operator Frequency Modulation Synthesizer: Leads, Pads, Basses, Keys, Atmos Textures",
+      "category": "synth.pad",
+      "url": "https://opengameart.org/content/spherator-fm-vst-vst3-audio-unit-4-operator-frequency-modulation-synthesizer-leads-pads",
+      "previewUrl": "https://opengameart.org/sites/default/files/spheratorfm-37-pad-gravitational-waves.mp3",
+      "downloadable": true,
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/audio_preview/spheratorfm-37-pad-gravitational-waves.mp3.png",
+      "license": {
+        "id": "LicenseRef-OpenGameArt-per-item-licence",
+        "name": "OpenGameArt per-item licence",
+        "url": "https://opengameart.org/content/faq",
+        "verdict": "check-terms"
+      },
+      "free": true,
+      "key": "F major"
+    },
+    {
+      "id": "openverse:be562008-d5e9-428e-8002-f0a3d273f7ef",
+      "provider": "openverse",
+      "title": "Synth Pad Dreamy Mystical",
+      "category": "synth.pad",
+      "url": "https://freesound.org/people/orangefreesounds/sounds/244000",
+      "previewUrl": "https://cdn.freesound.org/previews/244/244000_4388723-hq.mp3",
+      "downloadable": true,
+      "author": "orangefreesounds",
+      "license": {
+        "id": "CC-BY-NC-3.0",
+        "name": "CC BY-NC 3.0",
+        "url": "https://creativecommons.org/licenses/by-nc/3.0/",
+        "verdict": "no",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 70.087
+    },
+    {
+      "id": "openverse:e2672eae-b10d-42cd-a1e6-95f7a0720dcd",
+      "provider": "openverse",
+      "title": "VHS warm pad",
+      "category": "synth.pad",
+      "url": "https://freesound.org/people/SamplingSamTheMarylandMan/sounds/468033",
+      "previewUrl": "https://cdn.freesound.org/previews/468/468033_7956624-hq.mp3",
+      "downloadable": true,
+      "form": "preset",
+      "author": "SamplingSamTheMarylandMan",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 134.4
+    },
+    {
+      "id": "openverse:04211b58-1d75-438f-bf10-b8ef118c4e8e",
+      "provider": "openverse",
+      "title": "Long Ambient Pad",
+      "category": "synth.pad",
+      "url": "https://freesound.org/people/indigo.cloud/sounds/254856",
+      "previewUrl": "https://cdn.freesound.org/previews/254/254856_4680767-hq.mp3",
+      "downloadable": true,
+      "author": "indigo.cloud",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 48.015
+    },
+    {
+      "id": "openverse:22d15062-0de2-44ac-9cc3-b3cbc7138b20",
+      "provider": "openverse",
+      "title": "Pad - stretched organ.wav",
+      "category": "synth.pad",
+      "url": "https://freesound.org/people/Karma-Ron/sounds/268025",
+      "previewUrl": "https://cdn.freesound.org/previews/268/268025_16058-hq.mp3",
+      "downloadable": true,
+      "author": "Karma-Ron",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 103.092
+    },
+    {
+      "id": "openverse:4014db8e-268a-4f5c-9e56-8178bc6dd394",
+      "provider": "openverse",
+      "title": "sad pad looping (consolidated).wav",
+      "category": "synth.pad",
+      "url": "https://freesound.org/people/SamplingSamTheMarylandMan/sounds/466300",
+      "previewUrl": "https://cdn.freesound.org/previews/466/466300_7956624-hq.mp3",
+      "downloadable": true,
+      "author": "SamplingSamTheMarylandMan",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 80.842
+    },
+    {
+      "id": "openverse:cf904058-137f-4eab-b585-c5ed3ab867eb",
+      "provider": "openverse",
+      "title": "soft pad 4.wav",
+      "category": "synth.pad",
+      "url": "https://freesound.org/people/LS/sounds/25010",
+      "previewUrl": "https://cdn.freesound.org/previews/25/25010_12368-hq.mp3",
+      "downloadable": true,
+      "author": "LS",
+      "license": {
+        "id": "CC-BY-3.0",
+        "name": "CC BY 3.0",
+        "url": "https://creativecommons.org/licenses/by/3.0/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 7.559
+    },
+    {
+      "id": "openverse:add7a3e8-1d27-4bf9-af5f-3a71bb06a211",
+      "provider": "openverse",
+      "title": "Nl-pad",
+      "category": "synth.pad",
+      "url": "https://commons.wikimedia.org/w/index.php?curid=1976587",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Nl-pad.ogg",
+      "downloadable": true,
+      "author": "No machine-readable author provided. Jcwf assumed (based on copyright claims).",
+      "license": {
+        "id": "CC-BY-SA-3.0",
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "verdict": "restricted",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "ogg"
+      ],
+      "durationSec": 8.428
+    },
+    {
+      "id": "openverse:e09f37c4-d641-446d-81f5-cdac280ede2c",
+      "provider": "openverse",
+      "title": "soft pad 2.wav",
+      "category": "synth.pad",
+      "url": "https://freesound.org/people/LS/sounds/25008",
+      "previewUrl": "https://cdn.freesound.org/previews/25/25008_12368-hq.mp3",
+      "downloadable": true,
+      "author": "LS",
+      "license": {
+        "id": "CC-BY-3.0",
+        "name": "CC BY 3.0",
+        "url": "https://creativecommons.org/licenses/by/3.0/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 3.779
     }
   ]
 }

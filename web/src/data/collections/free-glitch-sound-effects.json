@@ -6,32 +6,8 @@
       "fx.glitch"
     ]
   },
-  "updatedAt": "2026-10-23T09:40:01.476Z",
+  "updatedAt": "2026-12-14T21:41:56.835Z",
   "samples": [
-    {
-      "id": "wikimediacommons:Alexi_Action_-_Lifelike_(Dark_Glitch_Technology_Background_Music).opus",
-      "provider": "wikimediacommons",
-      "title": "Alexi Action - Lifelike (Dark Glitch Technology Background Music)",
-      "category": "fx.glitch",
-      "url": "https://commons.wikimedia.org/wiki/File:Alexi_Action_-_Lifelike_(Dark_Glitch_Technology_Background_Music).opus",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c4/Alexi_Action_-_Lifelike_%28Dark_Glitch_Technology_Background_Music%29.opus/Alexi_Action_-_Lifelike_%28Dark_Glitch_Technology_Background_Music%29.opus.mp3",
-      "downloadable": true,
-      "author": "Alexi Action",
-      "license": {
-        "id": "CC-BY-3.0",
-        "name": "CC BY 3.0",
-        "url": "https://creativecommons.org/licenses/by/3.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "opus",
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 144.021
-    },
     {
       "id": "strudel:dirt-samples/glitch/1",
       "provider": "strudel",
@@ -89,30 +65,6 @@
         "verdict": "check-terms"
       },
       "free": true
-    },
-    {
-      "id": "wikimediacommons:Glitch_by_Wuzzy_(Minetest)_glitch_abilities_powerslide.ogg",
-      "provider": "wikimediacommons",
-      "title": "Glitch by Wuzzy (Minetest) glitch abilities powerslide",
-      "category": "fx.glitch",
-      "url": "https://commons.wikimedia.org/wiki/File:Glitch_by_Wuzzy_(Minetest)_glitch_abilities_powerslide.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e9/Glitch_by_Wuzzy_%28Minetest%29_glitch_abilities_powerslide.ogg/Glitch_by_Wuzzy_%28Minetest%29_glitch_abilities_powerslide.ogg.mp3",
-      "downloadable": true,
-      "form": "one-shot",
-      "author": "Mod Mod Glitch: Wuzzy ( https://content.minetest.net/users/Wuzzy/ / https://web.archive.org/web/20230127174210/https://c",
-      "license": {
-        "id": "CC-BY-4.0",
-        "name": "CC BY 4.0",
-        "url": "https://creativecommons.org/licenses/by/4.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 0.736
     },
     {
       "id": "strudel:dirt-samples/glitch/0",
@@ -173,30 +125,6 @@
       "free": true
     },
     {
-      "id": "wikimediacommons:Glitch_by_Wuzzy_(Minetest)_glitch_abilities_jumppad.ogg",
-      "provider": "wikimediacommons",
-      "title": "Glitch by Wuzzy (Minetest) glitch abilities jumppad",
-      "category": "fx.glitch",
-      "url": "https://commons.wikimedia.org/wiki/File:Glitch_by_Wuzzy_(Minetest)_glitch_abilities_jumppad.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e1/Glitch_by_Wuzzy_%28Minetest%29_glitch_abilities_jumppad.ogg/Glitch_by_Wuzzy_%28Minetest%29_glitch_abilities_jumppad.ogg.mp3",
-      "downloadable": true,
-      "form": "one-shot",
-      "author": "Mod Mod Glitch: Wuzzy ( https://content.minetest.net/users/Wuzzy/ / https://web.archive.org/web/20230127174210/https://c",
-      "license": {
-        "id": "CC-BY-4.0",
-        "name": "CC BY 4.0",
-        "url": "https://creativecommons.org/licenses/by/4.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 0.512
-    },
-    {
       "id": "strudel:dirt-samples/glitch/2",
       "provider": "strudel",
       "title": "Dirt-Samples · glitch · 2",
@@ -236,30 +164,6 @@
         "mp3"
       ],
       "durationSec": 2
-    },
-    {
-      "id": "wikimediacommons:Glitch_by_Wuzzy_(Minetest)_glitch_sounds_glitched.ogg",
-      "provider": "wikimediacommons",
-      "title": "Glitch by Wuzzy (Minetest) glitch sounds glitched",
-      "category": "fx.glitch",
-      "url": "https://commons.wikimedia.org/wiki/File:Glitch_by_Wuzzy_(Minetest)_glitch_sounds_glitched.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c8/Glitch_by_Wuzzy_%28Minetest%29_glitch_sounds_glitched.ogg/Glitch_by_Wuzzy_%28Minetest%29_glitch_sounds_glitched.ogg.mp3",
-      "downloadable": true,
-      "form": "one-shot",
-      "author": "Mod Mod Glitch: Wuzzy ( https://content.minetest.net/users/Wuzzy/ / https://web.archive.org/web/20230127174210/https://c",
-      "license": {
-        "id": "CC-BY-4.0",
-        "name": "CC BY 4.0",
-        "url": "https://creativecommons.org/licenses/by/4.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 4.468
     },
     {
       "id": "soundbible:1741-Strange-Days",
@@ -325,30 +229,6 @@
       "durationSec": 1
     },
     {
-      "id": "wikimediacommons:Glitch_by_Wuzzy_(Minetest)_glitch_sounds_default_place.5.ogg",
-      "provider": "wikimediacommons",
-      "title": "Glitch by Wuzzy (Minetest) glitch sounds default place.5",
-      "category": "fx.glitch",
-      "url": "https://commons.wikimedia.org/wiki/File:Glitch_by_Wuzzy_(Minetest)_glitch_sounds_default_place.5.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/03/Glitch_by_Wuzzy_%28Minetest%29_glitch_sounds_default_place.5.ogg/Glitch_by_Wuzzy_%28Minetest%29_glitch_sounds_default_place.5.ogg.mp3",
-      "downloadable": true,
-      "form": "one-shot",
-      "author": "Mod Mod Glitch: Wuzzy ( https://content.minetest.net/users/Wuzzy/ / https://web.archive.org/web/20230127174210/https://c",
-      "license": {
-        "id": "CC-BY-4.0",
-        "name": "CC BY 4.0",
-        "url": "https://creativecommons.org/licenses/by/4.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 0.174
-    },
-    {
       "id": "soundbible:1195-CD-Skipping",
       "provider": "soundbible",
       "title": "CD Skipping",
@@ -387,30 +267,6 @@
       "formats": [
         "wav"
       ]
-    },
-    {
-      "id": "wikimediacommons:Glitch_by_Wuzzy_(Minetest)_glitch_logo_sound.ogg",
-      "provider": "wikimediacommons",
-      "title": "Glitch by Wuzzy (Minetest) glitch logo sound",
-      "category": "fx.glitch",
-      "url": "https://commons.wikimedia.org/wiki/File:Glitch_by_Wuzzy_(Minetest)_glitch_logo_sound.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/bd/Glitch_by_Wuzzy_%28Minetest%29_glitch_logo_sound.ogg/Glitch_by_Wuzzy_%28Minetest%29_glitch_logo_sound.ogg.mp3",
-      "downloadable": true,
-      "form": "one-shot",
-      "author": "Mod Mod Glitch: Wuzzy ( https://content.minetest.net/users/Wuzzy/ / https://web.archive.org/web/20230127174210/https://c",
-      "license": {
-        "id": "CC-BY-4.0",
-        "name": "CC BY 4.0",
-        "url": "https://creativecommons.org/licenses/by/4.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 4.559
     },
     {
       "id": "orangefreesounds:48997",
@@ -454,30 +310,6 @@
       ]
     },
     {
-      "id": "wikimediacommons:Glitch_by_Wuzzy_(Minetest)_glitch_levels_gateway.ogg",
-      "provider": "wikimediacommons",
-      "title": "Glitch by Wuzzy (Minetest) glitch levels gateway",
-      "category": "fx.glitch",
-      "url": "https://commons.wikimedia.org/wiki/File:Glitch_by_Wuzzy_(Minetest)_glitch_levels_gateway.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4a/Glitch_by_Wuzzy_%28Minetest%29_glitch_levels_gateway.ogg/Glitch_by_Wuzzy_%28Minetest%29_glitch_levels_gateway.ogg.mp3",
-      "downloadable": true,
-      "form": "one-shot",
-      "author": "Mod Mod Glitch: Wuzzy ( https://content.minetest.net/users/Wuzzy/ / https://web.archive.org/web/20230127174210/https://c",
-      "license": {
-        "id": "CC-BY-4.0",
-        "name": "CC BY 4.0",
-        "url": "https://creativecommons.org/licenses/by/4.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 1.429
-    },
-    {
       "id": "orangefreesounds:44893",
       "provider": "orangefreesounds",
       "title": "Glitch Sound",
@@ -517,30 +349,6 @@
       "formats": [
         "wav"
       ]
-    },
-    {
-      "id": "wikimediacommons:Glitch_by_Wuzzy_(Minetest)_glitch_entities_collect.ogg",
-      "provider": "wikimediacommons",
-      "title": "Glitch by Wuzzy (Minetest) glitch entities collect",
-      "category": "fx.glitch",
-      "url": "https://commons.wikimedia.org/wiki/File:Glitch_by_Wuzzy_(Minetest)_glitch_entities_collect.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/ba/Glitch_by_Wuzzy_%28Minetest%29_glitch_entities_collect.ogg/Glitch_by_Wuzzy_%28Minetest%29_glitch_entities_collect.ogg.mp3",
-      "downloadable": true,
-      "form": "one-shot",
-      "author": "Mod Mod Glitch: Wuzzy ( https://content.minetest.net/users/Wuzzy/ / https://web.archive.org/web/20230127174210/https://c",
-      "license": {
-        "id": "CC-BY-4.0",
-        "name": "CC BY 4.0",
-        "url": "https://creativecommons.org/licenses/by/4.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 0.406
     },
     {
       "id": "orangefreesounds:39970",
@@ -584,30 +392,6 @@
       ]
     },
     {
-      "id": "wikimediacommons:Glitch_by_Wuzzy_(Minetest)_glitch_sounds_default_dug.1.ogg",
-      "provider": "wikimediacommons",
-      "title": "Glitch by Wuzzy (Minetest) glitch sounds default dug.1",
-      "category": "fx.glitch",
-      "url": "https://commons.wikimedia.org/wiki/File:Glitch_by_Wuzzy_(Minetest)_glitch_sounds_default_dug.1.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/94/Glitch_by_Wuzzy_%28Minetest%29_glitch_sounds_default_dug.1.ogg/Glitch_by_Wuzzy_%28Minetest%29_glitch_sounds_default_dug.1.ogg.mp3",
-      "downloadable": true,
-      "form": "one-shot",
-      "author": "Mod Mod Glitch: Wuzzy ( https://content.minetest.net/users/Wuzzy/ / https://web.archive.org/web/20230127174210/https://c",
-      "license": {
-        "id": "CC-BY-4.0",
-        "name": "CC BY 4.0",
-        "url": "https://creativecommons.org/licenses/by/4.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 0.157
-    },
-    {
       "id": "orangefreesounds:41451",
       "provider": "orangefreesounds",
       "title": "Computer Glitch Sound Effect",
@@ -628,30 +412,6 @@
         "mp3"
       ],
       "durationSec": 15
-    },
-    {
-      "id": "wikimediacommons:Glitch_by_Wuzzy_(Minetest)_glitch_player_joy.ogg",
-      "provider": "wikimediacommons",
-      "title": "Glitch by Wuzzy (Minetest) glitch player joy",
-      "category": "fx.glitch",
-      "url": "https://commons.wikimedia.org/wiki/File:Glitch_by_Wuzzy_(Minetest)_glitch_player_joy.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/22/Glitch_by_Wuzzy_%28Minetest%29_glitch_player_joy.ogg/Glitch_by_Wuzzy_%28Minetest%29_glitch_player_joy.ogg.mp3",
-      "downloadable": true,
-      "form": "one-shot",
-      "author": "Mod Mod Glitch: Wuzzy ( https://content.minetest.net/users/Wuzzy/ / https://web.archive.org/web/20230127174210/https://c",
-      "license": {
-        "id": "CC-BY-4.0",
-        "name": "CC BY 4.0",
-        "url": "https://creativecommons.org/licenses/by/4.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 0.472
     },
     {
       "id": "orangefreesounds:22549",
@@ -676,30 +436,6 @@
       "durationSec": 15
     },
     {
-      "id": "wikimediacommons:Glitch_by_Wuzzy_(Minetest)_glitch_gui_button_press.ogg",
-      "provider": "wikimediacommons",
-      "title": "Glitch by Wuzzy (Minetest) glitch gui button press",
-      "category": "fx.glitch",
-      "url": "https://commons.wikimedia.org/wiki/File:Glitch_by_Wuzzy_(Minetest)_glitch_gui_button_press.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/89/Glitch_by_Wuzzy_%28Minetest%29_glitch_gui_button_press.ogg/Glitch_by_Wuzzy_%28Minetest%29_glitch_gui_button_press.ogg.mp3",
-      "downloadable": true,
-      "form": "one-shot",
-      "author": "Mod Mod Glitch: Wuzzy ( https://content.minetest.net/users/Wuzzy/ / https://web.archive.org/web/20230127174210/https://c",
-      "license": {
-        "id": "CC-BY-4.0",
-        "name": "CC BY 4.0",
-        "url": "https://creativecommons.org/licenses/by/4.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 0.075
-    },
-    {
       "id": "orangefreesounds:45876",
       "provider": "orangefreesounds",
       "title": "Glitch Button Click Sound Effect",
@@ -721,30 +457,6 @@
         "mp3"
       ],
       "durationSec": 1
-    },
-    {
-      "id": "wikimediacommons:Glitch_by_Wuzzy_(Minetest)_glitch_sounds_default_place.2.ogg",
-      "provider": "wikimediacommons",
-      "title": "Glitch by Wuzzy (Minetest) glitch sounds default place.2",
-      "category": "fx.glitch",
-      "url": "https://commons.wikimedia.org/wiki/File:Glitch_by_Wuzzy_(Minetest)_glitch_sounds_default_place.2.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7a/Glitch_by_Wuzzy_%28Minetest%29_glitch_sounds_default_place.2.ogg/Glitch_by_Wuzzy_%28Minetest%29_glitch_sounds_default_place.2.ogg.mp3",
-      "downloadable": true,
-      "form": "one-shot",
-      "author": "Mod Mod Glitch: Wuzzy ( https://content.minetest.net/users/Wuzzy/ / https://web.archive.org/web/20230127174210/https://c",
-      "license": {
-        "id": "CC-BY-4.0",
-        "name": "CC BY 4.0",
-        "url": "https://creativecommons.org/licenses/by/4.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 0.174
     },
     {
       "id": "orangefreesounds:34030",
@@ -785,6 +497,290 @@
       "formats": [
         "wav"
       ]
+    },
+    {
+      "id": "openverse:338a1769-af56-465b-bbe2-22232e0e8dfd",
+      "provider": "openverse",
+      "title": "glitch sound 1",
+      "category": "fx.glitch",
+      "url": "https://freesound.org/people/dotY21/sounds/277053",
+      "previewUrl": "https://cdn.freesound.org/previews/277/277053_5048136-hq.mp3",
+      "downloadable": true,
+      "form": "one-shot",
+      "author": "dotY21",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 10.41
+    },
+    {
+      "id": "openverse:3bcbaa7b-ad8b-467b-b002-9a0ac2d41482",
+      "provider": "openverse",
+      "title": "Glitch",
+      "category": "fx.glitch",
+      "url": "https://freesound.org/people/GowlerMusic/sounds/264861",
+      "previewUrl": "https://cdn.freesound.org/previews/264/264861_4900575-hq.mp3",
+      "downloadable": true,
+      "author": "GowlerMusic",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 16
+    },
+    {
+      "id": "openverse:908b68bb-80b8-4d36-8e3f-1d4bdac35477",
+      "provider": "openverse",
+      "title": "Glitch collection.wav",
+      "category": "fx.glitch",
+      "url": "https://freesound.org/people/vandrandepinnen/sounds/346782",
+      "previewUrl": "https://cdn.freesound.org/previews/346/346782_2396235-hq.mp3",
+      "downloadable": true,
+      "author": "vandrandepinnen",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 47.044
+    },
+    {
+      "id": "openverse:632037d6-c1fd-47ae-91bc-67d60723feb8",
+      "provider": "openverse",
+      "title": "VHS Glitch",
+      "category": "fx.glitch",
+      "url": "https://freesound.org/people/Sassaby/sounds/264935",
+      "previewUrl": "https://cdn.freesound.org/previews/264/264935_2771755-hq.mp3",
+      "downloadable": true,
+      "form": "one-shot",
+      "author": "Sassaby",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 1.205
+    },
+    {
+      "id": "openverse:52980dee-2005-4339-bae5-a4973947b054",
+      "provider": "openverse",
+      "title": "Glitch 01",
+      "category": "fx.glitch",
+      "url": "https://freesound.org/people/JacksonMiller0/sounds/237607",
+      "previewUrl": "https://cdn.freesound.org/previews/237/237607_3717478-hq.mp3",
+      "downloadable": true,
+      "form": "one-shot",
+      "author": "JacksonMiller0",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 0.395
+    },
+    {
+      "id": "openverse:85deb5d3-e44b-4d61-b41b-4cdd1a4ea91b",
+      "provider": "openverse",
+      "title": "Glitch Loop 2.wav",
+      "category": "fx.glitch",
+      "url": "https://freesound.org/people/Electrobuz/sounds/114030",
+      "previewUrl": "https://cdn.freesound.org/previews/114/114030_1735491-hq.mp3",
+      "downloadable": true,
+      "form": "loop",
+      "author": "Electrobuz",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 6.857
+    },
+    {
+      "id": "openverse:180dc55e-0b55-4f5e-a911-a27317da520d",
+      "provider": "openverse",
+      "title": "Digital Glitches",
+      "category": "fx.glitch",
+      "url": "https://freesound.org/people/dotY21/sounds/349900",
+      "previewUrl": "https://cdn.freesound.org/previews/349/349900_5048136-hq.mp3",
+      "downloadable": true,
+      "form": "loop",
+      "author": "dotY21",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 6.719
+    },
+    {
+      "id": "openverse:cf912290-c563-49b4-827a-6d577cf4b69d",
+      "provider": "openverse",
+      "title": "Glitch Corruption",
+      "category": "fx.glitch",
+      "url": "https://freesound.org/people/dotY21/sounds/348585",
+      "previewUrl": "https://cdn.freesound.org/previews/348/348585_5048136-hq.mp3",
+      "downloadable": true,
+      "form": "one-shot",
+      "author": "dotY21",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 1.34
+    },
+    {
+      "id": "openverse:0680759e-91d8-4584-a87d-9388ce82a741",
+      "provider": "openverse",
+      "title": "Glitch Elements",
+      "category": "fx.glitch",
+      "url": "https://freesound.org/people/Filo_Rossi/sounds/342118",
+      "previewUrl": "https://cdn.freesound.org/previews/342/342118_6082376-hq.mp3",
+      "downloadable": true,
+      "form": "one-shot",
+      "author": "Filo_Rossi",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 9.342
+    },
+    {
+      "id": "openverse:24e16f24-66aa-4143-b516-156054acb626",
+      "provider": "openverse",
+      "title": "Glitch Element 14.wav",
+      "category": "fx.glitch",
+      "url": "https://freesound.org/people/Glitchedtones/sounds/223316",
+      "previewUrl": "https://cdn.freesound.org/previews/223/223316_3294528-hq.mp3",
+      "downloadable": true,
+      "form": "one-shot",
+      "author": "Glitchedtones",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 1.392
+    },
+    {
+      "id": "openverse:de9c6c5a-f527-4f9d-9a24-165d6a9817ee",
+      "provider": "openverse",
+      "title": "Analog Glitch 3",
+      "category": "fx.glitch",
+      "url": "https://freesound.org/people/deleted_user_4772965/sounds/398925",
+      "previewUrl": "https://cdn.freesound.org/previews/398/398925_4772965-hq.mp3",
+      "downloadable": true,
+      "author": "deleted_user_4772965",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 22.387
+    },
+    {
+      "id": "orangefreesounds:44361",
+      "provider": "orangefreesounds",
+      "title": "Button Glitch Sound Effect",
+      "category": "fx.glitch",
+      "url": "https://orangefreesounds.com/button-glitch-sound-effect/",
+      "previewUrl": "https://orangefreesounds.com/wp-content/uploads/2023/09/Button-glitch-sound-effect.mp3",
+      "downloadable": true,
+      "form": "one-shot",
+      "author": "Alexander",
+      "license": {
+        "id": "CC-BY-NC-4.0",
+        "name": "CC BY-NC 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "verdict": "no",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "mp3"
+      ],
+      "durationSec": 1
     }
   ]
 }

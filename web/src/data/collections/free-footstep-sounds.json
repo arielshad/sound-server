@@ -6,32 +6,8 @@
       "foley"
     ]
   },
-  "updatedAt": "2026-11-20T13:39:41.653Z",
+  "updatedAt": "2026-12-14T21:41:47.566Z",
   "samples": [
-    {
-      "id": "wikimediacommons:Footstep_on_Gravel_(Gravity_Sound).mp3",
-      "provider": "wikimediacommons",
-      "title": "Footstep on Gravel (Gravity Sound)",
-      "category": "foley",
-      "url": "https://commons.wikimedia.org/wiki/File:Footstep_on_Gravel_(Gravity_Sound).mp3",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Footstep_on_Gravel_%28Gravity_Sound%29.mp3",
-      "downloadable": true,
-      "form": "one-shot",
-      "author": "Gravity Sound",
-      "license": {
-        "id": "CC-BY-4.0",
-        "name": "CC BY 4.0",
-        "url": "https://creativecommons.org/licenses/by/4.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 0.575
-    },
     {
       "id": "soundbible:2057-Footsteps-On-Cement",
       "provider": "soundbible",
@@ -114,30 +90,6 @@
         "wav",
         "mp3"
       ]
-    },
-    {
-      "id": "wikimediacommons:Creepy_footsteps_and_screaming_and_growl.wav",
-      "provider": "wikimediacommons",
-      "title": "Creepy footsteps and screaming and growl",
-      "category": "foley",
-      "url": "https://commons.wikimedia.org/wiki/File:Creepy_footsteps_and_screaming_and_growl.wav",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/aa/Creepy_footsteps_and_screaming_and_growl.wav/Creepy_footsteps_and_screaming_and_growl.wav.mp3",
-      "downloadable": true,
-      "author": "Edisonisthebest",
-      "license": {
-        "id": "CC-BY-SA-4.0",
-        "name": "CC BY-SA 4.0",
-        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "verdict": "restricted",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "wav",
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 17.152
     },
     {
       "id": "orangefreesounds:58674",
@@ -766,6 +718,51 @@
         "mp3"
       ],
       "durationSec": 35.267
+    },
+    {
+      "id": "openverse:b77b844c-d1a5-457f-801b-7c007bc92fa0",
+      "provider": "openverse",
+      "title": "Footsteps, Snow, A.wav",
+      "category": "foley",
+      "url": "https://freesound.org/people/InspectorJ/sounds/397946",
+      "previewUrl": "https://cdn.freesound.org/previews/397/397946_5121236-hq.mp3",
+      "downloadable": true,
+      "author": "InspectorJ",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 33.718
+    },
+    {
+      "id": "bbc:07004054",
+      "provider": "bbc",
+      "title": "Footsteps in snow, 1 man. (With approach and stop)",
+      "category": "foley",
+      "url": "https://sound-effects.bbcrewind.co.uk/search?q=07004054",
+      "previewUrl": "https://sound-effects-media.bbcrewind.co.uk/mp3/07004054.mp3",
+      "downloadable": true,
+      "license": {
+        "id": "LicenseRef-BBC-RemArc",
+        "name": "BBC RemArc licence",
+        "url": "https://sound-effects.bbcrewind.co.uk/licensing",
+        "verdict": "no",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "durationSec": 32.627
     }
   ]
 }

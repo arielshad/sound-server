@@ -6,31 +6,8 @@
       "fx.noise"
     ]
   },
-  "updatedAt": "2026-12-01T23:15:15.652Z",
+  "updatedAt": "2026-12-14T21:46:09.623Z",
   "samples": [
-    {
-      "id": "wikimediacommons:20220623_Noise_pollution._Tomaszów_Mazowiecki_(60,000_population_town),_residential_area.oga",
-      "provider": "wikimediacommons",
-      "title": "20220623 Noise pollution. Tomaszów Mazowiecki (60,000 population town), residential area",
-      "category": "fx.noise",
-      "url": "https://commons.wikimedia.org/wiki/File:20220623_Noise_pollution._Tomasz%C3%B3w_Mazowiecki_(60,000_population_town),_residential_area.oga",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/8d/20220623_Noise_pollution._Tomasz%C3%B3w_Mazowiecki_%2860%2C000_population_town%29%2C_residential_area.oga/20220623_Noise_pollution._Tomasz%C3%B3w_Mazowiecki_%2860%2C000_population_town%29%2C_residential_area.oga.mp3",
-      "downloadable": true,
-      "author": "WrS.tm.pl",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 136.84
-    },
     {
       "id": "soundbible:1016-Strange-Noise",
       "provider": "soundbible",
@@ -133,29 +110,6 @@
       ]
     },
     {
-      "id": "wikimediacommons:Noise_reduction_in_Audacity_(0,_5,_12,_30_dB)_(150Hz)_(0.15_sec).ogg",
-      "provider": "wikimediacommons",
-      "title": "Noise reduction in Audacity (0, 5, 12, 30 dB) (150Hz) (0.15 sec)",
-      "category": "fx.noise",
-      "url": "https://commons.wikimedia.org/wiki/File:Noise_reduction_in_Audacity_(0,_5,_12,_30_dB)_(150Hz)_(0.15_sec).ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/df/Noise_reduction_in_Audacity_%280%2C_5%2C_12%2C_30_dB%29_%28150Hz%29_%280.15_sec%29.ogg/Noise_reduction_in_Audacity_%280%2C_5%2C_12%2C_30_dB%29_%28150Hz%29_%280.15_sec%29.ogg.mp3",
-      "downloadable": true,
-      "author": "Beta M",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 39.497
-    },
-    {
       "id": "opengameart:warning-noise",
       "provider": "opengameart",
       "title": "Warning Noise",
@@ -171,29 +125,6 @@
         "verdict": "check-terms"
       },
       "free": true
-    },
-    {
-      "id": "wikimediacommons:Brown_noise_15-00_8kbps.mp3",
-      "provider": "wikimediacommons",
-      "title": "Brown noise 15-00 8kbps",
-      "category": "fx.noise",
-      "url": "https://commons.wikimedia.org/wiki/File:Brown_noise_15-00_8kbps.mp3",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Brown_noise_15-00_8kbps.mp3",
-      "downloadable": true,
-      "author": "JPxG",
-      "license": {
-        "id": "CC0-1.0",
-        "name": "CC0 1.0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 900.144
     },
     {
       "id": "orangefreesounds:57891",
@@ -258,30 +189,6 @@
       "free": true
     },
     {
-      "id": "wikimediacommons:Noise_in_a_telephone_line.ogg",
-      "provider": "wikimediacommons",
-      "title": "Noise in a telephone line",
-      "category": "fx.noise",
-      "url": "https://commons.wikimedia.org/wiki/File:Noise_in_a_telephone_line.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/14/Noise_in_a_telephone_line.ogg/Noise_in_a_telephone_line.ogg.mp3",
-      "downloadable": true,
-      "form": "one-shot",
-      "author": "Yousaf465",
-      "license": {
-        "id": "CC-BY-SA-3.0",
-        "name": "CC BY-SA 3.0",
-        "url": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "verdict": "restricted",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 5.503
-    },
-    {
       "id": "soundbible:484-Chewbacca-Wookie-Noise",
       "provider": "soundbible",
       "title": "Chewbacca Wookie Noise",
@@ -336,29 +243,6 @@
       "free": true
     },
     {
-      "id": "wikimediacommons:White-noise-sound-20sec-mono-44100Hz.ogg",
-      "provider": "wikimediacommons",
-      "title": "White-noise-sound-20sec-mono-44100Hz",
-      "category": "fx.noise",
-      "url": "https://commons.wikimedia.org/wiki/File:White-noise-sound-20sec-mono-44100Hz.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/98/White-noise-sound-20sec-mono-44100Hz.ogg/White-noise-sound-20sec-mono-44100Hz.ogg.mp3",
-      "downloadable": true,
-      "author": "Jorge Stolfi",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 20.016
-    },
-    {
       "id": "strudel:dirt-samples/noise2/0",
       "provider": "strudel",
       "title": "Dirt-Samples · noise2 · 0",
@@ -375,29 +259,6 @@
       "formats": [
         "wav"
       ]
-    },
-    {
-      "id": "wikimediacommons:Brown_noise_15-00_69kbps.mp3",
-      "provider": "wikimediacommons",
-      "title": "Brown noise 15-00 69kbps",
-      "category": "fx.noise",
-      "url": "https://commons.wikimedia.org/wiki/File:Brown_noise_15-00_69kbps.mp3",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Brown_noise_15-00_69kbps.mp3",
-      "downloadable": true,
-      "author": "JPxG",
-      "license": {
-        "id": "CC0-1.0",
-        "name": "CC0 1.0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 900.049
     },
     {
       "id": "opengameart:retro-computer-noise",
@@ -496,30 +357,6 @@
         "verdict": "check-terms"
       },
       "free": true
-    },
-    {
-      "id": "wikimediacommons:Metal_riff_without_and_with_noise_gate_(hard_gating).wav",
-      "provider": "wikimediacommons",
-      "title": "Metal riff without and with noise gate (hard gating)",
-      "category": "fx.noise",
-      "url": "https://commons.wikimedia.org/wiki/File:Metal_riff_without_and_with_noise_gate_(hard_gating).wav",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7c/Metal_riff_without_and_with_noise_gate_%28hard_gating%29.wav/Metal_riff_without_and_with_noise_gate_%28hard_gating%29.wav.mp3",
-      "downloadable": true,
-      "author": "Skimel",
-      "license": {
-        "id": "CC-BY-SA-4.0",
-        "name": "CC BY-SA 4.0",
-        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "verdict": "restricted",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "wav",
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 18.99
     },
     {
       "id": "strudel:dirt-samples/noise2/1",
@@ -746,6 +583,167 @@
         "wav"
       ],
       "durationSec": 9.634
+    },
+    {
+      "id": "openverse:1cc7946f-5465-457a-a6a8-0b141d2de115",
+      "provider": "openverse",
+      "title": "White Noise, Low Colour, A.wav",
+      "category": "fx.noise",
+      "url": "https://freesound.org/people/InspectorJ/sounds/361528",
+      "previewUrl": "https://cdn.freesound.org/previews/361/361528_5121236-hq.mp3",
+      "downloadable": true,
+      "form": "one-shot",
+      "author": "InspectorJ",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 10
+    },
+    {
+      "id": "orangefreesounds:60685",
+      "provider": "orangefreesounds",
+      "title": "Retro Sci-Fi Radio Tuning Signal Noise Sound Effect",
+      "category": "fx.noise",
+      "url": "https://orangefreesounds.com/retro-sci-fi-radio-tuning-signal-noise-sound-effect/",
+      "previewUrl": "https://orangefreesounds.com/wp-content/uploads/2026/11/Retro-sci-fi-radio-tuning-signal-noise-sound-effect.mp3",
+      "downloadable": true,
+      "form": "one-shot",
+      "author": "Alexander",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "mp3"
+      ],
+      "durationSec": 6
+    },
+    {
+      "id": "bbc:07042062",
+      "provider": "bbc",
+      "title": "BT local line noise.",
+      "category": "fx.noise",
+      "url": "https://sound-effects.bbcrewind.co.uk/search?q=07042062",
+      "previewUrl": "https://sound-effects-media.bbcrewind.co.uk/mp3/07042062.mp3",
+      "downloadable": true,
+      "license": {
+        "id": "LicenseRef-BBC-RemArc",
+        "name": "BBC RemArc licence",
+        "url": "https://sound-effects.bbcrewind.co.uk/licensing",
+        "verdict": "no",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "durationSec": 59.887
+    },
+    {
+      "id": "orangefreesounds:60305",
+      "provider": "orangefreesounds",
+      "title": "Sharp Short TV Static White Noise Sound Effect",
+      "category": "fx.noise",
+      "url": "https://orangefreesounds.com/sharp-short-tv-static-white-noise-sound-effect/",
+      "previewUrl": "https://orangefreesounds.com/wp-content/uploads/2026/11/Sharp-short-tv-static-white-noise-sound-effect.mp3",
+      "downloadable": true,
+      "form": "one-shot",
+      "author": "Alexander",
+      "license": {
+        "id": "CC-BY-NC-4.0",
+        "name": "CC BY-NC 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "verdict": "no",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "mp3"
+      ],
+      "durationSec": 1
+    },
+    {
+      "id": "openverse:8bd41528-936b-4722-a36a-35b6db2f4a2a",
+      "provider": "openverse",
+      "title": "radio noise 2.wav",
+      "category": "fx.noise",
+      "url": "https://freesound.org/people/ERH/sounds/30335",
+      "previewUrl": "https://cdn.freesound.org/previews/30/30335_215874-hq.mp3",
+      "downloadable": true,
+      "form": "one-shot",
+      "author": "ERH",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 2.972
+    },
+    {
+      "id": "bbc:07042061",
+      "provider": "bbc",
+      "title": "STD line noise with faint crosstalk.",
+      "category": "fx.noise",
+      "url": "https://sound-effects.bbcrewind.co.uk/search?q=07042061",
+      "previewUrl": "https://sound-effects-media.bbcrewind.co.uk/mp3/07042061.mp3",
+      "downloadable": true,
+      "license": {
+        "id": "LicenseRef-BBC-RemArc",
+        "name": "BBC RemArc licence",
+        "url": "https://sound-effects.bbcrewind.co.uk/licensing",
+        "verdict": "no",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "durationSec": 60.853
+    },
+    {
+      "id": "openverse:6b0e9bdc-f2cd-44cd-a1ad-cc5b0d5f7c8e",
+      "provider": "openverse",
+      "title": "CROWD NOISE IN SMALL VENUE 001.wav",
+      "category": "fx.noise",
+      "url": "https://freesound.org/people/sandyrb/sounds/35748",
+      "previewUrl": "https://cdn.freesound.org/previews/35/35748_14771-hq.mp3",
+      "downloadable": true,
+      "author": "sandyrb",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 18.459
     }
   ]
 }

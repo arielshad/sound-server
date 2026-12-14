@@ -6,7 +6,7 @@
       "fx.riser"
     ]
   },
-  "updatedAt": "2026-12-12T20:11:56.209Z",
+  "updatedAt": "2026-12-14T21:43:57.536Z",
   "samples": [
     {
       "id": "orangefreesounds:58887",
@@ -324,31 +324,6 @@
       "durationSec": 7
     },
     {
-      "id": "wikimediacommons:Phonk_Riser_(1)_Sample.wav",
-      "provider": "wikimediacommons",
-      "title": "Phonk Riser (1) Sample",
-      "category": "fx.riser",
-      "url": "https://commons.wikimedia.org/wiki/File:Phonk_Riser_(1)_Sample.wav",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d2/Phonk_Riser_%281%29_Sample.wav/Phonk_Riser_%281%29_Sample.wav.mp3",
-      "downloadable": true,
-      "form": "one-shot",
-      "author": "UnKnownrNone",
-      "license": {
-        "id": "CC0-1.0",
-        "name": "CC0 1.0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "wav",
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 10.8
-    },
-    {
       "id": "openverse:dcaacccd-e20b-425a-8296-a6095377e8c4",
       "provider": "openverse",
       "title": "Scary Hits & Risers 001",
@@ -373,29 +348,6 @@
       "durationSec": 9.6
     },
     {
-      "id": "wikimediacommons:Evan_Schaeffer_-_04_-_Riser.ogg",
-      "provider": "wikimediacommons",
-      "title": "Evan Schaeffer - 04 - Riser",
-      "category": "fx.riser",
-      "url": "https://commons.wikimedia.org/wiki/File:Evan_Schaeffer_-_04_-_Riser.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/31/Evan_Schaeffer_-_04_-_Riser.ogg/Evan_Schaeffer_-_04_-_Riser.ogg.mp3",
-      "downloadable": true,
-      "author": "Evan Schaeffer",
-      "license": {
-        "id": "CC-BY-4.0",
-        "name": "CC BY 4.0",
-        "url": "https://creativecommons.org/licenses/by/4.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 184.234
-    },
-    {
       "id": "openverse:a9b70839-b479-4813-b482-61e42b87b71f",
       "provider": "openverse",
       "title": "Scary Hits & Risers 002",
@@ -418,29 +370,6 @@
         "wav"
       ],
       "durationSec": 9.6
-    },
-    {
-      "id": "wikimediacommons:Kevin_MacLeod_-_Early_Riser.ogg",
-      "provider": "wikimediacommons",
-      "title": "Kevin MacLeod - Early Riser",
-      "category": "fx.riser",
-      "url": "https://commons.wikimedia.org/wiki/File:Kevin_MacLeod_-_Early_Riser.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d7/Kevin_MacLeod_-_Early_Riser.ogg/Kevin_MacLeod_-_Early_Riser.ogg.mp3",
-      "downloadable": true,
-      "author": "Kevin MacLeod",
-      "license": {
-        "id": "CC-BY-3.0",
-        "name": "CC BY 3.0",
-        "url": "https://creativecommons.org/licenses/by/3.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 173.897
     },
     {
       "id": "openverse:52f9b0a6-b23d-46b0-8a6a-0703b0d8cc5f",
@@ -551,29 +480,6 @@
         "mp3"
       ],
       "durationSec": 12.518
-    },
-    {
-      "id": "wikimediacommons:The_Rise_and_Fall_and_Rise_of_Klonoa.ogg",
-      "provider": "wikimediacommons",
-      "title": "The Rise and Fall and Rise of Klonoa",
-      "category": "fx.riser",
-      "url": "https://commons.wikimedia.org/wiki/File:The_Rise_and_Fall_and_Rise_of_Klonoa.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/76/The_Rise_and_Fall_and_Rise_of_Klonoa.ogg/The_Rise_and_Fall_and_Rise_of_Klonoa.ogg.mp3",
-      "downloadable": true,
-      "author": "Video Game Story Time",
-      "license": {
-        "id": "CC-BY-3.0",
-        "name": "CC BY 3.0",
-        "url": "https://creativecommons.org/licenses/by/3.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 347.371
     },
     {
       "id": "openverse:47e77587-d162-43fe-9e9d-dd701363bba0",

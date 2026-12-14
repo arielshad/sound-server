@@ -7,7 +7,7 @@
       "ambience"
     ]
   },
-  "updatedAt": "2026-11-27T14:24:25.495Z",
+  "updatedAt": "2026-12-14T21:46:06.506Z",
   "samples": [
     {
       "id": "soundbible:1790-Water-Churning",
@@ -30,29 +30,6 @@
         "wav",
         "mp3"
       ]
-    },
-    {
-      "id": "wikimediacommons:Cold_water_3.ogg",
-      "provider": "wikimediacommons",
-      "title": "Cold water 3",
-      "category": "foley",
-      "url": "https://commons.wikimedia.org/wiki/File:Cold_water_3.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f6/Cold_water_3.ogg/Cold_water_3.ogg.mp3",
-      "downloadable": true,
-      "author": "Raresvent",
-      "license": {
-        "id": "CC-BY-SA-4.0",
-        "name": "CC BY-SA 4.0",
-        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "verdict": "restricted",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 10.005
     },
     {
       "id": "orangefreesounds:58907",
@@ -92,29 +69,6 @@
         "verdict": "check-terms"
       },
       "free": true
-    },
-    {
-      "id": "wikimediacommons:Cold_water_1.ogg",
-      "provider": "wikimediacommons",
-      "title": "Cold water 1",
-      "category": "foley",
-      "url": "https://commons.wikimedia.org/wiki/File:Cold_water_1.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/6c/Cold_water_1.ogg/Cold_water_1.ogg.mp3",
-      "downloadable": true,
-      "author": "Raresvent",
-      "license": {
-        "id": "CC-BY-SA-4.0",
-        "name": "CC BY-SA 4.0",
-        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "verdict": "restricted",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 8.725
     },
     {
       "id": "soundbible:380-Spooky-Water-Drops",
@@ -179,29 +133,6 @@
       "durationSec": 31
     },
     {
-      "id": "wikimediacommons:Cold_water_2.ogg",
-      "provider": "wikimediacommons",
-      "title": "Cold water 2",
-      "category": "foley",
-      "url": "https://commons.wikimedia.org/wiki/File:Cold_water_2.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/cc/Cold_water_2.ogg/Cold_water_2.ogg.mp3",
-      "downloadable": true,
-      "author": "Raresvent",
-      "license": {
-        "id": "CC-BY-SA-4.0",
-        "name": "CC BY-SA 4.0",
-        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "verdict": "restricted",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 5.995
-    },
-    {
       "id": "soundbible:2032-Water",
       "provider": "soundbible",
       "title": "Water",
@@ -239,29 +170,6 @@
         "verdict": "check-terms"
       },
       "free": true
-    },
-    {
-      "id": "wikimediacommons:Warm_water_5.ogg",
-      "provider": "wikimediacommons",
-      "title": "Warm water 5",
-      "category": "foley",
-      "url": "https://commons.wikimedia.org/wiki/File:Warm_water_5.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/24/Warm_water_5.ogg/Warm_water_5.ogg.mp3",
-      "downloadable": true,
-      "author": "Raresvent",
-      "license": {
-        "id": "CC-BY-SA-4.0",
-        "name": "CC BY-SA 4.0",
-        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "verdict": "restricted",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 8.043
     },
     {
       "id": "soundbible:2186-Water-Drops",
@@ -347,28 +255,6 @@
       ]
     },
     {
-      "id": "wikimediacommons:Weald_and_Dowland_water_mill.ogg",
-      "provider": "wikimediacommons",
-      "title": "Weald and Dowland water mill",
-      "category": "foley",
-      "url": "https://commons.wikimedia.org/wiki/File:Weald_and_Dowland_water_mill.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/bc/Weald_and_Dowland_water_mill.ogg/Weald_and_Dowland_water_mill.ogg.mp3",
-      "downloadable": true,
-      "license": {
-        "id": "CC-BY-2.0",
-        "name": "CC BY 2.0",
-        "url": "https://creativecommons.org/licenses/by/2.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 73.587
-    },
-    {
       "id": "orangefreesounds:54796",
       "provider": "orangefreesounds",
       "title": "Air Sputtering In Water Pipes – Faucet Coughing Sound Effect",
@@ -406,29 +292,6 @@
         "verdict": "check-terms"
       },
       "free": true
-    },
-    {
-      "id": "wikimediacommons:Warm_water_4.ogg",
-      "provider": "wikimediacommons",
-      "title": "Warm water 4",
-      "category": "foley",
-      "url": "https://commons.wikimedia.org/wiki/File:Warm_water_4.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4c/Warm_water_4.ogg/Warm_water_4.ogg.mp3",
-      "downloadable": true,
-      "author": "Raresvent",
-      "license": {
-        "id": "CC-BY-SA-4.0",
-        "name": "CC BY-SA 4.0",
-        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "verdict": "restricted",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 7.019
     },
     {
       "id": "orangefreesounds:54159",
@@ -471,29 +334,6 @@
       "free": true
     },
     {
-      "id": "wikimediacommons:Faucet_water_into_sink.ogg",
-      "provider": "wikimediacommons",
-      "title": "Faucet water into sink",
-      "category": "foley",
-      "url": "https://commons.wikimedia.org/wiki/File:Faucet_water_into_sink.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/19/Faucet_water_into_sink.ogg/Faucet_water_into_sink.ogg.mp3",
-      "downloadable": true,
-      "author": "stephan",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 52.663
-    },
-    {
       "id": "orangefreesounds:52018",
       "provider": "orangefreesounds",
       "title": "Water Drop Sound Effect With A Large Echo",
@@ -531,29 +371,6 @@
         "verdict": "check-terms"
       },
       "free": true
-    },
-    {
-      "id": "wikimediacommons:Water_on_Rocks.ogg",
-      "provider": "wikimediacommons",
-      "title": "Water on Rocks",
-      "category": "foley",
-      "url": "https://commons.wikimedia.org/wiki/File:Water_on_Rocks.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/8a/Water_on_Rocks.ogg/Water_on_Rocks.ogg.mp3",
-      "downloadable": true,
-      "author": "Dsw4",
-      "license": {
-        "id": "CC-BY-3.0",
-        "name": "CC BY 3.0",
-        "url": "https://creativecommons.org/licenses/by/3.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 154.712
     },
     {
       "id": "orangefreesounds:51986",
@@ -595,29 +412,6 @@
       "free": true
     },
     {
-      "id": "wikimediacommons:Pouring_water_in_mug_in_sink.ogg",
-      "provider": "wikimediacommons",
-      "title": "Pouring water in mug in sink",
-      "category": "foley",
-      "url": "https://commons.wikimedia.org/wiki/File:Pouring_water_in_mug_in_sink.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/15/Pouring_water_in_mug_in_sink.ogg/Pouring_water_in_mug_in_sink.ogg.mp3",
-      "downloadable": true,
-      "author": "earthcalling",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 22.23
-    },
-    {
       "id": "orangefreesounds:51236",
       "provider": "orangefreesounds",
       "title": "Car Wash With High-Pressure Water Sound Effect",
@@ -657,29 +451,6 @@
       "free": true
     },
     {
-      "id": "wikimediacommons:Water_wave.ogg",
-      "provider": "wikimediacommons",
-      "title": "Water wave",
-      "category": "foley",
-      "url": "https://commons.wikimedia.org/wiki/File:Water_wave.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/5b/Water_wave.ogg/Water_wave.ogg.mp3",
-      "downloadable": true,
-      "author": "Amuzujoe",
-      "license": {
-        "id": "CC-BY-SA-4.0",
-        "name": "CC BY-SA 4.0",
-        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "verdict": "restricted",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 175.228
-    },
-    {
       "id": "opengameart:water-sounds",
       "provider": "opengameart",
       "title": "Water sounds",
@@ -695,29 +466,6 @@
         "verdict": "check-terms"
       },
       "free": true
-    },
-    {
-      "id": "wikimediacommons:Water_over_rocks_as_tide_recedes.ogg",
-      "provider": "wikimediacommons",
-      "title": "Water over rocks as tide recedes",
-      "category": "foley",
-      "url": "https://commons.wikimedia.org/wiki/File:Water_over_rocks_as_tide_recedes.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/60/Water_over_rocks_as_tide_recedes.ogg/Water_over_rocks_as_tide_recedes.ogg.mp3",
-      "downloadable": true,
-      "author": "earthcalling",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 30.407
     },
     {
       "id": "bbc:NHU05066071",
@@ -765,6 +513,264 @@
         "wav"
       ],
       "durationSec": 0.471
+    },
+    {
+      "id": "orangefreesounds:61031",
+      "provider": "orangefreesounds",
+      "title": "Water Dripping From Rain Gutter Sound Effect",
+      "category": "ambience",
+      "url": "https://orangefreesounds.com/water-dripping-from-rain-gutter-sound-effect/",
+      "previewUrl": "https://orangefreesounds.com/wp-content/uploads/2026/11/Water-dripping-from-rain-gutter-sound-effect.mp3",
+      "downloadable": true,
+      "author": "Alexander",
+      "license": {
+        "id": "CC-BY-NC-4.0",
+        "name": "CC BY-NC 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "verdict": "no",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "mp3"
+      ],
+      "durationSec": 14
+    },
+    {
+      "id": "openverse:8a9d7bbb-86d7-4992-8766-ac0b3cb3e53a",
+      "provider": "openverse",
+      "title": "Stream River Water Up Close",
+      "category": "foley",
+      "url": "https://freesound.org/people/jackthemurray/sounds/433589",
+      "previewUrl": "https://cdn.freesound.org/previews/433/433589_5618682-hq.mp3",
+      "downloadable": true,
+      "author": "jackthemurray",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 68.889
+    },
+    {
+      "id": "bbc:NHU05013029",
+      "provider": "bbc",
+      "title": "Cu sound of trickling water in stream. Very distant bird calls. Distant sounds of flowing river.",
+      "category": "ambience",
+      "url": "https://sound-effects.bbcrewind.co.uk/search?q=NHU05013029",
+      "previewUrl": "https://sound-effects-media.bbcrewind.co.uk/mp3/NHU05013029.mp3",
+      "downloadable": true,
+      "form": "phrase",
+      "author": "Andy Milk",
+      "license": {
+        "id": "LicenseRef-BBC-RemArc",
+        "name": "BBC RemArc licence",
+        "url": "https://sound-effects.bbcrewind.co.uk/licensing",
+        "verdict": "no",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "durationSec": 52.1
+    },
+    {
+      "id": "openverse:2db8d338-2bd9-4ef1-8163-fd0cbf0b7007",
+      "provider": "openverse",
+      "title": "serving-water-slowly.aif",
+      "category": "foley",
+      "url": "https://freesound.org/people/hanstimm/sounds/256861",
+      "previewUrl": "https://cdn.freesound.org/previews/256/256861_96-hq.mp3",
+      "downloadable": true,
+      "author": "hanstimm",
+      "license": {
+        "id": "CC-BY-NC-4.0",
+        "name": "CC BY-NC 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "verdict": "no",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "aiff"
+      ],
+      "durationSec": 3.683
+    },
+    {
+      "id": "bbc:NHU05013020",
+      "provider": "bbc",
+      "title": "Midnight. Water gushing through opened sluice gates. \\ Quieter towards the end of the recording. N.B. Exact date of recording not known. Exact episode of 'Tales From the Riverbank' not known. Narrow stereo recording.",
+      "category": "ambience",
+      "url": "https://sound-effects.bbcrewind.co.uk/search?q=NHU05013020",
+      "previewUrl": "https://sound-effects-media.bbcrewind.co.uk/mp3/NHU05013020.mp3",
+      "downloadable": true,
+      "form": "phrase",
+      "author": "Kevin Meredith",
+      "license": {
+        "id": "LicenseRef-BBC-RemArc",
+        "name": "BBC RemArc licence",
+        "url": "https://sound-effects.bbcrewind.co.uk/licensing",
+        "verdict": "no",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "durationSec": 61.078
+    },
+    {
+      "id": "openverse:32e86498-e2c2-40a2-83dc-5a65d200e627",
+      "provider": "openverse",
+      "title": "Serving Water Slowly.wav",
+      "category": "foley",
+      "url": "https://freesound.org/people/rafael45/sounds/241880",
+      "previewUrl": "https://cdn.freesound.org/previews/241/241880_3705920-hq.mp3",
+      "downloadable": true,
+      "author": "rafael45",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 17.749
+    },
+    {
+      "id": "bbc:NHU05013017",
+      "provider": "bbc",
+      "title": "Water trickling and splashing near waterfall.",
+      "category": "ambience",
+      "url": "https://sound-effects.bbcrewind.co.uk/search?q=NHU05013017",
+      "previewUrl": "https://sound-effects-media.bbcrewind.co.uk/mp3/NHU05013017.mp3",
+      "downloadable": true,
+      "form": "phrase",
+      "author": "Hugh Pearson",
+      "license": {
+        "id": "LicenseRef-BBC-RemArc",
+        "name": "BBC RemArc licence",
+        "url": "https://sound-effects.bbcrewind.co.uk/licensing",
+        "verdict": "no",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "durationSec": 97.21
+    },
+    {
+      "id": "openverse:5503a5d6-76e0-4e41-99db-68cb80767d5f",
+      "provider": "openverse",
+      "title": "water>submarine.aif",
+      "category": "foley",
+      "url": "https://freesound.org/people/sculptor/sounds/16937",
+      "previewUrl": "https://cdn.freesound.org/previews/16/16937_54714-hq.mp3",
+      "downloadable": true,
+      "author": "sculptor",
+      "license": {
+        "id": "CC-BY-3.0",
+        "name": "CC BY 3.0",
+        "url": "https://creativecommons.org/licenses/by/3.0/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "aiff"
+      ],
+      "durationSec": 16
+    },
+    {
+      "id": "bbc:NHU05013021",
+      "provider": "bbc",
+      "title": "Fast running water over weir.",
+      "category": "ambience",
+      "url": "https://sound-effects.bbcrewind.co.uk/search?q=NHU05013021",
+      "previewUrl": "https://sound-effects-media.bbcrewind.co.uk/mp3/NHU05013021.mp3",
+      "downloadable": true,
+      "form": "phrase",
+      "author": "Graham Ross",
+      "license": {
+        "id": "LicenseRef-BBC-RemArc",
+        "name": "BBC RemArc licence",
+        "url": "https://sound-effects.bbcrewind.co.uk/licensing",
+        "verdict": "no",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "durationSec": 70.798
+    },
+    {
+      "id": "openverse:157134ab-11a2-4294-bda5-6a5355b765a1",
+      "provider": "openverse",
+      "title": "Dropping tiny pebble in still water surface",
+      "category": "foley",
+      "url": "https://freesound.org/people/jorickhoofd/sounds/160119",
+      "previewUrl": "https://cdn.freesound.org/previews/160/160119_2888453-hq.mp3",
+      "downloadable": true,
+      "form": "one-shot",
+      "author": "jorickhoofd",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 1.165
+    },
+    {
+      "id": "bbc:NHU05013022",
+      "provider": "bbc",
+      "title": "Water lapping gently on shingle shore of Scottish loch. N.B. Exact date of recording unknown. Exact episode of 'Tales from the Riverbank' not known.",
+      "category": "ambience",
+      "url": "https://sound-effects.bbcrewind.co.uk/search?q=NHU05013022",
+      "previewUrl": "https://sound-effects-media.bbcrewind.co.uk/mp3/NHU05013022.mp3",
+      "downloadable": true,
+      "form": "phrase",
+      "author": "Roy Argyle",
+      "license": {
+        "id": "LicenseRef-BBC-RemArc",
+        "name": "BBC RemArc licence",
+        "url": "https://sound-effects.bbcrewind.co.uk/licensing",
+        "verdict": "no",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "durationSec": 147.808
     }
   ]
 }

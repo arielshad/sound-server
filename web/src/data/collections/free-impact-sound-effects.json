@@ -6,7 +6,7 @@
       "fx.impact"
     ]
   },
-  "updatedAt": "2026-12-12T20:10:14.421Z",
+  "updatedAt": "2026-12-14T21:42:09.590Z",
   "samples": [
     {
       "id": "openverse:210a2965-2408-40d4-a1fc-97caed05f251",
@@ -751,27 +751,27 @@
       "free": true
     },
     {
-      "id": "wikimediacommons:Wikipedia_-_Environmental_impact_of_fashion.mp3",
-      "provider": "wikimediacommons",
-      "title": "Wikipedia - Environmental impact of fashion",
+      "id": "bbc:07005126",
+      "provider": "bbc",
+      "title": "Three impact crashes. (Specially created effect)",
       "category": "fx.impact",
-      "url": "https://commons.wikimedia.org/wiki/File:Wikipedia_-_Environmental_impact_of_fashion.mp3",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/Wikipedia_-_Environmental_impact_of_fashion.mp3",
+      "url": "https://sound-effects.bbcrewind.co.uk/search?q=07005126",
+      "previewUrl": "https://sound-effects-media.bbcrewind.co.uk/mp3/07005126.mp3",
       "downloadable": true,
-      "author": "Authors of the Wikipedia article (also the AI tools - see SoniTranslate readme)",
+      "form": "one-shot",
       "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
+        "id": "LicenseRef-BBC-RemArc",
+        "name": "BBC RemArc licence",
+        "url": "https://sound-effects.bbcrewind.co.uk/licensing",
+        "verdict": "no",
+        "attributionRequired": true
       },
       "free": true,
       "formats": [
-        "mp3",
-        "ogg"
+        "wav",
+        "mp3"
       ],
-      "durationSec": 974.42
+      "durationSec": 11.75
     }
   ]
 }

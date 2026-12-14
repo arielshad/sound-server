@@ -6,31 +6,8 @@
       "foley"
     ]
   },
-  "updatedAt": "2026-11-27T14:22:35.312Z",
+  "updatedAt": "2026-12-14T21:41:20.003Z",
   "samples": [
-    {
-      "id": "wikimediacommons:Metal_cabinet_door_jarring.ogg",
-      "provider": "wikimediacommons",
-      "title": "Metal cabinet door jarring",
-      "category": "foley",
-      "url": "https://commons.wikimedia.org/wiki/File:Metal_cabinet_door_jarring.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/23/Metal_cabinet_door_jarring.ogg/Metal_cabinet_door_jarring.ogg.mp3",
-      "downloadable": true,
-      "author": "stephan",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 12.8
-    },
     {
       "id": "openverse:43427866-ed2f-4318-bdcd-ada3662177d5",
       "provider": "openverse",
@@ -92,29 +69,6 @@
         "verdict": "check-terms"
       },
       "free": true
-    },
-    {
-      "id": "wikimediacommons:Squeaky_door.ogg",
-      "provider": "wikimediacommons",
-      "title": "Squeaky door",
-      "category": "foley",
-      "url": "https://commons.wikimedia.org/wiki/File:Squeaky_door.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/15/Squeaky_door.ogg/Squeaky_door.ogg.mp3",
-      "downloadable": true,
-      "author": "leonmire",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 8.49
     },
     {
       "id": "openverse:e792994f-4bbb-4aa0-9b34-c3f21ab608d1",
@@ -200,29 +154,6 @@
         "verdict": "check-terms"
       },
       "free": true
-    },
-    {
-      "id": "wikimediacommons:Springlocked_cellar_door.ogg",
-      "provider": "wikimediacommons",
-      "title": "Springlocked cellar door",
-      "category": "foley",
-      "url": "https://commons.wikimedia.org/wiki/File:Springlocked_cellar_door.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/9b/Springlocked_cellar_door.ogg/Springlocked_cellar_door.ogg.mp3",
-      "downloadable": true,
-      "author": "stephan",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 18.181
     },
     {
       "id": "openverse:deed86e3-446b-410a-9fcd-85e90ac4bd09",
@@ -335,30 +266,6 @@
       "durationSec": 2.116
     },
     {
-      "id": "wikimediacommons:Door_knocker_audio.ogg",
-      "provider": "wikimediacommons",
-      "title": "Door knocker audio",
-      "category": "foley",
-      "url": "https://commons.wikimedia.org/wiki/File:Door_knocker_audio.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7c/Door_knocker_audio.ogg/Door_knocker_audio.ogg.mp3",
-      "downloadable": true,
-      "form": "one-shot",
-      "author": "Mx. Granger",
-      "license": {
-        "id": "CC0-1.0",
-        "name": "CC0 1.0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 1.474
-    },
-    {
       "id": "soundbible:1196-Knocking-On-Door",
       "provider": "soundbible",
       "title": "Knocking On Door",
@@ -418,29 +325,6 @@
         "verdict": "check-terms"
       },
       "free": true
-    },
-    {
-      "id": "wikimediacommons:Squeaky_door_hinge.ogg",
-      "provider": "wikimediacommons",
-      "title": "Squeaky door hinge",
-      "category": "foley",
-      "url": "https://commons.wikimedia.org/wiki/File:Squeaky_door_hinge.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/6a/Squeaky_door_hinge.ogg/Squeaky_door_hinge.ogg.mp3",
-      "downloadable": true,
-      "author": "MKFI",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 7.648
     },
     {
       "id": "openverse:ba24597e-d505-4062-aa4b-64765c87f756",
@@ -527,29 +411,6 @@
       "free": true
     },
     {
-      "id": "wikimediacommons:Garage_door_closing.ogg",
-      "provider": "wikimediacommons",
-      "title": "Garage door closing",
-      "category": "foley",
-      "url": "https://commons.wikimedia.org/wiki/File:Garage_door_closing.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c2/Garage_door_closing.ogg/Garage_door_closing.ogg.mp3",
-      "downloadable": true,
-      "author": "ezwa",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 9.43
-    },
-    {
       "id": "openverse:e7a0eda3-5392-4701-90b2-2c88e1f763ff",
       "provider": "openverse",
       "title": "door - open 01.wav",
@@ -615,29 +476,6 @@
       ]
     },
     {
-      "id": "wikimediacommons:Garage_door_opening.ogg",
-      "provider": "wikimediacommons",
-      "title": "Garage door opening",
-      "category": "foley",
-      "url": "https://commons.wikimedia.org/wiki/File:Garage_door_opening.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4e/Garage_door_opening.ogg/Garage_door_opening.ogg.mp3",
-      "downloadable": true,
-      "author": "ezwa",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 8.411
-    },
-    {
       "id": "openverse:aec0904a-4703-4303-88bb-879ec6031fa5",
       "provider": "openverse",
       "title": "Door closing, door closed",
@@ -695,29 +533,6 @@
         "wav",
         "mp3"
       ]
-    },
-    {
-      "id": "wikimediacommons:Door_handle_creaking.ogg",
-      "provider": "wikimediacommons",
-      "title": "Door handle creaking",
-      "category": "foley",
-      "url": "https://commons.wikimedia.org/wiki/File:Door_handle_creaking.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/74/Door_handle_creaking.ogg/Door_handle_creaking.ogg.mp3",
-      "downloadable": true,
-      "author": "stephan",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 5.094
     },
     {
       "id": "opengameart:creaky-light-wooden-door",
@@ -780,6 +595,179 @@
         "mp3"
       ],
       "durationSec": 4.711
+    },
+    {
+      "id": "bbc:07037546",
+      "provider": "bbc",
+      "title": "Door key in door, opened, feet wiped, door shut.",
+      "category": "foley",
+      "url": "https://sound-effects.bbcrewind.co.uk/search?q=07037546",
+      "previewUrl": "https://sound-effects-media.bbcrewind.co.uk/mp3/07037546.mp3",
+      "downloadable": true,
+      "license": {
+        "id": "LicenseRef-BBC-RemArc",
+        "name": "BBC RemArc licence",
+        "url": "https://sound-effects.bbcrewind.co.uk/licensing",
+        "verdict": "no",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "durationSec": 20.399
+    },
+    {
+      "id": "bbc:07011092",
+      "provider": "bbc",
+      "title": "Wooden barn door. Old door closed.",
+      "category": "foley",
+      "url": "https://sound-effects.bbcrewind.co.uk/search?q=07011092",
+      "previewUrl": "https://sound-effects-media.bbcrewind.co.uk/mp3/07011092.mp3",
+      "downloadable": true,
+      "license": {
+        "id": "LicenseRef-BBC-RemArc",
+        "name": "BBC RemArc licence",
+        "url": "https://sound-effects.bbcrewind.co.uk/licensing",
+        "verdict": "no",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "durationSec": 4
+    },
+    {
+      "id": "bbc:07011093",
+      "provider": "bbc",
+      "title": "Wooden barn door. Old door closed. (heavy)",
+      "category": "foley",
+      "url": "https://sound-effects.bbcrewind.co.uk/search?q=07011093",
+      "previewUrl": "https://sound-effects-media.bbcrewind.co.uk/mp3/07011093.mp3",
+      "downloadable": true,
+      "license": {
+        "id": "LicenseRef-BBC-RemArc",
+        "name": "BBC RemArc licence",
+        "url": "https://sound-effects.bbcrewind.co.uk/licensing",
+        "verdict": "no",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "durationSec": 4
+    },
+    {
+      "id": "bbc:07037621",
+      "provider": "bbc",
+      "title": "Door slams.",
+      "category": "foley",
+      "url": "https://sound-effects.bbcrewind.co.uk/search?q=07037621",
+      "previewUrl": "https://sound-effects-media.bbcrewind.co.uk/mp3/07037621.mp3",
+      "downloadable": true,
+      "license": {
+        "id": "LicenseRef-BBC-RemArc",
+        "name": "BBC RemArc licence",
+        "url": "https://sound-effects.bbcrewind.co.uk/licensing",
+        "verdict": "no",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "durationSec": 8.947
+    },
+    {
+      "id": "bbc:07037555",
+      "provider": "bbc",
+      "title": "Door creak.",
+      "category": "foley",
+      "url": "https://sound-effects.bbcrewind.co.uk/search?q=07037555",
+      "previewUrl": "https://sound-effects-media.bbcrewind.co.uk/mp3/07037555.mp3",
+      "downloadable": true,
+      "license": {
+        "id": "LicenseRef-BBC-RemArc",
+        "name": "BBC RemArc licence",
+        "url": "https://sound-effects.bbcrewind.co.uk/licensing",
+        "verdict": "no",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "durationSec": 13.2
+    },
+    {
+      "id": "bbc:07011096",
+      "provider": "bbc",
+      "title": "Wooden barn door. Heavy door closed (interior)",
+      "category": "foley",
+      "url": "https://sound-effects.bbcrewind.co.uk/search?q=07011096",
+      "previewUrl": "https://sound-effects-media.bbcrewind.co.uk/mp3/07011096.mp3",
+      "downloadable": true,
+      "license": {
+        "id": "LicenseRef-BBC-RemArc",
+        "name": "BBC RemArc licence",
+        "url": "https://sound-effects.bbcrewind.co.uk/licensing",
+        "verdict": "no",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "durationSec": 4
+    },
+    {
+      "id": "opengameart:iron-door",
+      "provider": "opengameart",
+      "title": "Iron Door",
+      "category": "foley",
+      "url": "https://opengameart.org/content/iron-door",
+      "previewUrl": "https://opengameart.org/sites/default/files/audio_preview/iron_door.ogg.mp3",
+      "downloadable": true,
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/audio_preview/iron_door.ogg.png",
+      "license": {
+        "id": "LicenseRef-OpenGameArt-per-item-licence",
+        "name": "OpenGameArt per-item licence",
+        "url": "https://opengameart.org/content/faq",
+        "verdict": "check-terms"
+      },
+      "free": true
+    },
+    {
+      "id": "openverse:bae79a22-4aa1-402f-848d-55f54f225691",
+      "provider": "openverse",
+      "title": "Door slam 1.wav",
+      "category": "foley",
+      "url": "https://freesound.org/people/bennstir/sounds/80928",
+      "previewUrl": "https://cdn.freesound.org/previews/80/80928_16052-hq.mp3",
+      "downloadable": true,
+      "form": "one-shot",
+      "author": "bennstir",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 1.295
     }
   ]
 }
