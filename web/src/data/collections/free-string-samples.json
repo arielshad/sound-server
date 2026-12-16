@@ -6,54 +6,8 @@
       "strings"
     ]
   },
-  "updatedAt": "2026-10-24T09:11:43.782Z",
+  "updatedAt": "2026-12-16T15:41:09.785Z",
   "samples": [
-    {
-      "id": "wikimediacommons:Inleiding_Festival_Strings_Lucerne_(audio).mp3",
-      "provider": "wikimediacommons",
-      "title": "Inleiding Festival Strings Lucerne (audio)",
-      "category": "strings",
-      "url": "https://commons.wikimedia.org/wiki/File:Inleiding_Festival_Strings_Lucerne_(audio).mp3",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/6/67/Inleiding_Festival_Strings_Lucerne_%28audio%29.mp3",
-      "downloadable": true,
-      "author": "deSingel",
-      "license": {
-        "id": "CC-BY-4.0",
-        "name": "CC BY 4.0",
-        "url": "https://creativecommons.org/licenses/by/4.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 1913.361
-    },
-    {
-      "id": "wikimediacommons:Canon_(2004)_-_Strolling_Strings_-_United_States_Air_Force_Band.mp3",
-      "provider": "wikimediacommons",
-      "title": "Canon (2004) - Strolling Strings - United States Air Force Band",
-      "category": "strings",
-      "url": "https://commons.wikimedia.org/wiki/File:Canon_(2004)_-_Strolling_Strings_-_United_States_Air_Force_Band.mp3",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/1/12/Canon_%282004%29_-_Strolling_Strings_-_United_States_Air_Force_Band.mp3",
-      "downloadable": true,
-      "author": "Composition: Johann Pachelbel; Arrangement: Frank Hudson; Performance: United States Air Force Band, Strolling Strings; ",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 228.812
-    },
     {
       "id": "strudel:vcsl/harp/0",
       "provider": "strudel",
@@ -75,52 +29,6 @@
       "formats": [
         "wav"
       ]
-    },
-    {
-      "id": "wikimediacommons:Amazing_Grace_(2004)_-_Strolling_Strings_-_United_States_Air_Force_Band.mp3",
-      "provider": "wikimediacommons",
-      "title": "Amazing Grace (2004) - Strolling Strings - United States Air Force Band",
-      "category": "strings",
-      "url": "https://commons.wikimedia.org/wiki/File:Amazing_Grace_(2004)_-_Strolling_Strings_-_United_States_Air_Force_Band.mp3",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/Amazing_Grace_%282004%29_-_Strolling_Strings_-_United_States_Air_Force_Band.mp3",
-      "downloadable": true,
-      "author": "Composition: traditional; Arrangement: Cleveland Chandler; Performance: United States Air Force Band, Strolling Strings;",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 125.027
-    },
-    {
-      "id": "wikimediacommons:Serenade_for_Strings_-mvt-1-_Elgar.ogg",
-      "provider": "wikimediacommons",
-      "title": "Serenade for Strings -mvt-1- Elgar",
-      "category": "strings",
-      "url": "https://commons.wikimedia.org/wiki/File:Serenade_for_Strings_-mvt-1-_Elgar.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e5/Serenade_for_Strings_-mvt-1-_Elgar.ogg/Serenade_for_Strings_-mvt-1-_Elgar.ogg.mp3",
-      "downloadable": true,
-      "author": "Edward Elgar, performed by the United States Army Strings",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 757.002
     },
     {
       "id": "strudel:vcsl/harp/1",
@@ -145,29 +53,6 @@
       ]
     },
     {
-      "id": "wikimediacommons:Allegro_in_C_Major_-_Air_Force_Strings_-_United_States_Air_Force_Band.mp3",
-      "provider": "wikimediacommons",
-      "title": "Allegro in C Major - Air Force Strings - United States Air Force Band",
-      "category": "strings",
-      "url": "https://commons.wikimedia.org/wiki/File:Allegro_in_C_Major_-_Air_Force_Strings_-_United_States_Air_Force_Band.mp3",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Allegro_in_C_Major_-_Air_Force_Strings_-_United_States_Air_Force_Band.mp3",
-      "downloadable": true,
-      "author": "Composition: Gaetano Donizetti; Performance: United States Air Force Band, Air Force Strings; Recording: United States A",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 413.497
-    },
-    {
       "id": "strudel:vcsl/harp/2",
       "provider": "strudel",
       "title": "VCSL · harp A6 · 2",
@@ -188,29 +73,6 @@
       "formats": [
         "wav"
       ]
-    },
-    {
-      "id": "wikimediacommons:'Rule,_Britannia!'_(United_States_Army_Strings).oga",
-      "provider": "wikimediacommons",
-      "title": "'Rule, Britannia!' (United States Army Strings)",
-      "category": "strings",
-      "url": "https://commons.wikimedia.org/wiki/File:%27Rule,_Britannia!%27_(United_States_Army_Strings).oga",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/45/%27Rule%2C_Britannia%21%27_%28United_States_Army_Strings%29.oga/%27Rule%2C_Britannia%21%27_%28United_States_Army_Strings%29.oga.mp3",
-      "downloadable": true,
-      "author": "United States Army Strings",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 76.71
     },
     {
       "id": "strudel:vcsl/harp/3",
@@ -235,29 +97,6 @@
       ]
     },
     {
-      "id": "wikimediacommons:Miserlou_-_Strolling_Strings_-_United_States_Air_Force_Band.mp3",
-      "provider": "wikimediacommons",
-      "title": "Miserlou - Strolling Strings - United States Air Force Band",
-      "category": "strings",
-      "url": "https://commons.wikimedia.org/wiki/File:Miserlou_-_Strolling_Strings_-_United_States_Air_Force_Band.mp3",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/6/66/Miserlou_-_Strolling_Strings_-_United_States_Air_Force_Band.mp3",
-      "downloadable": true,
-      "author": "Composition: traditional; Arrangement: Robert Walters; Performance: United States Air Force Band, Strolling Strings; Rec",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 145.22
-    },
-    {
       "id": "strudel:vcsl/harp/4",
       "provider": "strudel",
       "title": "VCSL · harp B3 · 4",
@@ -278,29 +117,6 @@
       "formats": [
         "wav"
       ]
-    },
-    {
-      "id": "wikimediacommons:Espana_-_Strolling_Strings_-_United_States_Air_Force_Band.mp3",
-      "provider": "wikimediacommons",
-      "title": "Espana - Strolling Strings - United States Air Force Band",
-      "category": "strings",
-      "url": "https://commons.wikimedia.org/wiki/File:Espana_-_Strolling_Strings_-_United_States_Air_Force_Band.mp3",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/2/25/Espana_-_Strolling_Strings_-_United_States_Air_Force_Band.mp3",
-      "downloadable": true,
-      "author": "Composition: Emmanuel Chabrier; Performance: United States Air Force Band, Strolling Strings; Recording: United States A",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 175.398
     },
     {
       "id": "strudel:vcsl/harp/5",
@@ -325,29 +141,6 @@
       ]
     },
     {
-      "id": "wikimediacommons:La_Danza_-_Strolling_Strings_-_United_States_Air_Force_Band.mp3",
-      "provider": "wikimediacommons",
-      "title": "La Danza - Strolling Strings - United States Air Force Band",
-      "category": "strings",
-      "url": "https://commons.wikimedia.org/wiki/File:La_Danza_-_Strolling_Strings_-_United_States_Air_Force_Band.mp3",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d3/La_Danza_-_Strolling_Strings_-_United_States_Air_Force_Band.mp3",
-      "downloadable": true,
-      "author": "Composition: Gioachino Rossini; Performance: United States Air Force Band, Strolling Strings; Recording: United States A",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 170.856
-    },
-    {
       "id": "strudel:vcsl/harp/6",
       "provider": "strudel",
       "title": "VCSL · harp B6 · 6",
@@ -368,29 +161,6 @@
       "formats": [
         "wav"
       ]
-    },
-    {
-      "id": "wikimediacommons:Tarantella_-_Air_Force_Strings_-_United_States_Air_Force_Band.mp3",
-      "provider": "wikimediacommons",
-      "title": "Tarantella - Air Force Strings - United States Air Force Band",
-      "category": "strings",
-      "url": "https://commons.wikimedia.org/wiki/File:Tarantella_-_Air_Force_Strings_-_United_States_Air_Force_Band.mp3",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/5/54/Tarantella_-_Air_Force_Strings_-_United_States_Air_Force_Band.mp3",
-      "downloadable": true,
-      "author": "Composition: traditional; Arrangement: William Popp; Performance: United States Air Force Band, Air Force Strings; Recor",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 101.925
     },
     {
       "id": "strudel:vcsl/harp/7",
@@ -415,29 +185,6 @@
       ]
     },
     {
-      "id": "wikimediacommons:Strings_G-Major_Scale.ogg",
-      "provider": "wikimediacommons",
-      "title": "Strings G-Major Scale",
-      "category": "strings",
-      "url": "https://commons.wikimedia.org/wiki/File:Strings_G-Major_Scale.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d6/Strings_G-Major_Scale.ogg/Strings_G-Major_Scale.ogg.mp3",
-      "downloadable": true,
-      "author": "SoylentGreen",
-      "license": {
-        "id": "CC-BY-SA-4.0",
-        "name": "CC BY-SA 4.0",
-        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "verdict": "restricted",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 8.557
-    },
-    {
       "id": "strudel:vcsl/harp/8",
       "provider": "strudel",
       "title": "VCSL · harp C5 · 8",
@@ -458,29 +205,6 @@
       "formats": [
         "wav"
       ]
-    },
-    {
-      "id": "wikimediacommons:Air_-_Air_Force_Strings_-_United_States_Air_Force_Band.mp3",
-      "provider": "wikimediacommons",
-      "title": "Air - Air Force Strings - United States Air Force Band",
-      "category": "strings",
-      "url": "https://commons.wikimedia.org/wiki/File:Air_-_Air_Force_Strings_-_United_States_Air_Force_Band.mp3",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Air_-_Air_Force_Strings_-_United_States_Air_Force_Band.mp3",
-      "downloadable": true,
-      "author": "Composition: Johann Sebastian Bach; Performance: United States Air Force Band, Air Force Strings; Recording: United Stat",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 183.306
     },
     {
       "id": "strudel:vcsl/harp/9",
@@ -505,29 +229,6 @@
       ]
     },
     {
-      "id": "wikimediacommons:Flight_of_the_Bumblebee_-_Strolling_Strings_-_United_States_Air_Force_Band.mp3",
-      "provider": "wikimediacommons",
-      "title": "Flight of the Bumblebee - Strolling Strings - United States Air Force Band",
-      "category": "strings",
-      "url": "https://commons.wikimedia.org/wiki/File:Flight_of_the_Bumblebee_-_Strolling_Strings_-_United_States_Air_Force_Band.mp3",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Flight_of_the_Bumblebee_-_Strolling_Strings_-_United_States_Air_Force_Band.mp3",
-      "downloadable": true,
-      "author": "Composition: Nikolai Rimsky-Korsakov; Performance: United States Air Force Band, Strolling Strings; Recording: United St",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 81.62
-    },
-    {
       "id": "strudel:vcsl/harp/10",
       "provider": "strudel",
       "title": "VCSL · harp D4 · 10",
@@ -548,29 +249,6 @@
       "formats": [
         "wav"
       ]
-    },
-    {
-      "id": "wikimediacommons:Invention_No._8_-_Strolling_Strings_-_United_States_Air_Force_Band.mp3",
-      "provider": "wikimediacommons",
-      "title": "Invention No. 8 - Strolling Strings - United States Air Force Band",
-      "category": "strings",
-      "url": "https://commons.wikimedia.org/wiki/File:Invention_No._8_-_Strolling_Strings_-_United_States_Air_Force_Band.mp3",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/3/33/Invention_No._8_-_Strolling_Strings_-_United_States_Air_Force_Band.mp3",
-      "downloadable": true,
-      "author": "Composition: Johann Sebastian Bach; Performance: United States Air Force Band, Strolling Strings; Recording: United Stat",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 61.654
     },
     {
       "id": "strudel:vcsl/harp/11",
@@ -821,6 +499,330 @@
         "wav"
       ],
       "durationSec": 13.241
+    },
+    {
+      "id": "ghosthack:keys-and-strings-volume-3",
+      "provider": "ghosthack",
+      "title": "Keys and Strings Volume 3",
+      "category": "strings",
+      "url": "https://www.ghosthack.de/keys-and-strings-volume-3",
+      "previewUrl": "https://www.ghosthack.de/media/9b/64/8d/1707224167/keys-and-strings-3_demo0-90.mp3",
+      "downloadable": false,
+      "form": "pack",
+      "thumbnailUrl": "https://www.ghosthack.de/media/10/27/32/1707219087/keys-and-strings-vol-3.jpg",
+      "author": "Ghosthack",
+      "license": {
+        "id": "LicenseRef-Ghosthack-licence",
+        "name": "Ghosthack licence",
+        "url": "https://www.ghosthack.de/Information/General-Terms-Conditions/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": false,
+      "formats": [
+        "wav"
+      ]
+    },
+    {
+      "id": "ghosthack:grand-sonata",
+      "provider": "ghosthack",
+      "title": "Grand Sonata No.1 - Keys & Strings",
+      "category": "strings",
+      "url": "https://www.ghosthack.de/grand-sonata",
+      "previewUrl": "https://www.ghosthack.de/media/b5/cf/60/1666953163/grand-sonata-keys-strings_demo0.mp3",
+      "downloadable": false,
+      "form": "pack",
+      "thumbnailUrl": "https://www.ghosthack.de/media/07/4c/71/1687278306/grand_sonata_Product_trans.jpg",
+      "author": "Ghosthack",
+      "license": {
+        "id": "LicenseRef-Ghosthack-licence",
+        "name": "Ghosthack licence",
+        "url": "https://www.ghosthack.de/Information/General-Terms-Conditions/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": false,
+      "formats": [
+        "wav"
+      ]
+    },
+    {
+      "id": "ghosthack:keys-and-strings",
+      "provider": "ghosthack",
+      "title": "Keys & Strings",
+      "category": "strings",
+      "url": "https://www.ghosthack.de/keys-and-strings",
+      "previewUrl": "https://www.ghosthack.de/media/bc/73/0e/1666953266/keys-and-strings_demo0.mp3",
+      "downloadable": false,
+      "form": "pack",
+      "thumbnailUrl": "https://www.ghosthack.de/media/73/ab/ee/1687278232/Keys_and_Strings_Product_trans.jpg",
+      "author": "Ghosthack",
+      "license": {
+        "id": "LicenseRef-Ghosthack-licence",
+        "name": "Ghosthack licence",
+        "url": "https://www.ghosthack.de/Information/General-Terms-Conditions/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": false,
+      "formats": [
+        "wav"
+      ]
+    },
+    {
+      "id": "ghosthack:keys-and-strings-2",
+      "provider": "ghosthack",
+      "title": "Keys & Strings Volume 2",
+      "category": "strings",
+      "url": "https://www.ghosthack.de/keys-and-strings-2",
+      "previewUrl": "https://www.ghosthack.de/media/2f/b3/13/1666953158/keys-and-strings-2_demo0.mp3",
+      "downloadable": false,
+      "form": "pack",
+      "thumbnailUrl": "https://www.ghosthack.de/media/0b/2d/5e/1687278311/Keys_and_Strings_vol_2_Product_trans.jpg",
+      "author": "Ghosthack",
+      "license": {
+        "id": "LicenseRef-Ghosthack-licence",
+        "name": "Ghosthack licence",
+        "url": "https://www.ghosthack.de/Information/General-Terms-Conditions/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": false,
+      "formats": [
+        "wav"
+      ]
+    },
+    {
+      "id": "ghosthack:cello-atmospheres",
+      "provider": "ghosthack",
+      "title": "Cello Atmospheres",
+      "category": "strings",
+      "url": "https://www.ghosthack.de/cello-atmospheres",
+      "previewUrl": "https://www.ghosthack.de/media/87/36/97/1717496827/cello-atmospheres_demo0.mp3",
+      "downloadable": false,
+      "form": "pack",
+      "thumbnailUrl": "https://www.ghosthack.de/media/8e/ac/af/1716817038/cello-atmospheres.jpg",
+      "author": "Ghosthack",
+      "license": {
+        "id": "LicenseRef-Ghosthack-licence",
+        "name": "Ghosthack licence",
+        "url": "https://www.ghosthack.de/Information/General-Terms-Conditions/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": false,
+      "formats": [
+        "wav"
+      ]
+    },
+    {
+      "id": "ghosthack:inspiring-orchestral-construction-kits",
+      "provider": "ghosthack",
+      "title": "Inspiring Orchestral Construction Kits",
+      "category": "strings",
+      "url": "https://www.ghosthack.de/inspiring-orchestral-construction-kits",
+      "previewUrl": "https://www.ghosthack.de/media/9b/d3/ce/1772707812/sonuscore-inspiring-orchestral-construction-kits.mp3",
+      "downloadable": false,
+      "form": "pack",
+      "thumbnailUrl": "https://www.ghosthack.de/media/a9/6e/bf/1772199846/sonuscore-inspiring-orchestral-construction-kits.jpg",
+      "author": "Ghosthack",
+      "license": {
+        "id": "LicenseRef-Ghosthack-licence",
+        "name": "Ghosthack licence",
+        "url": "https://www.ghosthack.de/Information/General-Terms-Conditions/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": false,
+      "formats": [
+        "wav"
+      ]
+    },
+    {
+      "id": "openverse:a9432f2b-d590-496f-bcaa-0ff1001b02b5",
+      "provider": "openverse",
+      "title": "long string su 51.wav",
+      "category": "strings",
+      "url": "https://freesound.org/people/ERH/sounds/42544",
+      "previewUrl": "https://cdn.freesound.org/previews/42/42544_215874-hq.mp3",
+      "downloadable": true,
+      "author": "ERH",
+      "license": {
+        "id": "CC-BY-NC-4.0",
+        "name": "CC BY-NC 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "verdict": "no",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 62.972
+    },
+    {
+      "id": "ghosthack:orchestral-essentials",
+      "provider": "ghosthack",
+      "title": "Orchestral Essentials",
+      "category": "strings",
+      "url": "https://www.ghosthack.de/orchestral-essentials",
+      "previewUrl": "https://www.ghosthack.de/media/7e/c0/0c/1666953483/orchestral-essentials_demo1.mp3",
+      "downloadable": false,
+      "form": "pack",
+      "thumbnailUrl": "https://www.ghosthack.de/media/85/d3/6e/1687278092/Orchestral_Essentials_Product_trans.jpg",
+      "author": "Ghosthack",
+      "license": {
+        "id": "LicenseRef-Ghosthack-licence",
+        "name": "Ghosthack licence",
+        "url": "https://www.ghosthack.de/Information/General-Terms-Conditions/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": false,
+      "formats": [
+        "wav"
+      ]
+    },
+    {
+      "id": "openverse:248c9e35-96df-46e5-9707-ddfc80d1a8a2",
+      "provider": "openverse",
+      "title": "Emotional String",
+      "category": "strings",
+      "url": "https://freesound.org/people/BeatProduction/sounds/178995",
+      "previewUrl": "https://cdn.freesound.org/previews/178/178995_3327025-hq.mp3",
+      "downloadable": true,
+      "author": "BeatProduction",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 29.548
+    },
+    {
+      "id": "ghosthack:inspiring-orchestral-loops",
+      "provider": "ghosthack",
+      "title": "Inspiring Orchestral Loops",
+      "category": "strings",
+      "url": "https://www.ghosthack.de/inspiring-orchestral-loops",
+      "previewUrl": "https://www.ghosthack.de/media/53/3a/ca/1772452391/inspiring-orchestral-loops-demotrack.mp3",
+      "downloadable": false,
+      "form": "pack",
+      "thumbnailUrl": "https://www.ghosthack.de/media/a6/09/28/1772199846/sonuscore-orchestral-loops.jpg",
+      "author": "Ghosthack",
+      "license": {
+        "id": "LicenseRef-Ghosthack-licence",
+        "name": "Ghosthack licence",
+        "url": "https://www.ghosthack.de/Information/General-Terms-Conditions/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": false,
+      "formats": [
+        "wav"
+      ]
+    },
+    {
+      "id": "openverse:fd8c95dc-2bb7-48bd-a308-b7d112a0e1f1",
+      "provider": "openverse",
+      "title": "String Ending",
+      "category": "strings",
+      "url": "https://freesound.org/people/mriedl/sounds/410548",
+      "previewUrl": "https://cdn.freesound.org/previews/410/410548_5659355-hq.mp3",
+      "downloadable": true,
+      "author": "mriedl",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "m4a"
+      ],
+      "durationSec": 7.45
+    },
+    {
+      "id": "openverse:b1dd3ec8-5778-4714-ad86-865d4fd618ce",
+      "provider": "openverse",
+      "title": "strings sbh nmr b2 35.wav",
+      "category": "strings",
+      "url": "https://freesound.org/people/ERH/sounds/60949",
+      "previewUrl": "https://cdn.freesound.org/previews/60/60949_215874-hq.mp3",
+      "downloadable": true,
+      "author": "ERH",
+      "license": {
+        "id": "CC-BY-NC-4.0",
+        "name": "CC BY-NC 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "verdict": "no",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 117.447
+    },
+    {
+      "id": "openverse:19b041c7-e210-4a4a-b54a-7b934c021380",
+      "provider": "openverse",
+      "title": "sbhm strings 42.wav",
+      "category": "strings",
+      "url": "https://freesound.org/people/ERH/sounds/43364",
+      "previewUrl": "https://cdn.freesound.org/previews/43/43364_215874-hq.mp3",
+      "downloadable": true,
+      "author": "ERH",
+      "license": {
+        "id": "CC-BY-NC-4.0",
+        "name": "CC BY-NC 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "verdict": "no",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 41.563
+    },
+    {
+      "id": "openverse:1ba27c1c-a844-4069-b4d9-005282821673",
+      "provider": "openverse",
+      "title": "Dramatic Drums and Strings 120bpm 2.wav",
+      "category": "strings",
+      "url": "https://freesound.org/people/TheTunk/sounds/217575",
+      "previewUrl": "https://cdn.freesound.org/previews/217/217575_2132540-hq.mp3",
+      "downloadable": true,
+      "form": "loop",
+      "author": "TheTunk",
+      "license": {
+        "id": "CC-BY-NC-4.0",
+        "name": "CC BY-NC 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "verdict": "no",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "bpm": 120,
+      "durationSec": 99.712
     }
   ]
 }

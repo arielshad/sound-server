@@ -6,7 +6,7 @@
       "foley"
     ]
   },
-  "updatedAt": "2026-10-23T09:39:45.742Z",
+  "updatedAt": "2026-12-16T15:40:02.409Z",
   "samples": [
     {
       "id": "soundbible:1761-Glass-Breaking",
@@ -29,31 +29,6 @@
         "wav",
         "mp3"
       ]
-    },
-    {
-      "id": "wikimediacommons:GLASS_BELL_TAPPING_SOUND.wav",
-      "provider": "wikimediacommons",
-      "title": "GLASS BELL TAPPING SOUND",
-      "category": "foley",
-      "url": "https://commons.wikimedia.org/wiki/File:GLASS_BELL_TAPPING_SOUND.wav",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/fa/GLASS_BELL_TAPPING_SOUND.wav/GLASS_BELL_TAPPING_SOUND.wav.mp3",
-      "downloadable": true,
-      "form": "one-shot",
-      "author": "Muldoonsamuel55",
-      "license": {
-        "id": "CC0-1.0",
-        "name": "CC0 1.0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "wav",
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 0.635
     },
     {
       "id": "orangefreesounds:58310",
@@ -94,29 +69,6 @@
         "verdict": "check-terms"
       },
       "free": true
-    },
-    {
-      "id": "wikimediacommons:Binging_glass.ogg",
-      "provider": "wikimediacommons",
-      "title": "Binging glass",
-      "category": "foley",
-      "url": "https://commons.wikimedia.org/wiki/File:Binging_glass.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/2b/Binging_glass.ogg/Binging_glass.ogg.mp3",
-      "downloadable": true,
-      "author": "hugh",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 65.62
     },
     {
       "id": "soundbible:2084-Glass-Ping",
@@ -180,29 +132,6 @@
       "free": true
     },
     {
-      "id": "wikimediacommons:Zero-project_-_Through_the_looking_glass_(ringtone).ogg",
-      "provider": "wikimediacommons",
-      "title": "Zero-project - Through the looking glass (ringtone)",
-      "category": "foley",
-      "url": "https://commons.wikimedia.org/wiki/File:Zero-project_-_Through_the_looking_glass_(ringtone).ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/57/Zero-project_-_Through_the_looking_glass_%28ringtone%29.ogg/Zero-project_-_Through_the_looking_glass_%28ringtone%29.ogg.mp3",
-      "downloadable": true,
-      "author": "zero-project",
-      "license": {
-        "id": "CC-BY-4.0",
-        "name": "CC BY 4.0",
-        "url": "https://creativecommons.org/licenses/by/4.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 40.696
-    },
-    {
       "id": "soundbible:1765-Glass-Break",
       "provider": "soundbible",
       "title": "Glass Break",
@@ -264,29 +193,6 @@
       "free": true
     },
     {
-      "id": "wikimediacommons:Little_Glass_Men_-_Spray_paint_it_Gold.mp3",
-      "provider": "wikimediacommons",
-      "title": "Little Glass Men - Spray paint it Gold",
-      "category": "foley",
-      "url": "https://commons.wikimedia.org/wiki/File:Little_Glass_Men_-_Spray_paint_it_Gold.mp3",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/Little_Glass_Men_-_Spray_paint_it_Gold.mp3",
-      "downloadable": true,
-      "author": "Little Glass Men",
-      "license": {
-        "id": "CC-BY-4.0",
-        "name": "CC BY 4.0",
-        "url": "https://creativecommons.org/licenses/by/4.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 151.458
-    },
-    {
       "id": "soundbible:2182-Ice-Cubes-Glass",
       "provider": "soundbible",
       "title": "Ice Cubes Glass",
@@ -330,30 +236,6 @@
         "mp3"
       ],
       "durationSec": 1
-    },
-    {
-      "id": "wikimediacommons:Glass_Huayra.ogg",
-      "provider": "wikimediacommons",
-      "title": "Glass Huayra",
-      "category": "foley",
-      "url": "https://commons.wikimedia.org/wiki/File:Glass_Huayra.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/ac/Glass_Huayra.ogg/Glass_Huayra.ogg.mp3",
-      "downloadable": true,
-      "form": "one-shot",
-      "author": "redpanal.org",
-      "license": {
-        "id": "CC-BY-SA-3.0",
-        "name": "CC BY-SA 3.0",
-        "url": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "verdict": "restricted",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 0.752
     },
     {
       "id": "soundbible:125-Crystal-Glass",
@@ -400,29 +282,6 @@
       "durationSec": 3
     },
     {
-      "id": "wikimediacommons:Zero-project_-_02_-_Through_the_looking_glass_(trance_version).ogg",
-      "provider": "wikimediacommons",
-      "title": "Zero-project - 02 - Through the looking glass (trance version)",
-      "category": "foley",
-      "url": "https://commons.wikimedia.org/wiki/File:Zero-project_-_02_-_Through_the_looking_glass_(trance_version).ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c3/Zero-project_-_02_-_Through_the_looking_glass_%28trance_version%29.ogg/Zero-project_-_02_-_Through_the_looking_glass_%28trance_version%29.ogg.mp3",
-      "downloadable": true,
-      "author": "zero-project",
-      "license": {
-        "id": "CC-BY-4.0",
-        "name": "CC BY 4.0",
-        "url": "https://creativecommons.org/licenses/by/4.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 186.667
-    },
-    {
       "id": "soundbible:314-Glass-Cookie-Jar",
       "provider": "soundbible",
       "title": "Glass Cookie Jar",
@@ -465,29 +324,6 @@
         "mp3"
       ],
       "durationSec": 5
-    },
-    {
-      "id": "wikimediacommons:Zero-project_-_Through_the_looking_glass_-_Trance_version_(ringtone).ogg",
-      "provider": "wikimediacommons",
-      "title": "Zero-project - Through the looking glass - Trance version (ringtone)",
-      "category": "foley",
-      "url": "https://commons.wikimedia.org/wiki/File:Zero-project_-_Through_the_looking_glass_-_Trance_version_(ringtone).ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c3/Zero-project_-_Through_the_looking_glass_-_Trance_version_%28ringtone%29.ogg/Zero-project_-_Through_the_looking_glass_-_Trance_version_%28ringtone%29.ogg.mp3",
-      "downloadable": true,
-      "author": "zero-project",
-      "license": {
-        "id": "CC-BY-4.0",
-        "name": "CC BY 4.0",
-        "url": "https://creativecommons.org/licenses/by/4.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 40
     },
     {
       "id": "soundbible:218-Pouring-A-Glass-Full",
@@ -535,28 +371,6 @@
       "durationSec": 2
     },
     {
-      "id": "wikimediacommons:The_Dave_Feldman_Show_-_Todd_Glass_&_Sam_Seder.opus",
-      "provider": "wikimediacommons",
-      "title": "The Dave Feldman Show - Todd Glass & Sam Seder",
-      "category": "foley",
-      "url": "https://commons.wikimedia.org/wiki/File:The_Dave_Feldman_Show_-_Todd_Glass_%26_Sam_Seder.opus",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c7/The_Dave_Feldman_Show_-_Todd_Glass_%26_Sam_Seder.opus",
-      "downloadable": true,
-      "author": "David Feldman",
-      "license": {
-        "id": "CC-BY-3.0",
-        "name": "CC BY 3.0",
-        "url": "https://creativecommons.org/licenses/by/3.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "opus"
-      ],
-      "durationSec": 15046.181
-    },
-    {
       "id": "orangefreesounds:15542",
       "provider": "orangefreesounds",
       "title": "Broken Glass Sound Effect",
@@ -578,29 +392,6 @@
         "mp3"
       ],
       "durationSec": 1
-    },
-    {
-      "id": "wikimediacommons:Philip_Glass_Lou_Reed_Laurie_Anderson_Occupy_Lincoln_Center_General_Assembly_Dec_1_2011_-_NewYorkRawVideos.ogg",
-      "provider": "wikimediacommons",
-      "title": "Philip Glass Lou Reed Laurie Anderson Occupy Lincoln Center General Assembly Dec 1 2011 - NewYorkRawVideos",
-      "category": "foley",
-      "url": "https://commons.wikimedia.org/wiki/File:Philip_Glass_Lou_Reed_Laurie_Anderson_Occupy_Lincoln_Center_General_Assembly_Dec_1_2011_-_NewYorkRawVideos.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/21/Philip_Glass_Lou_Reed_Laurie_Anderson_Occupy_Lincoln_Center_General_Assembly_Dec_1_2011_-_NewYorkRawVideos.ogg/Philip_Glass_Lou_Reed_Laurie_Anderson_Occupy_Lincoln_Center_General_Assembly_Dec_1_2011_-_NewYorkRawVideos.ogg.mp3",
-      "downloadable": true,
-      "author": "NewYorkRawVideos",
-      "license": {
-        "id": "CC-BY-3.0",
-        "name": "CC BY 3.0",
-        "url": "https://creativecommons.org/licenses/by/3.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 1734.264
     },
     {
       "id": "orangefreesounds:44376",
@@ -626,29 +417,6 @@
       "durationSec": 2
     },
     {
-      "id": "wikimediacommons:WWS_Glass-blowingIformingthebody.ogg",
-      "provider": "wikimediacommons",
-      "title": "WWS Glass-blowingIformingthebody",
-      "category": "foley",
-      "url": "https://commons.wikimedia.org/wiki/File:WWS_Glass-blowingIformingthebody.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/1f/WWS_Glass-blowingIformingthebody.ogg/WWS_Glass-blowingIformingthebody.ogg.mp3",
-      "downloadable": true,
-      "author": "Work With Sounds / Konrad Gutkowski",
-      "license": {
-        "id": "CC-BY-4.0",
-        "name": "CC BY 4.0",
-        "url": "https://creativecommons.org/licenses/by/4.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 120.163
-    },
-    {
       "id": "orangefreesounds:8060",
       "provider": "orangefreesounds",
       "title": "Breaking Glass Sound Effect",
@@ -672,29 +440,6 @@
       "durationSec": 1
     },
     {
-      "id": "wikimediacommons:WWS_Glass-blowingIIIformingthedrinkopening.ogg",
-      "provider": "wikimediacommons",
-      "title": "WWS Glass-blowingIIIformingthedrinkopening",
-      "category": "foley",
-      "url": "https://commons.wikimedia.org/wiki/File:WWS_Glass-blowingIIIformingthedrinkopening.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a4/WWS_Glass-blowingIIIformingthedrinkopening.ogg/WWS_Glass-blowingIIIformingthedrinkopening.ogg.mp3",
-      "downloadable": true,
-      "author": "Work With Sounds / Konrad Gutkowski",
-      "license": {
-        "id": "CC-BY-4.0",
-        "name": "CC BY 4.0",
-        "url": "https://creativecommons.org/licenses/by/4.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 203.542
-    },
-    {
       "id": "orangefreesounds:42001",
       "provider": "orangefreesounds",
       "title": "Glass Knocking Sound Effect",
@@ -715,30 +460,6 @@
         "mp3"
       ],
       "durationSec": 5
-    },
-    {
-      "id": "wikimediacommons:Sound_effect_of_cleaning_broken_and_shattered_glass.wav",
-      "provider": "wikimediacommons",
-      "title": "Sound effect of cleaning broken and shattered glass",
-      "category": "foley",
-      "url": "https://commons.wikimedia.org/wiki/File:Sound_effect_of_cleaning_broken_and_shattered_glass.wav",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/3a/Sound_effect_of_cleaning_broken_and_shattered_glass.wav/Sound_effect_of_cleaning_broken_and_shattered_glass.wav.mp3",
-      "downloadable": true,
-      "author": "Subhashish Panigrahi",
-      "license": {
-        "id": "CC-BY-SA-4.0",
-        "name": "CC BY-SA 4.0",
-        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "verdict": "restricted",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "wav",
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 30.577
     },
     {
       "id": "orangefreesounds:41774",
@@ -764,29 +485,6 @@
       "durationSec": 2
     },
     {
-      "id": "wikimediacommons:Drinking_a_glass_of_wat.ogg",
-      "provider": "wikimediacommons",
-      "title": "Drinking a glass of wat",
-      "category": "foley",
-      "url": "https://commons.wikimedia.org/wiki/File:Drinking_a_glass_of_wat.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/44/Drinking_a_glass_of_wat.ogg/Drinking_a_glass_of_wat.ogg.mp3",
-      "downloadable": true,
-      "author": "ezwa",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 26.906
-    },
-    {
       "id": "orangefreesounds:40054",
       "provider": "orangefreesounds",
       "title": "Christmas Glass Balls Rattle",
@@ -807,6 +505,304 @@
         "mp3"
       ],
       "durationSec": 14
+    },
+    {
+      "id": "openverse:d42d9706-69b8-43d6-9b9c-a4cfaf670ad4",
+      "provider": "openverse",
+      "title": "Glass breaking.mp3",
+      "category": "foley",
+      "url": "https://freesound.org/people/justBrando/sounds/159197",
+      "previewUrl": "https://cdn.freesound.org/previews/159/159197_1589309-hq.mp3",
+      "downloadable": true,
+      "author": "justBrando",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "mp3"
+      ],
+      "durationSec": 10.045
+    },
+    {
+      "id": "bbc:07022488",
+      "provider": "bbc",
+      "title": "Glass Crash.",
+      "category": "foley",
+      "url": "https://sound-effects.bbcrewind.co.uk/search?q=07022488",
+      "previewUrl": "https://sound-effects-media.bbcrewind.co.uk/mp3/07022488.mp3",
+      "downloadable": true,
+      "license": {
+        "id": "LicenseRef-BBC-RemArc",
+        "name": "BBC RemArc licence",
+        "url": "https://sound-effects.bbcrewind.co.uk/licensing",
+        "verdict": "no",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "durationSec": 4.741
+    },
+    {
+      "id": "openverse:97477b68-49fc-44ef-ac90-2bee1755969c",
+      "provider": "openverse",
+      "title": "Glass Smash.wav",
+      "category": "foley",
+      "url": "https://freesound.org/people/chewiesmissus/sounds/244238",
+      "previewUrl": "https://cdn.freesound.org/previews/244/244238_3156517-hq.mp3",
+      "downloadable": true,
+      "form": "one-shot",
+      "author": "chewiesmissus",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 1.609
+    },
+    {
+      "id": "openverse:edd149e8-2026-4433-9854-c1fd4840cea4",
+      "provider": "openverse",
+      "title": "Glass Smash, Bottle, F.wav",
+      "category": "foley",
+      "url": "https://freesound.org/people/InspectorJ/sounds/344271",
+      "previewUrl": "https://cdn.freesound.org/previews/344/344271_5121236-hq.mp3",
+      "downloadable": true,
+      "author": "InspectorJ",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 2.884
+    },
+    {
+      "id": "bbc:07022314",
+      "provider": "bbc",
+      "title": "Glass Crashing.",
+      "category": "foley",
+      "url": "https://sound-effects.bbcrewind.co.uk/search?q=07022314",
+      "previewUrl": "https://sound-effects-media.bbcrewind.co.uk/mp3/07022314.mp3",
+      "downloadable": true,
+      "license": {
+        "id": "LicenseRef-BBC-RemArc",
+        "name": "BBC RemArc licence",
+        "url": "https://sound-effects.bbcrewind.co.uk/licensing",
+        "verdict": "no",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "durationSec": 4.964
+    },
+    {
+      "id": "openverse:d9c7b4d9-792a-4009-981d-a9a48e44d6bb",
+      "provider": "openverse",
+      "title": "Glass Smash, Bottle, G.wav",
+      "category": "foley",
+      "url": "https://freesound.org/people/InspectorJ/sounds/344270",
+      "previewUrl": "https://cdn.freesound.org/previews/344/344270_5121236-hq.mp3",
+      "downloadable": true,
+      "author": "InspectorJ",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 2.62
+    },
+    {
+      "id": "openverse:342bb6e3-9476-447c-996e-8ddc2677733d",
+      "provider": "openverse",
+      "title": "Glass Smash, Bottle, H.wav",
+      "category": "foley",
+      "url": "https://freesound.org/people/InspectorJ/sounds/344269",
+      "previewUrl": "https://cdn.freesound.org/previews/344/344269_5121236-hq.mp3",
+      "downloadable": true,
+      "author": "InspectorJ",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 2.846
+    },
+    {
+      "id": "openverse:4b91e1a9-aa78-4e6e-9714-f14db9f0c284",
+      "provider": "openverse",
+      "title": "clink of glasses",
+      "category": "foley",
+      "url": "https://freesound.org/people/SirMediabert/sounds/269395",
+      "previewUrl": "https://cdn.freesound.org/previews/269/269395_5117539-hq.mp3",
+      "downloadable": true,
+      "author": "SirMediabert",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 6.507
+    },
+    {
+      "id": "bbc:07067022",
+      "provider": "bbc",
+      "title": "Filling glass vase.",
+      "category": "foley",
+      "url": "https://sound-effects.bbcrewind.co.uk/search?q=07067022",
+      "previewUrl": "https://sound-effects-media.bbcrewind.co.uk/mp3/07067022.mp3",
+      "downloadable": true,
+      "license": {
+        "id": "LicenseRef-BBC-RemArc",
+        "name": "BBC RemArc licence",
+        "url": "https://sound-effects.bbcrewind.co.uk/licensing",
+        "verdict": "no",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "durationSec": 20.36
+    },
+    {
+      "id": "openverse:91e610d8-a0b9-4878-b580-60dfcacb5a26",
+      "provider": "openverse",
+      "title": "Glass Smash, Bottle, C.wav",
+      "category": "foley",
+      "url": "https://freesound.org/people/InspectorJ/sounds/344266",
+      "previewUrl": "https://cdn.freesound.org/previews/344/344266_5121236-hq.mp3",
+      "downloadable": true,
+      "author": "InspectorJ",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 2.786
+    },
+    {
+      "id": "openverse:b20eaeb9-e622-4213-be19-2b73ed2d9ab9",
+      "provider": "openverse",
+      "title": "Glass Smash, Bottle, B.wav",
+      "category": "foley",
+      "url": "https://freesound.org/people/InspectorJ/sounds/344267",
+      "previewUrl": "https://cdn.freesound.org/previews/344/344267_5121236-hq.mp3",
+      "downloadable": true,
+      "form": "one-shot",
+      "author": "InspectorJ",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 2.308
+    },
+    {
+      "id": "openverse:81dd3a30-00b3-4666-ae4d-6fe1652dcaa9",
+      "provider": "openverse",
+      "title": "Water To Glass",
+      "category": "foley",
+      "url": "https://freesound.org/people/Black_River_Phonogram/sounds/414077",
+      "previewUrl": "https://cdn.freesound.org/previews/414/414077_5548565-hq.mp3",
+      "downloadable": true,
+      "author": "Black_River_Phonogram",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 10
+    },
+    {
+      "id": "openverse:ddc947af-ee0d-44e5-865c-0102c3583ce6",
+      "provider": "openverse",
+      "title": "Glass Smash, Bottle, A.wav",
+      "category": "foley",
+      "url": "https://freesound.org/people/InspectorJ/sounds/344268",
+      "previewUrl": "https://cdn.freesound.org/previews/344/344268_5121236-hq.mp3",
+      "downloadable": true,
+      "form": "one-shot",
+      "author": "InspectorJ",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 2.078
     }
   ]
 }

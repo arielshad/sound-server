@@ -6,7 +6,7 @@
       "drums.cymbal.crash"
     ]
   },
-  "updatedAt": "2026-12-16T00:46:34.282Z",
+  "updatedAt": "2026-12-16T15:39:39.636Z",
   "samples": [
     {
       "id": "soundbible:1172-Crash-Large",
@@ -520,85 +520,14 @@
       "durationSec": 37
     },
     {
-      "id": "wikimediacommons:Kobe_Bryant_helicopter_crash_ATC_audio.flac",
-      "provider": "wikimediacommons",
-      "title": "Kobe Bryant helicopter crash ATC audio",
-      "category": "drums.cymbal.crash",
-      "url": "https://commons.wikimedia.org/wiki/File:Kobe_Bryant_helicopter_crash_ATC_audio.flac",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/81/Kobe_Bryant_helicopter_crash_ATC_audio.flac/Kobe_Bryant_helicopter_crash_ATC_audio.flac.mp3",
-      "downloadable": true,
-      "author": "FAA",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "flac",
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 237.3
-    },
-    {
-      "id": "wikimediacommons:Crash_(1)_Sample.wav",
-      "provider": "wikimediacommons",
-      "title": "Crash (1) Sample",
-      "category": "drums.cymbal.crash",
-      "url": "https://commons.wikimedia.org/wiki/File:Crash_(1)_Sample.wav",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/70/Crash_%281%29_Sample.wav/Crash_%281%29_Sample.wav.mp3",
-      "downloadable": true,
-      "author": "UnKnownrNone",
-      "license": {
-        "id": "CC0-1.0",
-        "name": "CC0 1.0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "wav",
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 9.165
-    },
-    {
-      "id": "wikimediacommons:Vídeo_ANÁLISIS_CRASH_BANDICOOT_N._Sane_TRILOGY.ogg",
-      "provider": "wikimediacommons",
-      "title": "Vídeo ANÁLISIS CRASH BANDICOOT N. Sane TRILOGY",
-      "category": "drums.cymbal.crash",
-      "url": "https://commons.wikimedia.org/wiki/File:V%C3%ADdeo_AN%C3%81LISIS_CRASH_BANDICOOT_N._Sane_TRILOGY.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/fa/V%C3%ADdeo_AN%C3%81LISIS_CRASH_BANDICOOT_N._Sane_TRILOGY.ogg/V%C3%ADdeo_AN%C3%81LISIS_CRASH_BANDICOOT_N._Sane_TRILOGY.ogg.mp3",
-      "downloadable": true,
-      "author": "Vandal",
-      "license": {
-        "id": "CC-BY-3.0",
-        "name": "CC BY 3.0",
-        "url": "https://creativecommons.org/licenses/by/3.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 319.344
-    },
-    {
-      "id": "wikimediacommons:Crash_cymbal.ogg",
-      "provider": "wikimediacommons",
+      "id": "openverse:a5f56522-c764-4702-9ec0-c1422156792d",
+      "provider": "openverse",
       "title": "Crash cymbal",
       "category": "drums.cymbal.crash",
-      "url": "https://commons.wikimedia.org/wiki/File:Crash_cymbal.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/ef/Crash_cymbal.ogg/Crash_cymbal.ogg.mp3",
+      "url": "https://commons.wikimedia.org/w/index.php?curid=93546",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Crash_cymbal.ogg",
       "downloadable": true,
-      "author": "Clngre",
+      "author": "No machine-readable author provided. Clngre~commonswiki assumed (based on copyright claims).",
       "license": {
         "id": "CC-BY-SA-3.0",
         "name": "CC BY-SA 3.0",
@@ -608,179 +537,9 @@
       },
       "free": true,
       "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 4.922
-    },
-    {
-      "id": "wikimediacommons:Alaska_Airlines_Flight_261_crash_ATC_recording.ogg",
-      "provider": "wikimediacommons",
-      "title": "Alaska Airlines Flight 261 crash ATC recording",
-      "category": "drums.cymbal.crash",
-      "url": "https://commons.wikimedia.org/wiki/File:Alaska_Airlines_Flight_261_crash_ATC_recording.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/8a/Alaska_Airlines_Flight_261_crash_ATC_recording.ogg/Alaska_Airlines_Flight_261_crash_ATC_recording.ogg.mp3",
-      "downloadable": true,
-      "author": "FAA",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 236.084
-    },
-    {
-      "id": "wikimediacommons:Crash_delayed_(Gravity_Sound).wav",
-      "provider": "wikimediacommons",
-      "title": "Crash delayed (Gravity Sound)",
-      "category": "drums.cymbal.crash",
-      "url": "https://commons.wikimedia.org/wiki/File:Crash_delayed_(Gravity_Sound).wav",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c3/Crash_delayed_%28Gravity_Sound%29.wav/Crash_delayed_%28Gravity_Sound%29.wav.mp3",
-      "downloadable": true,
-      "form": "one-shot",
-      "author": "Gravity Sound",
-      "license": {
-        "id": "CC-BY-4.0",
-        "name": "CC BY 4.0",
-        "url": "https://creativecommons.org/licenses/by/4.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "wav",
-        "mp3",
         "ogg"
       ],
-      "durationSec": 2.667
-    },
-    {
-      "id": "wikimediacommons:N722BD_crash_ATC_traffic.oga",
-      "provider": "wikimediacommons",
-      "title": "N722BD crash ATC traffic",
-      "category": "drums.cymbal.crash",
-      "url": "https://commons.wikimedia.org/wiki/File:N722BD_crash_ATC_traffic.oga",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/5e/N722BD_crash_ATC_traffic.oga/N722BD_crash_ATC_traffic.oga.mp3",
-      "downloadable": true,
-      "author": "Federal Aviation Administration and Nathalia Gadelha Filgueiras",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 116.245
-    },
-    {
-      "id": "wikimediacommons:Crash_hit_(Gravity_Sound).wav",
-      "provider": "wikimediacommons",
-      "title": "Crash hit (Gravity Sound)",
-      "category": "drums.cymbal.crash",
-      "url": "https://commons.wikimedia.org/wiki/File:Crash_hit_(Gravity_Sound).wav",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/76/Crash_hit_%28Gravity_Sound%29.wav/Crash_hit_%28Gravity_Sound%29.wav.mp3",
-      "downloadable": true,
-      "form": "one-shot",
-      "author": "Gravity Sound",
-      "license": {
-        "id": "CC-BY-4.0",
-        "name": "CC BY 4.0",
-        "url": "https://creativecommons.org/licenses/by/4.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "wav",
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 2.667
-    },
-    {
-      "id": "wikimediacommons:Crash_hit_2_(Gravity_Sound).wav",
-      "provider": "wikimediacommons",
-      "title": "Crash hit 2 (Gravity Sound)",
-      "category": "drums.cymbal.crash",
-      "url": "https://commons.wikimedia.org/wiki/File:Crash_hit_2_(Gravity_Sound).wav",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b5/Crash_hit_2_%28Gravity_Sound%29.wav/Crash_hit_2_%28Gravity_Sound%29.wav.mp3",
-      "downloadable": true,
-      "form": "one-shot",
-      "author": "Gravity Sound",
-      "license": {
-        "id": "CC-BY-4.0",
-        "name": "CC BY 4.0",
-        "url": "https://creativecommons.org/licenses/by/4.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "wav",
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 0.5
-    },
-    {
-      "id": "wikimediacommons:Crash_hit_3_(Gravity_Sound).wav",
-      "provider": "wikimediacommons",
-      "title": "Crash hit 3 (Gravity Sound)",
-      "category": "drums.cymbal.crash",
-      "url": "https://commons.wikimedia.org/wiki/File:Crash_hit_3_(Gravity_Sound).wav",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a8/Crash_hit_3_%28Gravity_Sound%29.wav/Crash_hit_3_%28Gravity_Sound%29.wav.mp3",
-      "downloadable": true,
-      "form": "one-shot",
-      "author": "Gravity Sound",
-      "license": {
-        "id": "CC-BY-4.0",
-        "name": "CC BY 4.0",
-        "url": "https://creativecommons.org/licenses/by/4.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "wav",
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 3.78
-    },
-    {
-      "id": "wikimediacommons:Análisis_CRASH_BANDICOOT_4_(PS4,_Xbox_One)_VUELVE_el_mejor_CRASH.ogg",
-      "provider": "wikimediacommons",
-      "title": "Análisis CRASH BANDICOOT 4 (PS4, Xbox One) VUELVE el mejor CRASH",
-      "category": "drums.cymbal.crash",
-      "url": "https://commons.wikimedia.org/wiki/File:An%C3%A1lisis_CRASH_BANDICOOT_4_(PS4,_Xbox_One)_VUELVE_el_mejor_CRASH.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/48/An%C3%A1lisis_CRASH_BANDICOOT_4_%28PS4%2C_Xbox_One%29_VUELVE_el_mejor_CRASH.ogg/An%C3%A1lisis_CRASH_BANDICOOT_4_%28PS4%2C_Xbox_One%29_VUELVE_el_mejor_CRASH.ogg.mp3",
-      "downloadable": true,
-      "author": "Vandal",
-      "license": {
-        "id": "CC-BY-3.0",
-        "name": "CC BY 3.0",
-        "url": "https://creativecommons.org/licenses/by/3.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 332.208
+      "durationSec": 4.921
     }
   ]
 }
