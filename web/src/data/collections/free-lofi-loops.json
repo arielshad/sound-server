@@ -6,7 +6,7 @@
       "loop"
     ]
   },
-  "updatedAt": "2026-12-14T21:42:38.196Z",
+  "updatedAt": "2026-12-16T00:47:07.940Z",
   "samples": [
     {
       "id": "openverse:2f5d351d-a1de-41d9-ba70-c73ba285c875",
@@ -644,6 +644,146 @@
         "verdict": "check-terms"
       },
       "free": true
+    },
+    {
+      "id": "wikimediacommons:Lofi_by_Caden_Currie.mp3",
+      "provider": "wikimediacommons",
+      "title": "Lofi by Caden Currie",
+      "category": "other",
+      "url": "https://commons.wikimedia.org/wiki/File:Lofi_by_Caden_Currie.mp3",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/Lofi_by_Caden_Currie.mp3",
+      "downloadable": true,
+      "author": "Caden Carrie",
+      "license": {
+        "id": "CC-BY-3.0",
+        "name": "CC BY 3.0",
+        "url": "https://creativecommons.org/licenses/by/3.0/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "ogg"
+      ],
+      "durationSec": 88.189
+    },
+    {
+      "id": "wikimediacommons:Lofi_music_001.wav",
+      "provider": "wikimediacommons",
+      "title": "Lofi music 001",
+      "category": "other",
+      "url": "https://commons.wikimedia.org/wiki/File:Lofi_music_001.wav",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f5/Lofi_music_001.wav/Lofi_music_001.wav.mp3",
+      "downloadable": true,
+      "author": "Luisalvaz",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3",
+        "ogg"
+      ],
+      "durationSec": 166.154
+    },
+    {
+      "id": "wikimediacommons:Sappheiros_-_Perspective_(Lofi_Hip_Hop).ogg",
+      "provider": "wikimediacommons",
+      "title": "Sappheiros - Perspective (Lofi Hip Hop)",
+      "category": "other",
+      "url": "https://commons.wikimedia.org/wiki/File:Sappheiros_-_Perspective_(Lofi_Hip_Hop).ogg",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/09/Sappheiros_-_Perspective_%28Lofi_Hip_Hop%29.ogg/Sappheiros_-_Perspective_%28Lofi_Hip_Hop%29.ogg.mp3",
+      "downloadable": true,
+      "author": "Sappheiros",
+      "license": {
+        "id": "CC-BY-3.0",
+        "name": "CC BY 3.0",
+        "url": "https://creativecommons.org/licenses/by/3.0/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "ogg",
+        "mp3"
+      ],
+      "durationSec": 137.276
+    },
+    {
+      "id": "wikimediacommons:Raspberrymusic_-_Lofi_Hip_Hop_Upbeat.ogg",
+      "provider": "wikimediacommons",
+      "title": "Raspberrymusic - Lofi Hip Hop Upbeat",
+      "category": "other",
+      "url": "https://commons.wikimedia.org/wiki/File:Raspberrymusic_-_Lofi_Hip_Hop_Upbeat.ogg",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/ad/Raspberrymusic_-_Lofi_Hip_Hop_Upbeat.ogg/Raspberrymusic_-_Lofi_Hip_Hop_Upbeat.ogg.mp3",
+      "downloadable": true,
+      "author": "raspberrymusic",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "ogg",
+        "mp3"
+      ],
+      "durationSec": 133.548
+    },
+    {
+      "id": "wikimediacommons:Lofi_Dystopia_(ambient_dub_techno_soundscape_set).opus",
+      "provider": "wikimediacommons",
+      "title": "Lofi Dystopia (ambient dub techno soundscape set)",
+      "category": "ambience",
+      "url": "https://commons.wikimedia.org/wiki/File:Lofi_Dystopia_(ambient_dub_techno_soundscape_set).opus",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/ef/Lofi_Dystopia_%28ambient_dub_techno_soundscape_set%29.opus/Lofi_Dystopia_%28ambient_dub_techno_soundscape_set%29.opus.mp3",
+      "downloadable": true,
+      "author": "Dystopian Soundscapes",
+      "license": {
+        "id": "CC-BY-3.0",
+        "name": "CC BY 3.0",
+        "url": "https://creativecommons.org/licenses/by/3.0/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "opus",
+        "mp3",
+        "ogg"
+      ],
+      "durationSec": 14156.321
+    },
+    {
+      "id": "wikimediacommons:Lo-fi_by_PetroVenus.mp3",
+      "provider": "wikimediacommons",
+      "title": "Lo-fi by PetroVenus",
+      "category": "other",
+      "url": "https://commons.wikimedia.org/wiki/File:Lo-fi_by_PetroVenus.mp3",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/6/69/Lo-fi_by_PetroVenus.mp3",
+      "downloadable": true,
+      "author": "PetroVenus",
+      "license": {
+        "id": "CC-BY-SA-3.0",
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "verdict": "restricted",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "ogg"
+      ],
+      "durationSec": 411.611
     }
   ]
 }

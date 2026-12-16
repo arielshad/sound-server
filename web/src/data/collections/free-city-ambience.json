@@ -6,7 +6,7 @@
       "ambience"
     ]
   },
-  "updatedAt": "2026-12-07T16:20:56.118Z",
+  "updatedAt": "2026-12-16T00:46:30.730Z",
   "samples": [
     {
       "id": "soundbible:1266-City-Ambiance",
@@ -29,29 +29,6 @@
         "wav",
         "mp3"
       ]
-    },
-    {
-      "id": "wikimediacommons:Video_of_the_attack_in_crocus_city_hall_in_Moscow.ogg",
-      "provider": "wikimediacommons",
-      "title": "Video of the attack in crocus city hall in Moscow",
-      "category": "ambience",
-      "url": "https://commons.wikimedia.org/wiki/File:Video_of_the_attack_in_crocus_city_hall_in_Moscow.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c7/Video_of_the_attack_in_crocus_city_hall_in_Moscow.ogg/Video_of_the_attack_in_crocus_city_hall_in_Moscow.ogg.mp3",
-      "downloadable": true,
-      "author": "ModernMediia",
-      "license": {
-        "id": "CC0-1.0",
-        "name": "CC0 1.0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 17.488
     },
     {
       "id": "opengameart:scifi-city-ambient-loop",
@@ -92,29 +69,6 @@
         "mp3"
       ],
       "durationSec": 9
-    },
-    {
-      "id": "wikimediacommons:Cebu_City_at_night.ogg",
-      "provider": "wikimediacommons",
-      "title": "Cebu City at night",
-      "category": "ambience",
-      "url": "https://commons.wikimedia.org/wiki/File:Cebu_City_at_night.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/9d/Cebu_City_at_night.ogg/Cebu_City_at_night.ogg.mp3",
-      "downloadable": true,
-      "author": "Lady01v",
-      "license": {
-        "id": "CC-BY-SA-4.0",
-        "name": "CC BY-SA 4.0",
-        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "verdict": "restricted",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 149.44
     },
     {
       "id": "soundbible:2000-City-Centre",
@@ -179,29 +133,6 @@
       "durationSec": 1
     },
     {
-      "id": "wikimediacommons:2_video_of_the_attack_in_crocus_city_hall_in_Moscow.ogg",
-      "provider": "wikimediacommons",
-      "title": "2 video of the attack in crocus city hall in Moscow",
-      "category": "ambience",
-      "url": "https://commons.wikimedia.org/wiki/File:2_video_of_the_attack_in_crocus_city_hall_in_Moscow.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/6d/2_video_of_the_attack_in_crocus_city_hall_in_Moscow.ogg/2_video_of_the_attack_in_crocus_city_hall_in_Moscow.ogg.mp3",
-      "downloadable": true,
-      "author": "ModernMediia",
-      "license": {
-        "id": "CC0-1.0",
-        "name": "CC0 1.0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 21.312
-    },
-    {
       "id": "opengameart:city-rail-bridge-natural-ambience-of-an-iron-rail-bridge",
       "provider": "opengameart",
       "title": "City rail bridge -- natural ambience of an iron rail bridge.",
@@ -241,29 +172,6 @@
       "durationSec": 129
     },
     {
-      "id": "wikimediacommons:Tate_Reeves_on_the_response_to_the_2023_Rolling_Fork–Silver_City_tornado.ogg",
-      "provider": "wikimediacommons",
-      "title": "Tate Reeves on the response to the 2023 Rolling Fork–Silver City tornado",
-      "category": "ambience",
-      "url": "https://commons.wikimedia.org/wiki/File:Tate_Reeves_on_the_response_to_the_2023_Rolling_Fork%E2%80%93Silver_City_tornado.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/6a/Tate_Reeves_on_the_response_to_the_2023_Rolling_Fork%E2%80%93Silver_City_tornado.ogg/Tate_Reeves_on_the_response_to_the_2023_Rolling_Fork%E2%80%93Silver_City_tornado.ogg.mp3",
-      "downloadable": true,
-      "author": "The White House",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 200.384
-    },
-    {
       "id": "orangefreesounds:57833",
       "provider": "orangefreesounds",
       "title": "Stormy Rain In City Sound Effect",
@@ -285,29 +193,6 @@
         "mp3"
       ],
       "durationSec": 93
-    },
-    {
-      "id": "wikimediacommons:Stephanie_Bice_speaks_on_the_28th_anniversary_of_the_Oklahoma_City_Bombing.ogg",
-      "provider": "wikimediacommons",
-      "title": "Stephanie Bice speaks on the 28th anniversary of the Oklahoma City Bombing",
-      "category": "ambience",
-      "url": "https://commons.wikimedia.org/wiki/File:Stephanie_Bice_speaks_on_the_28th_anniversary_of_the_Oklahoma_City_Bombing.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d0/Stephanie_Bice_speaks_on_the_28th_anniversary_of_the_Oklahoma_City_Bombing.ogg/Stephanie_Bice_speaks_on_the_28th_anniversary_of_the_Oklahoma_City_Bombing.ogg.mp3",
-      "downloadable": true,
-      "author": "U.S. House of Representatives",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 74.67
     },
     {
       "id": "orangefreesounds:57583",
@@ -332,30 +217,6 @@
       "durationSec": 51
     },
     {
-      "id": "wikimediacommons:Hakodate_City_car_530_Walk_through_tone.wav",
-      "provider": "wikimediacommons",
-      "title": "Hakodate City car 530 Walk through tone",
-      "category": "ambience",
-      "url": "https://commons.wikimedia.org/wiki/File:Hakodate_City_car_530_Walk_through_tone.wav",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/91/Hakodate_City_car_530_Walk_through_tone.wav/Hakodate_City_car_530_Walk_through_tone.wav.mp3",
-      "downloadable": true,
-      "author": "Kuroc622",
-      "license": {
-        "id": "CC0-1.0",
-        "name": "CC0 1.0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "wav",
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 30
-    },
-    {
       "id": "orangefreesounds:57181",
       "provider": "orangefreesounds",
       "title": "Rainy Stormy Windy City Weather Sound Effect",
@@ -376,52 +237,6 @@
         "mp3"
       ],
       "durationSec": 88
-    },
-    {
-      "id": "wikimediacommons:West_Midlands_Railway_323202_DMSO_B,_between_Sutton_Coldfield_and_Lichfield_City,_Jan_2022.ogg",
-      "provider": "wikimediacommons",
-      "title": "West Midlands Railway 323202 DMSO B, between Sutton Coldfield and Lichfield City, Jan 2022",
-      "category": "ambience",
-      "url": "https://commons.wikimedia.org/wiki/File:West_Midlands_Railway_323202_DMSO_B,_between_Sutton_Coldfield_and_Lichfield_City,_Jan_2022.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7f/West_Midlands_Railway_323202_DMSO_B%2C_between_Sutton_Coldfield_and_Lichfield_City%2C_Jan_2022.ogg/West_Midlands_Railway_323202_DMSO_B%2C_between_Sutton_Coldfield_and_Lichfield_City%2C_Jan_2022.ogg.mp3",
-      "downloadable": true,
-      "author": "TheFrog001",
-      "license": {
-        "id": "CC0-1.0",
-        "name": "CC0 1.0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 897.387
-    },
-    {
-      "id": "wikimediacommons:Manchester_City_FC.ogg",
-      "provider": "wikimediacommons",
-      "title": "Manchester City FC",
-      "category": "ambience",
-      "url": "https://commons.wikimedia.org/wiki/File:Manchester_City_FC.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d4/Manchester_City_FC.ogg/Manchester_City_FC.ogg.mp3",
-      "downloadable": true,
-      "author": "Speaker: Hassocks5489 Authors of the article",
-      "license": {
-        "id": "CC-BY-SA-3.0",
-        "name": "CC BY-SA 3.0",
-        "url": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "verdict": "restricted",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 1700.992
     },
     {
       "id": "orangefreesounds:55407",
@@ -446,29 +261,6 @@
       "durationSec": 15
     },
     {
-      "id": "wikimediacommons:Audio_Recording_of_President_Clinton's_Remarks_at_the_National_League_of_Cities_Congressional_City_Conference_-_DPLA_-_044acca9d58b9a3e7c087b47d5d07059.mp3",
-      "provider": "wikimediacommons",
-      "title": "Audio Recording of President Clinton's Remarks at the National League of Cities Congressional City Conference - DPLA - 044acca9d58b9a3e7c087b47d5d07059",
-      "category": "ambience",
-      "url": "https://commons.wikimedia.org/wiki/File:Audio_Recording_of_President_Clinton%27s_Remarks_at_the_National_League_of_Cities_Congressional_City_Conference_-_DPLA_-_044acca9d58b9a3e7c087b47d5d07059.mp3",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Audio_Recording_of_President_Clinton%27s_Remarks_at_the_National_League_of_Cities_Congressional_City_Conference_-_DPLA_-_044acca9d58b9a3e7c087b47d5d07059.mp3",
-      "downloadable": true,
-      "author": "Department of Defense. Defense Information Systems Agency. White House Communications Agency. (06/25/1991)",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 2188.736
-    },
-    {
       "id": "orangefreesounds:56100",
       "provider": "orangefreesounds",
       "title": "Rain Falling Under An Umbrella In The City Sound Effect",
@@ -491,54 +283,6 @@
       "durationSec": 67
     },
     {
-      "id": "wikimediacommons:Sunday_in_the_center_of_Mexico_City_(close_to_Alameda_Park),_Schoeps_MS_Setup.flac",
-      "provider": "wikimediacommons",
-      "title": "Sunday in the center of Mexico City (close to Alameda Park), Schoeps MS Setup",
-      "category": "ambience",
-      "url": "https://commons.wikimedia.org/wiki/File:Sunday_in_the_center_of_Mexico_City_(close_to_Alameda_Park),_Schoeps_MS_Setup.flac",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4a/Sunday_in_the_center_of_Mexico_City_%28close_to_Alameda_Park%29%2C_Schoeps_MS_Setup.flac/Sunday_in_the_center_of_Mexico_City_%28close_to_Alameda_Park%29%2C_Schoeps_MS_Setup.flac.mp3",
-      "downloadable": true,
-      "author": "Felix Blume",
-      "license": {
-        "id": "CC0-1.0",
-        "name": "CC0 1.0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "flac",
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 300.032
-    },
-    {
-      "id": "wikimediacommons:Emergency_broadcast_in_Tsu_city_180815.opus",
-      "provider": "wikimediacommons",
-      "title": "Emergency broadcast in Tsu city 180815",
-      "category": "ambience",
-      "url": "https://commons.wikimedia.org/wiki/File:Emergency_broadcast_in_Tsu_city_180815.opus",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/3c/Emergency_broadcast_in_Tsu_city_180815.opus/Emergency_broadcast_in_Tsu_city_180815.opus.mp3",
-      "downloadable": true,
-      "author": "三重県津市 健康福祉部福祉政策課",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "opus",
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 63.472
-    },
-    {
       "id": "orangefreesounds:56052",
       "provider": "orangefreesounds",
       "title": "Walking Through A Rainy City Street With Umbrella Sound Effect",
@@ -559,53 +303,6 @@
         "mp3"
       ],
       "durationSec": 132
-    },
-    {
-      "id": "wikimediacommons:Emergency_broadcast_in_Uenohara_city_180902.opus",
-      "provider": "wikimediacommons",
-      "title": "Emergency broadcast in Uenohara city 180902",
-      "category": "ambience",
-      "url": "https://commons.wikimedia.org/wiki/File:Emergency_broadcast_in_Uenohara_city_180902.opus",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/72/Emergency_broadcast_in_Uenohara_city_180902.opus/Emergency_broadcast_in_Uenohara_city_180902.opus.mp3",
-      "downloadable": true,
-      "author": "山梨県上野原市",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "opus",
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 64.733
-    },
-    {
-      "id": "wikimediacommons:Hy-Վատիկան_(Vatican_City).ogg",
-      "provider": "wikimediacommons",
-      "title": "Hy-Վատիկան (Vatican City)",
-      "category": "ambience",
-      "url": "https://commons.wikimedia.org/wiki/File:Hy-%D5%8E%D5%A1%D5%BF%D5%AB%D5%AF%D5%A1%D5%B6_(Vatican_City).ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/15/Hy-%D5%8E%D5%A1%D5%BF%D5%AB%D5%AF%D5%A1%D5%B6_%28Vatican_City%29.ogg/Hy-%D5%8E%D5%A1%D5%BF%D5%AB%D5%AF%D5%A1%D5%B6_%28Vatican_City%29.ogg.mp3",
-      "downloadable": true,
-      "author": "Speaker: Arusik Grigoryan / Արուսիկ Գրիգորյան Authors of the article",
-      "license": {
-        "id": "CC-BY-SA-4.0",
-        "name": "CC BY-SA 4.0",
-        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "verdict": "restricted",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 154.51
     },
     {
       "id": "orangefreesounds:55774",
@@ -806,6 +503,296 @@
         "mp3"
       ],
       "durationSec": 33
+    },
+    {
+      "id": "openverse:a2591c85-1936-4386-98b5-62977d9aa4dc",
+      "provider": "openverse",
+      "title": "busy city 05",
+      "category": "ambience",
+      "url": "https://freesound.org/people/rucisko/sounds/462494",
+      "previewUrl": "https://cdn.freesound.org/previews/462/462494_2978883-hq.mp3",
+      "downloadable": true,
+      "author": "rucisko",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 60.824
+    },
+    {
+      "id": "bbc:07044008",
+      "provider": "bbc",
+      "title": "City Traffic.",
+      "category": "ambience",
+      "url": "https://sound-effects.bbcrewind.co.uk/search?q=07044008",
+      "previewUrl": "https://sound-effects-media.bbcrewind.co.uk/mp3/07044008.mp3",
+      "downloadable": true,
+      "license": {
+        "id": "LicenseRef-BBC-RemArc",
+        "name": "BBC RemArc licence",
+        "url": "https://sound-effects.bbcrewind.co.uk/licensing",
+        "verdict": "no",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "durationSec": 262.167
+    },
+    {
+      "id": "openverse:566388dd-0654-46fd-87e0-472be2a3367e",
+      "provider": "openverse",
+      "title": "City ambience.wav",
+      "category": "ambience",
+      "url": "https://freesound.org/people/chimerical/sounds/106839",
+      "previewUrl": "https://cdn.freesound.org/previews/106/106839_420640-hq.mp3",
+      "downloadable": true,
+      "author": "chimerical",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 116.109
+    },
+    {
+      "id": "bbc:0009004",
+      "provider": "bbc",
+      "title": "atmos - city skyline",
+      "category": "ambience",
+      "url": "https://sound-effects.bbcrewind.co.uk/search?q=0009004",
+      "previewUrl": "https://sound-effects-media.bbcrewind.co.uk/mp3/0009004.mp3",
+      "downloadable": true,
+      "license": {
+        "id": "LicenseRef-BBC-RemArc",
+        "name": "BBC RemArc licence",
+        "url": "https://sound-effects.bbcrewind.co.uk/licensing",
+        "verdict": "no",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "durationSec": 29.04
+    },
+    {
+      "id": "openverse:6ad655dd-db7e-437a-bdc9-e2310df079a5",
+      "provider": "openverse",
+      "title": "Small city",
+      "category": "ambience",
+      "url": "https://freesound.org/people/lauris3722/sounds/159762",
+      "previewUrl": "https://cdn.freesound.org/previews/159/159762_1902132-hq.mp3",
+      "downloadable": true,
+      "author": "lauris3722",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "mp3"
+      ],
+      "durationSec": 180.337
+    },
+    {
+      "id": "bbc:07009152",
+      "provider": "bbc",
+      "title": "Madurai city skyline.",
+      "category": "ambience",
+      "url": "https://sound-effects.bbcrewind.co.uk/search?q=07009152",
+      "previewUrl": "https://sound-effects-media.bbcrewind.co.uk/mp3/07009152.mp3",
+      "downloadable": true,
+      "license": {
+        "id": "LicenseRef-BBC-RemArc",
+        "name": "BBC RemArc licence",
+        "url": "https://sound-effects.bbcrewind.co.uk/licensing",
+        "verdict": "no",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "durationSec": 277.29
+    },
+    {
+      "id": "openverse:ef662b33-c5c3-4f7a-b8e1-94dee7c27540",
+      "provider": "openverse",
+      "title": "City streets by Night - Ambient Atmospheres - Sofia, Bulgaria",
+      "category": "ambience",
+      "url": "https://freesound.org/people/vonfleisch/sounds/270881",
+      "previewUrl": "https://cdn.freesound.org/previews/270/270881_3658882-hq.mp3",
+      "downloadable": true,
+      "author": "vonfleisch",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 828.378
+    },
+    {
+      "id": "bbc:07044054",
+      "provider": "bbc",
+      "title": "Busy city skyline.",
+      "category": "ambience",
+      "url": "https://sound-effects.bbcrewind.co.uk/search?q=07044054",
+      "previewUrl": "https://sound-effects-media.bbcrewind.co.uk/mp3/07044054.mp3",
+      "downloadable": true,
+      "license": {
+        "id": "LicenseRef-BBC-RemArc",
+        "name": "BBC RemArc licence",
+        "url": "https://sound-effects.bbcrewind.co.uk/licensing",
+        "verdict": "no",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "durationSec": 585.967
+    },
+    {
+      "id": "bbc:00008032",
+      "provider": "bbc",
+      "title": "City traffic",
+      "category": "ambience",
+      "url": "https://sound-effects.bbcrewind.co.uk/search?q=00008032",
+      "previewUrl": "https://sound-effects-media.bbcrewind.co.uk/mp3/00008032.mp3",
+      "downloadable": true,
+      "license": {
+        "id": "LicenseRef-BBC-RemArc",
+        "name": "BBC RemArc licence",
+        "url": "https://sound-effects.bbcrewind.co.uk/licensing",
+        "verdict": "no",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "durationSec": 29.008
+    },
+    {
+      "id": "openverse:7e3a1d32-ed68-4eb0-be10-d609de0996c8",
+      "provider": "openverse",
+      "title": "Skateboard jumping city ambience",
+      "category": "ambience",
+      "url": "https://freesound.org/people/murkertrer/sounds/168731",
+      "previewUrl": "https://cdn.freesound.org/previews/168/168731_489348-hq.mp3",
+      "downloadable": true,
+      "author": "murkertrer",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "mp3"
+      ],
+      "durationSec": 9.13
+    },
+    {
+      "id": "bbc:07059031",
+      "provider": "bbc",
+      "title": "Open city skyline - specially created.",
+      "category": "ambience",
+      "url": "https://sound-effects.bbcrewind.co.uk/search?q=07059031",
+      "previewUrl": "https://sound-effects-media.bbcrewind.co.uk/mp3/07059031.mp3",
+      "downloadable": true,
+      "license": {
+        "id": "LicenseRef-BBC-RemArc",
+        "name": "BBC RemArc licence",
+        "url": "https://sound-effects.bbcrewind.co.uk/licensing",
+        "verdict": "no",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "durationSec": 169.32
+    },
+    {
+      "id": "openverse:cc72ea8f-aa5e-416b-b7c1-956f25fecfda",
+      "provider": "openverse",
+      "title": "city-night-quiet.wav",
+      "category": "ambience",
+      "url": "https://freesound.org/people/ragamuffin/sounds/197211",
+      "previewUrl": "https://cdn.freesound.org/previews/197/197211_167260-hq.mp3",
+      "downloadable": true,
+      "author": "ragamuffin",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 239.896
+    },
+    {
+      "id": "bbc:07053059",
+      "provider": "bbc",
+      "title": "City market - Santiago, Chile",
+      "category": "ambience",
+      "url": "https://sound-effects.bbcrewind.co.uk/search?q=07053059",
+      "previewUrl": "https://sound-effects-media.bbcrewind.co.uk/mp3/07053059.mp3",
+      "downloadable": true,
+      "license": {
+        "id": "LicenseRef-BBC-RemArc",
+        "name": "BBC RemArc licence",
+        "url": "https://sound-effects.bbcrewind.co.uk/licensing",
+        "verdict": "no",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "durationSec": 269.6
     }
   ]
 }

@@ -6,31 +6,8 @@
       "ambience"
     ]
   },
-  "updatedAt": "2026-11-30T16:14:33.347Z",
+  "updatedAt": "2026-12-16T00:46:48.738Z",
   "samples": [
-    {
-      "id": "wikimediacommons:Emmelie_de_Forest_ESC2013_presentation.ogg",
-      "provider": "wikimediacommons",
-      "title": "Emmelie de Forest ESC2013 presentation",
-      "category": "ambience",
-      "url": "https://commons.wikimedia.org/wiki/File:Emmelie_de_Forest_ESC2013_presentation.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/71/Emmelie_de_Forest_ESC2013_presentation.ogg/Emmelie_de_Forest_ESC2013_presentation.ogg.mp3",
-      "downloadable": true,
-      "author": "Albin Olsson",
-      "license": {
-        "id": "CC-BY-SA-3.0",
-        "name": "CC BY-SA 3.0",
-        "url": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "verdict": "restricted",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 13.357
-    },
     {
       "id": "opengameart:ambient-mountain-river-wind-and-forest-and-waterfall",
       "provider": "opengameart",
@@ -71,30 +48,6 @@
       "durationSec": 43
     },
     {
-      "id": "wikimediacommons:Ninja_Gaiden_The_Forest_-_Felipe_RuizBRX11.wav",
-      "provider": "wikimediacommons",
-      "title": "Ninja Gaiden The Forest - Felipe RuizBRX11",
-      "category": "ambience",
-      "url": "https://commons.wikimedia.org/wiki/File:Ninja_Gaiden_The_Forest_-_Felipe_RuizBRX11.wav",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b0/Ninja_Gaiden_The_Forest_-_Felipe_RuizBRX11.wav/Ninja_Gaiden_The_Forest_-_Felipe_RuizBRX11.wav.mp3",
-      "downloadable": true,
-      "author": "Felipe RUiz P",
-      "license": {
-        "id": "CC-BY-SA-4.0",
-        "name": "CC BY-SA 4.0",
-        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "verdict": "restricted",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "wav",
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 122.613
-    },
-    {
       "id": "opengameart:forest-bird-sounds",
       "provider": "opengameart",
       "title": "Forest bird sounds",
@@ -110,29 +63,6 @@
         "verdict": "check-terms"
       },
       "free": true
-    },
-    {
-      "id": "wikimediacommons:Zero-project_-_02_-_First_night_at_the_Wood_Elf_Forest.ogg",
-      "provider": "wikimediacommons",
-      "title": "Zero-project - 02 - First night at the Wood Elf Forest",
-      "category": "ambience",
-      "url": "https://commons.wikimedia.org/wiki/File:Zero-project_-_02_-_First_night_at_the_Wood_Elf_Forest.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/1f/Zero-project_-_02_-_First_night_at_the_Wood_Elf_Forest.ogg/Zero-project_-_02_-_First_night_at_the_Wood_Elf_Forest.ogg.mp3",
-      "downloadable": true,
-      "author": "zero-project",
-      "license": {
-        "id": "CC-BY-3.0",
-        "name": "CC BY 3.0",
-        "url": "https://creativecommons.org/licenses/by/3.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 422
     },
     {
       "id": "orangefreesounds:56912",
@@ -174,29 +104,6 @@
       "free": true
     },
     {
-      "id": "wikimediacommons:The_Forest_and_the_Trees_(Kevin_MacLeod)_(ISRC_USUAN1100766).oga",
-      "provider": "wikimediacommons",
-      "title": "The Forest and the Trees (Kevin MacLeod) (ISRC USUAN1100766)",
-      "category": "ambience",
-      "url": "https://commons.wikimedia.org/wiki/File:The_Forest_and_the_Trees_(Kevin_MacLeod)_(ISRC_USUAN1100766).oga",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d3/The_Forest_and_the_Trees_%28Kevin_MacLeod%29_%28ISRC_USUAN1100766%29.oga/The_Forest_and_the_Trees_%28Kevin_MacLeod%29_%28ISRC_USUAN1100766%29.oga.mp3",
-      "downloadable": true,
-      "author": "Kevin MacLeod, USA",
-      "license": {
-        "id": "CC-BY-3.0",
-        "name": "CC BY 3.0",
-        "url": "https://creativecommons.org/licenses/by/3.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 94.248
-    },
-    {
       "id": "orangefreesounds:56604",
       "provider": "orangefreesounds",
       "title": "Night Forest Ambience With Chirping Insects And Flowing Stream Sound Effect",
@@ -217,29 +124,6 @@
         "mp3"
       ],
       "durationSec": 74
-    },
-    {
-      "id": "wikimediacommons:Forest_lawn_creek.ogg",
-      "provider": "wikimediacommons",
-      "title": "Forest lawn creek",
-      "category": "ambience",
-      "url": "https://commons.wikimedia.org/wiki/File:Forest_lawn_creek.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/9e/Forest_lawn_creek.ogg/Forest_lawn_creek.ogg.mp3",
-      "downloadable": true,
-      "author": "Dsw4",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 449.074
     },
     {
       "id": "orangefreesounds:56763",
@@ -286,52 +170,6 @@
       "durationSec": 64
     },
     {
-      "id": "wikimediacommons:Forest_track.ogg",
-      "provider": "wikimediacommons",
-      "title": "Forest track",
-      "category": "ambience",
-      "url": "https://commons.wikimedia.org/wiki/File:Forest_track.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/10/Forest_track.ogg/Forest_track.ogg.mp3",
-      "downloadable": true,
-      "author": "tball74",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 22.178
-    },
-    {
-      "id": "wikimediacommons:Forest_track_3.ogg",
-      "provider": "wikimediacommons",
-      "title": "Forest track 3",
-      "category": "ambience",
-      "url": "https://commons.wikimedia.org/wiki/File:Forest_track_3.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/00/Forest_track_3.ogg/Forest_track_3.ogg.mp3",
-      "downloadable": true,
-      "author": "tball74",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 5.747
-    },
-    {
       "id": "orangefreesounds:55456",
       "provider": "orangefreesounds",
       "title": "Relaxing Forest Sounds With Birds",
@@ -352,29 +190,6 @@
         "mp3"
       ],
       "durationSec": 71
-    },
-    {
-      "id": "wikimediacommons:Forest_track_4.ogg",
-      "provider": "wikimediacommons",
-      "title": "Forest track 4",
-      "category": "ambience",
-      "url": "https://commons.wikimedia.org/wiki/File:Forest_track_4.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4c/Forest_track_4.ogg/Forest_track_4.ogg.mp3",
-      "downloadable": true,
-      "author": "tball74",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 10.684
     },
     {
       "id": "orangefreesounds:55328",
@@ -421,29 +236,6 @@
       "durationSec": 128
     },
     {
-      "id": "wikimediacommons:Wind_in_Swedish_pine_forest_at_25_mps.ogg",
-      "provider": "wikimediacommons",
-      "title": "Wind in Swedish pine forest at 25 mps",
-      "category": "ambience",
-      "url": "https://commons.wikimedia.org/wiki/File:Wind_in_Swedish_pine_forest_at_25_mps.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f3/Wind_in_Swedish_pine_forest_at_25_mps.ogg/Wind_in_Swedish_pine_forest_at_25_mps.ogg.mp3",
-      "downloadable": true,
-      "author": "W.carter",
-      "license": {
-        "id": "CC-BY-SA-4.0",
-        "name": "CC BY-SA 4.0",
-        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "verdict": "restricted",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 60.48
-    },
-    {
       "id": "orangefreesounds:54697",
       "provider": "orangefreesounds",
       "title": "Santa Sleigh Over Dark Forest Sound Effect",
@@ -466,29 +258,6 @@
       "durationSec": 9
     },
     {
-      "id": "wikimediacommons:Forest_Raven_Call.ogg",
-      "provider": "wikimediacommons",
-      "title": "Forest Raven Call",
-      "category": "ambience",
-      "url": "https://commons.wikimedia.org/wiki/File:Forest_Raven_Call.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/0b/Forest_Raven_Call.ogg/Forest_Raven_Call.ogg.mp3",
-      "downloadable": true,
-      "author": "FelixWilson",
-      "license": {
-        "id": "CC-BY-SA-3.0",
-        "name": "CC BY-SA 3.0",
-        "url": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "verdict": "restricted",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 3.674
-    },
-    {
       "id": "orangefreesounds:54480",
       "provider": "orangefreesounds",
       "title": "Forest River Flow Sound Effect",
@@ -509,29 +278,6 @@
         "mp3"
       ],
       "durationSec": 74
-    },
-    {
-      "id": "wikimediacommons:Forest_track_2.ogg",
-      "provider": "wikimediacommons",
-      "title": "Forest track 2",
-      "category": "ambience",
-      "url": "https://commons.wikimedia.org/wiki/File:Forest_track_2.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a2/Forest_track_2.ogg/Forest_track_2.ogg.mp3",
-      "downloadable": true,
-      "author": "tball74",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 29.179
     },
     {
       "id": "orangefreesounds:51982",
@@ -802,6 +548,255 @@
         "mp3"
       ],
       "durationSec": 118.773
+    },
+    {
+      "id": "openverse:eac530ff-3195-4bd3-9216-41ae75672c31",
+      "provider": "openverse",
+      "title": "Fryers Forest Dawn long version",
+      "category": "ambience",
+      "url": "https://freesound.org/people/kangaroovindaloo/sounds/147582",
+      "previewUrl": "https://cdn.freesound.org/previews/147/147582_1728127-hq.mp3",
+      "downloadable": true,
+      "author": "kangaroovindaloo",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 441.72
+    },
+    {
+      "id": "bbc:07053047",
+      "provider": "bbc",
+      "title": "Gallery forest - 18.00 hrs",
+      "category": "ambience",
+      "url": "https://sound-effects.bbcrewind.co.uk/search?q=07053047",
+      "previewUrl": "https://sound-effects-media.bbcrewind.co.uk/mp3/07053047.mp3",
+      "downloadable": true,
+      "license": {
+        "id": "LicenseRef-BBC-RemArc",
+        "name": "BBC RemArc licence",
+        "url": "https://sound-effects.bbcrewind.co.uk/licensing",
+        "verdict": "no",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "durationSec": 238.133
+    },
+    {
+      "id": "openverse:26745c55-0df2-4763-b232-4a5f26f044b4",
+      "provider": "openverse",
+      "title": "Forest at dawn, birds, cricket, squirrel, insects, chachalaca, parrot, colibri, woodpecker in the Sian Ka'an Biosphere Reserve",
+      "category": "ambience",
+      "url": "https://freesound.org/people/felix.blume/sounds/328292",
+      "previewUrl": "https://cdn.freesound.org/previews/328/328292_1661766-hq.mp3",
+      "downloadable": true,
+      "author": "felix.blume",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 540.16
+    },
+    {
+      "id": "bbc:NHU05005103",
+      "provider": "bbc",
+      "title": "Calling in forest.",
+      "category": "ambience",
+      "url": "https://sound-effects.bbcrewind.co.uk/search?q=NHU05005103",
+      "previewUrl": "https://sound-effects-media.bbcrewind.co.uk/mp3/NHU05005103.mp3",
+      "downloadable": true,
+      "author": "Chris Watson",
+      "license": {
+        "id": "LicenseRef-BBC-RemArc",
+        "name": "BBC RemArc licence",
+        "url": "https://sound-effects.bbcrewind.co.uk/licensing",
+        "verdict": "no",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "durationSec": 69.104
+    },
+    {
+      "id": "openverse:14886de8-4dc8-4fa3-b591-1734b5fcf13c",
+      "provider": "openverse",
+      "title": "Forest at dawn with birds, chachalacas, crickets and insects in the Sian Ka'an Biosphere Reserve",
+      "category": "ambience",
+      "url": "https://freesound.org/people/felix.blume/sounds/328297",
+      "previewUrl": "https://cdn.freesound.org/previews/328/328297_1661766-hq.mp3",
+      "downloadable": true,
+      "author": "felix.blume",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 360.448
+    },
+    {
+      "id": "bbc:07053046",
+      "provider": "bbc",
+      "title": "Gallery forest - 17.00hrs",
+      "category": "ambience",
+      "url": "https://sound-effects.bbcrewind.co.uk/search?q=07053046",
+      "previewUrl": "https://sound-effects-media.bbcrewind.co.uk/mp3/07053046.mp3",
+      "downloadable": true,
+      "license": {
+        "id": "LicenseRef-BBC-RemArc",
+        "name": "BBC RemArc licence",
+        "url": "https://sound-effects.bbcrewind.co.uk/licensing",
+        "verdict": "no",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "durationSec": 147.36
+    },
+    {
+      "id": "openverse:720421d5-d0bf-49dc-98ad-c9f2679b8e9c",
+      "provider": "openverse",
+      "title": "Windy Forest (without windscreen) 02.mp3",
+      "category": "ambience",
+      "url": "https://freesound.org/people/Gutek/sounds/201897",
+      "previewUrl": "https://cdn.freesound.org/previews/201/201897_121632-hq.mp3",
+      "downloadable": true,
+      "author": "Gutek",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "mp3"
+      ],
+      "durationSec": 158.421
+    },
+    {
+      "id": "bbc:NHU9679709",
+      "provider": "bbc",
+      "title": "quiet atmos at forest edge",
+      "category": "ambience",
+      "url": "https://sound-effects.bbcrewind.co.uk/search?q=NHU9679709",
+      "previewUrl": "https://sound-effects-media.bbcrewind.co.uk/mp3/NHU9679709.mp3",
+      "downloadable": true,
+      "author": "Chris Watson",
+      "license": {
+        "id": "LicenseRef-BBC-RemArc",
+        "name": "BBC RemArc licence",
+        "url": "https://sound-effects.bbcrewind.co.uk/licensing",
+        "verdict": "no",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "durationSec": 91.747
+    },
+    {
+      "id": "openverse:e614714c-44e3-49f7-ab36-8c1794878e21",
+      "provider": "openverse",
+      "title": "Forest Ambience.mp3",
+      "category": "ambience",
+      "url": "https://freesound.org/people/lextrack/sounds/272417",
+      "previewUrl": "https://cdn.freesound.org/previews/272/272417_4930786-hq.mp3",
+      "downloadable": true,
+      "author": "lextrack",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "mp3"
+      ],
+      "durationSec": 81.594
+    },
+    {
+      "id": "bbc:NHU05007040",
+      "provider": "bbc",
+      "title": "Early morning. Md calls in forest. Forest sounds in b/g with dripping foliage.",
+      "category": "ambience",
+      "url": "https://sound-effects.bbcrewind.co.uk/search?q=NHU05007040",
+      "previewUrl": "https://sound-effects-media.bbcrewind.co.uk/mp3/NHU05007040.mp3",
+      "downloadable": true,
+      "author": "Dicky Bird",
+      "license": {
+        "id": "LicenseRef-BBC-RemArc",
+        "name": "BBC RemArc licence",
+        "url": "https://sound-effects.bbcrewind.co.uk/licensing",
+        "verdict": "no",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "durationSec": 117.35
+    },
+    {
+      "id": "openverse:5ec2c273-4644-40a1-a218-91aa79a0dfa6",
+      "provider": "openverse",
+      "title": "forest spring birds windy 3bft 1pm.wav",
+      "category": "ambience",
+      "url": "https://freesound.org/people/klankbeeld/sounds/169024",
+      "previewUrl": "https://cdn.freesound.org/previews/169/169024_1648170-hq.mp3",
+      "downloadable": true,
+      "author": "klankbeeld",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 580.146
     }
   ]
 }

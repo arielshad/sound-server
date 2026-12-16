@@ -6,7 +6,7 @@
       "ambience"
     ]
   },
-  "updatedAt": "2026-12-07T16:24:26.996Z",
+  "updatedAt": "2026-12-16T00:47:22.128Z",
   "samples": [
     {
       "id": "openverse:6b072076-066b-45b6-9695-367a6260c96d",
@@ -729,29 +729,6 @@
       "durationSec": 30
     },
     {
-      "id": "wikimediacommons:Rain_(1).ogg",
-      "provider": "wikimediacommons",
-      "title": "Rain (1)",
-      "category": "ambience",
-      "url": "https://commons.wikimedia.org/wiki/File:Rain_(1).ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/0e/Rain_%281%29.ogg/Rain_%281%29.ogg.mp3",
-      "downloadable": true,
-      "author": "ezwa",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 44.957
-    },
-    {
       "id": "bbc:07005210",
       "provider": "bbc",
       "title": "Heavy rain, on turf and trees.",
@@ -772,6 +749,28 @@
         "mp3"
       ],
       "durationSec": 367.923
+    },
+    {
+      "id": "orangefreesounds:61194",
+      "provider": "orangefreesounds",
+      "title": "Heavy Rain Pouring And Hitting A Hard Surface Sound Effect",
+      "category": "ambience",
+      "url": "https://orangefreesounds.com/heavy-rain-pouring-and-hitting-a-hard-surface-sound-effect/",
+      "previewUrl": "https://orangefreesounds.com/wp-content/uploads/2026/12/Heavy-rain-pouring-and-hitting-a-hard-surface-sound-effect.mp3",
+      "downloadable": true,
+      "author": "Alexander",
+      "license": {
+        "id": "CC-BY-NC-4.0",
+        "name": "CC BY-NC 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "verdict": "no",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "mp3"
+      ],
+      "durationSec": 70
     }
   ]
 }
