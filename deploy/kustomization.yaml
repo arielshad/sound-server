@@ -18,4 +18,4 @@ resources:
 images:
   - name: ghcr.io/arielshad/sound-server
     # Replaced by CI with the first image built from main.
-    newTag: sha-c64902844dbcf6a301c5f2242b23f849de653585
+    newTag: sha-c4a6951e9864f82150d58fbbe95c182041eb21e6
