@@ -6,7 +6,7 @@
       "vocals.choir"
     ]
   },
-  "updatedAt": "2026-10-24T09:08:35.213Z",
+  "updatedAt": "2026-12-17T11:16:32.966Z",
   "samples": [
     {
       "id": "openverse:f985da86-d8bb-4a4f-8ddc-248abd7a1dfd",
@@ -31,29 +31,6 @@
         "wav"
       ],
       "durationSec": 6.302
-    },
-    {
-      "id": "wikimediacommons:Difficult_Decision_Choir_01.ogg",
-      "provider": "wikimediacommons",
-      "title": "Difficult Decision Choir 01",
-      "category": "vocals.choir",
-      "url": "https://commons.wikimedia.org/wiki/File:Difficult_Decision_Choir_01.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/eb/Difficult_Decision_Choir_01.ogg/Difficult_Decision_Choir_01.ogg.mp3",
-      "downloadable": true,
-      "author": "Miguel Ángel Zaragozá de León",
-      "license": {
-        "id": "CC-BY-3.0",
-        "name": "CC BY 3.0",
-        "url": "https://creativecommons.org/licenses/by/3.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 19.4
     },
     {
       "id": "openverse:661f9894-50a3-4632-925f-e2209e5098e9",
@@ -102,30 +79,6 @@
       "durationSec": 30
     },
     {
-      "id": "wikimediacommons:Choir_Test.wav",
-      "provider": "wikimediacommons",
-      "title": "Choir Test",
-      "category": "vocals.choir",
-      "url": "https://commons.wikimedia.org/wiki/File:Choir_Test.wav",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/20/Choir_Test.wav/Choir_Test.wav.mp3",
-      "downloadable": true,
-      "author": "Jitoli",
-      "license": {
-        "id": "CC-BY-SA-4.0",
-        "name": "CC BY-SA 4.0",
-        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "verdict": "restricted",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "wav",
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 64.505
-    },
-    {
       "id": "orangefreesounds:55940",
       "provider": "orangefreesounds",
       "title": "Dramatic Impact: Suspenseful Piano & Dark Choir Swell Sound Effect",
@@ -170,30 +123,6 @@
         "wav"
       ],
       "durationSec": 10.736
-    },
-    {
-      "id": "wikimediacommons:Radio_Choir_of_RA-_Miss_my_homeland.wav",
-      "provider": "wikimediacommons",
-      "title": "Radio Choir of RA- Miss my homeland",
-      "category": "vocals.choir",
-      "url": "https://commons.wikimedia.org/wiki/File:Radio_Choir_of_RA-_Miss_my_homeland.wav",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/86/Radio_Choir_of_RA-_Miss_my_homeland.wav/Radio_Choir_of_RA-_Miss_my_homeland.wav.mp3",
-      "downloadable": true,
-      "author": "Alschoir92",
-      "license": {
-        "id": "CC-BY-SA-4.0",
-        "name": "CC BY-SA 4.0",
-        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "verdict": "restricted",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "wav",
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 176
     },
     {
       "id": "orangefreesounds:42915",
@@ -242,28 +171,6 @@
       "durationSec": 31.091
     },
     {
-      "id": "wikimediacommons:Soldier's_Chorus_-_Choir.ogg",
-      "provider": "wikimediacommons",
-      "title": "Soldier's Chorus - Choir",
-      "category": "vocals.choir",
-      "url": "https://commons.wikimedia.org/wiki/File:Soldier%27s_Chorus_-_Choir.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/49/Soldier%27s_Chorus_-_Choir.ogg/Soldier%27s_Chorus_-_Choir.ogg.mp3",
-      "downloadable": true,
-      "license": {
-        "id": "CC-BY-SA-3.0",
-        "name": "CC BY-SA 3.0",
-        "url": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "verdict": "restricted",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 30
-    },
-    {
       "id": "orangefreesounds:53732",
       "provider": "orangefreesounds",
       "title": "Ethereal Mysterious Choir Ambience Sound Effect",
@@ -308,28 +215,6 @@
         "wav"
       ],
       "durationSec": 4.655
-    },
-    {
-      "id": "wikimediacommons:Soldier's_Chorus_-_Rhos_Orpheus_Male_Voice_Choir.ogg",
-      "provider": "wikimediacommons",
-      "title": "Soldier's Chorus - Rhos Orpheus Male Voice Choir",
-      "category": "vocals.choir",
-      "url": "https://commons.wikimedia.org/wiki/File:Soldier%27s_Chorus_-_Rhos_Orpheus_Male_Voice_Choir.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7d/Soldier%27s_Chorus_-_Rhos_Orpheus_Male_Voice_Choir.ogg/Soldier%27s_Chorus_-_Rhos_Orpheus_Male_Voice_Choir.ogg.mp3",
-      "downloadable": true,
-      "license": {
-        "id": "CC-BY-SA-3.0",
-        "name": "CC BY-SA 3.0",
-        "url": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "verdict": "restricted",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 30
     },
     {
       "id": "orangefreesounds:30860",
@@ -378,28 +263,6 @@
       "durationSec": 156.502
     },
     {
-      "id": "wikimediacommons:Gwahoddiad_-_The_Phoenix_(Male_Choir).ogg",
-      "provider": "wikimediacommons",
-      "title": "Gwahoddiad - The Phoenix (Male Choir)",
-      "category": "vocals.choir",
-      "url": "https://commons.wikimedia.org/wiki/File:Gwahoddiad_-_The_Phoenix_(Male_Choir).ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f8/Gwahoddiad_-_The_Phoenix_%28Male_Choir%29.ogg/Gwahoddiad_-_The_Phoenix_%28Male_Choir%29.ogg.mp3",
-      "downloadable": true,
-      "license": {
-        "id": "CC-BY-SA-3.0",
-        "name": "CC BY-SA 3.0",
-        "url": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "verdict": "restricted",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 30
-    },
-    {
       "id": "orangefreesounds:50605",
       "provider": "orangefreesounds",
       "title": "Suspenseful Impact Dramatic Piano Choir Sound Effect",
@@ -446,28 +309,6 @@
       "durationSec": 4.196
     },
     {
-      "id": "wikimediacommons:The_Soldiers_Chorus_-_London_Welsh_Male_Voice_Choir.ogg",
-      "provider": "wikimediacommons",
-      "title": "The Soldiers Chorus - London Welsh Male Voice Choir",
-      "category": "vocals.choir",
-      "url": "https://commons.wikimedia.org/wiki/File:The_Soldiers_Chorus_-_London_Welsh_Male_Voice_Choir.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e0/The_Soldiers_Chorus_-_London_Welsh_Male_Voice_Choir.ogg/The_Soldiers_Chorus_-_London_Welsh_Male_Voice_Choir.ogg.mp3",
-      "downloadable": true,
-      "license": {
-        "id": "CC-BY-SA-3.0",
-        "name": "CC BY-SA 3.0",
-        "url": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "verdict": "restricted",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 30
-    },
-    {
       "id": "openverse:2ac4de97-ff1a-4916-a1c0-324af330d0d4",
       "provider": "openverse",
       "title": "Choir One-Shot",
@@ -490,28 +331,6 @@
         "wav"
       ],
       "durationSec": 1.718
-    },
-    {
-      "id": "wikimediacommons:Cwm_Rhondda_-_The_Phoenix_(Male_Choir).ogg",
-      "provider": "wikimediacommons",
-      "title": "Cwm Rhondda - The Phoenix (Male Choir)",
-      "category": "vocals.choir",
-      "url": "https://commons.wikimedia.org/wiki/File:Cwm_Rhondda_-_The_Phoenix_(Male_Choir).ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/bd/Cwm_Rhondda_-_The_Phoenix_%28Male_Choir%29.ogg/Cwm_Rhondda_-_The_Phoenix_%28Male_Choir%29.ogg.mp3",
-      "downloadable": true,
-      "license": {
-        "id": "CC-BY-SA-3.0",
-        "name": "CC BY-SA 3.0",
-        "url": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "verdict": "restricted",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 30
     },
     {
       "id": "openverse:da4042ae-6e2e-4758-81fb-28fac6083e22",
@@ -537,28 +356,6 @@
       "durationSec": 21.682
     },
     {
-      "id": "wikimediacommons:Gwahoddiad_-_Pendyrus_Choir-cory_Band.ogg",
-      "provider": "wikimediacommons",
-      "title": "Gwahoddiad - Pendyrus Choir/cory Band",
-      "category": "vocals.choir",
-      "url": "https://commons.wikimedia.org/wiki/File:Gwahoddiad_-_Pendyrus_Choir-cory_Band.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/86/Gwahoddiad_-_Pendyrus_Choir-cory_Band.ogg/Gwahoddiad_-_Pendyrus_Choir-cory_Band.ogg.mp3",
-      "downloadable": true,
-      "license": {
-        "id": "CC-BY-SA-3.0",
-        "name": "CC BY-SA 3.0",
-        "url": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "verdict": "restricted",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 30
-    },
-    {
       "id": "openverse:1cd54885-18d4-407a-8906-36f176872197",
       "provider": "openverse",
       "title": "Choir",
@@ -579,29 +376,6 @@
         "mp3"
       ],
       "durationSec": 205.743
-    },
-    {
-      "id": "wikimediacommons:Radio_Choir_of_RA-Shorora.ogg",
-      "provider": "wikimediacommons",
-      "title": "Radio Choir of RA-Shorora",
-      "category": "vocals.choir",
-      "url": "https://commons.wikimedia.org/wiki/File:Radio_Choir_of_RA-Shorora.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/56/Radio_Choir_of_RA-Shorora.ogg/Radio_Choir_of_RA-Shorora.ogg.mp3",
-      "downloadable": true,
-      "author": "Alschoir92",
-      "license": {
-        "id": "CC-BY-SA-4.0",
-        "name": "CC BY-SA 4.0",
-        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "verdict": "restricted",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 86.347
     },
     {
       "id": "openverse:947d153f-7d6e-417d-bd8f-25af2d5ef0ea",
@@ -650,29 +424,6 @@
       "durationSec": 43.374
     },
     {
-      "id": "wikimediacommons:Choral_Compline_29_May_2016.ogg",
-      "provider": "wikimediacommons",
-      "title": "Choral Compline 29 May 2016",
-      "category": "vocals.choir",
-      "url": "https://commons.wikimedia.org/wiki/File:Choral_Compline_29_May_2016.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/34/Choral_Compline_29_May_2016.ogg/Choral_Compline_29_May_2016.ogg.mp3",
-      "downloadable": true,
-      "author": "Trinity Church Boston",
-      "license": {
-        "id": "CC-BY-3.0",
-        "name": "CC BY 3.0",
-        "url": "https://creativecommons.org/licenses/by/3.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 1098.261
-    },
-    {
       "id": "openverse:8fdbfde6-13f0-469b-876d-fc0d85644087",
       "provider": "openverse",
       "title": "Choir singing Christe adoramus te 140928_0418.wav",
@@ -717,28 +468,6 @@
         "wav"
       ],
       "durationSec": 31.584
-    },
-    {
-      "id": "wikimediacommons:Calon_Lan_-_The_Phoenix_(Male_Choir).ogg",
-      "provider": "wikimediacommons",
-      "title": "Calon Lan - The Phoenix (Male Choir)",
-      "category": "vocals.choir",
-      "url": "https://commons.wikimedia.org/wiki/File:Calon_Lan_-_The_Phoenix_(Male_Choir).ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e0/Calon_Lan_-_The_Phoenix_%28Male_Choir%29.ogg/Calon_Lan_-_The_Phoenix_%28Male_Choir%29.ogg.mp3",
-      "downloadable": true,
-      "license": {
-        "id": "CC-BY-SA-3.0",
-        "name": "CC BY-SA 3.0",
-        "url": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "verdict": "restricted",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 30
     }
   ]
 }

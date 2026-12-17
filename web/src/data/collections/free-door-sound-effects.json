@@ -6,7 +6,7 @@
       "foley"
     ]
   },
-  "updatedAt": "2026-12-16T15:39:44.132Z",
+  "updatedAt": "2026-12-17T11:16:45.140Z",
   "samples": [
     {
       "id": "openverse:43427866-ed2f-4318-bdcd-ada3662177d5",
@@ -370,28 +370,6 @@
         "wav",
         "mp3"
       ]
-    },
-    {
-      "id": "orangefreesounds:57286",
-      "provider": "orangefreesounds",
-      "title": "Door Creak Open Sound Effect",
-      "category": "foley",
-      "url": "https://orangefreesounds.com/door-creak-open-sound-effect/",
-      "previewUrl": "https://orangefreesounds.com/wp-content/uploads/2026/06/Door-creak-open-sound-effect.mp3",
-      "downloadable": true,
-      "author": "Alexander",
-      "license": {
-        "id": "CC-BY-NC-4.0",
-        "name": "CC BY-NC 4.0",
-        "url": "https://creativecommons.org/licenses/by-nc/4.0/",
-        "verdict": "no",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "mp3"
-      ],
-      "durationSec": 4
     },
     {
       "id": "opengameart:closing-door",
@@ -768,6 +746,23 @@
         "mp3"
       ],
       "durationSec": 9.56
+    },
+    {
+      "id": "opengameart:locked-door",
+      "provider": "opengameart",
+      "title": "locked door",
+      "category": "foley",
+      "url": "https://opengameart.org/content/locked-door",
+      "previewUrl": "https://opengameart.org/sites/default/files/audio_preview/LockedDoor_0.ogg.mp3",
+      "downloadable": true,
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/audio_preview/LockedDoor_0.ogg.png",
+      "license": {
+        "id": "LicenseRef-OpenGameArt-per-item-licence",
+        "name": "OpenGameArt per-item licence",
+        "url": "https://opengameart.org/content/faq",
+        "verdict": "check-terms"
+      },
+      "free": true
     }
   ]
 }

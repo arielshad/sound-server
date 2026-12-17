@@ -6,7 +6,7 @@
       "synth.pluck"
     ]
   },
-  "updatedAt": "2026-12-16T15:41:22.480Z",
+  "updatedAt": "2026-12-17T11:18:33.224Z",
   "samples": [
     {
       "id": "strudel:dirt-samples/pluck/0",
@@ -465,6 +465,98 @@
       "formats": [
         "wav"
       ]
+    },
+    {
+      "id": "wikimediacommons:Anonimo_-_Cielito_lindo.ogg",
+      "provider": "wikimediacommons",
+      "title": "Anonimo - Cielito lindo",
+      "category": "synth.pluck",
+      "url": "https://commons.wikimedia.org/wiki/File:Anonimo_-_Cielito_lindo.ogg",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d4/Anonimo_-_Cielito_lindo.ogg/Anonimo_-_Cielito_lindo.ogg.mp3",
+      "downloadable": true,
+      "author": "Pracchia-78",
+      "license": {
+        "id": "CC-PDM-1.0",
+        "name": "Public domain",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "ogg",
+        "mp3"
+      ],
+      "durationSec": 182.37
+    },
+    {
+      "id": "wikimediacommons:Karplus-strong-A2.ogg",
+      "provider": "wikimediacommons",
+      "title": "Karplus-strong-A2",
+      "category": "synth.pluck",
+      "url": "https://commons.wikimedia.org/wiki/File:Karplus-strong-A2.ogg",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/28/Karplus-strong-A2.ogg/Karplus-strong-A2.ogg.mp3",
+      "downloadable": true,
+      "author": "Tlotoxl at en.wikipedia",
+      "license": {
+        "id": "CC-BY-SA-3.0",
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "verdict": "restricted",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "ogg",
+        "mp3"
+      ],
+      "durationSec": 11.338
+    },
+    {
+      "id": "wikimediacommons:Anonimo_-_The_Huron_Carol.ogg",
+      "provider": "wikimediacommons",
+      "title": "Anonimo - The Huron Carol",
+      "category": "synth.pluck",
+      "url": "https://commons.wikimedia.org/wiki/File:Anonimo_-_The_Huron_Carol.ogg",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/55/Anonimo_-_The_Huron_Carol.ogg/Anonimo_-_The_Huron_Carol.ogg.mp3",
+      "downloadable": true,
+      "author": "Pracchia-78",
+      "license": {
+        "id": "CC-PDM-1.0",
+        "name": "Public domain",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "ogg",
+        "mp3"
+      ],
+      "durationSec": 204.967
+    },
+    {
+      "id": "wikimediacommons:Inleiding_Pavel_Haas_Quartet_(audio).mp3",
+      "provider": "wikimediacommons",
+      "title": "Inleiding Pavel Haas Quartet (audio)",
+      "category": "synth.pluck",
+      "url": "https://commons.wikimedia.org/wiki/File:Inleiding_Pavel_Haas_Quartet_(audio).mp3",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Inleiding_Pavel_Haas_Quartet_%28audio%29.mp3",
+      "downloadable": true,
+      "author": "deSingel",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "ogg"
+      ],
+      "durationSec": 1840.461
     }
   ]
 }
