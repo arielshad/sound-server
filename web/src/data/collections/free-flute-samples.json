@@ -6,7 +6,7 @@
       "woodwind"
     ]
   },
-  "updatedAt": "2026-12-17T11:17:02.217Z",
+  "updatedAt": "2026-12-18T10:49:45.906Z",
   "samples": [
     {
       "id": "openverse:5d27fc25-6150-4e6e-aa0b-5eabf4a473bb",
@@ -291,54 +291,6 @@
       "durationSec": 40.974
     },
     {
-      "id": "wikimediacommons:Carl_Philipp_Emanuel_Bach-_Flute_Concerto_Gmaj_-_3._Presto.ogg",
-      "provider": "wikimediacommons",
-      "title": "Carl Philipp Emanuel Bach- Flute Concerto Gmaj - 3. Presto",
-      "category": "woodwind",
-      "url": "https://commons.wikimedia.org/wiki/File:Carl_Philipp_Emanuel_Bach-_Flute_Concerto_Gmaj_-_3._Presto.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/2a/Carl_Philipp_Emanuel_Bach-_Flute_Concerto_Gmaj_-_3._Presto.ogg/Carl_Philipp_Emanuel_Bach-_Flute_Concerto_Gmaj_-_3._Presto.ogg.mp3",
-      "downloadable": true,
-      "author": "Advent Chamber Orchestra with Constance Schoepflin (flute)",
-      "license": {
-        "id": "CC-BY-SA-2.0",
-        "name": "CC BY-SA 2.0",
-        "url": "https://creativecommons.org/licenses/by-sa/2.0/",
-        "verdict": "restricted",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "key": "G major",
-      "durationSec": 367.093
-    },
-    {
-      "id": "wikimediacommons:Carl_Philipp_Emanuel_Bach-_Flute_Concerto_Gmaj_-_2._Largo.ogg",
-      "provider": "wikimediacommons",
-      "title": "Carl Philipp Emanuel Bach- Flute Concerto Gmaj - 2. Largo",
-      "category": "woodwind",
-      "url": "https://commons.wikimedia.org/wiki/File:Carl_Philipp_Emanuel_Bach-_Flute_Concerto_Gmaj_-_2._Largo.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/cb/Carl_Philipp_Emanuel_Bach-_Flute_Concerto_Gmaj_-_2._Largo.ogg/Carl_Philipp_Emanuel_Bach-_Flute_Concerto_Gmaj_-_2._Largo.ogg.mp3",
-      "downloadable": true,
-      "author": "Advent Chamber Orchestra with Constance Schoepflin (flute)",
-      "license": {
-        "id": "CC-BY-SA-2.0",
-        "name": "CC BY-SA 2.0",
-        "url": "https://creativecommons.org/licenses/by-sa/2.0/",
-        "verdict": "restricted",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "key": "G major",
-      "durationSec": 477.777
-    },
-    {
       "id": "wikimediacommons:Jazz_Flute_Cm7.ogg",
       "provider": "wikimediacommons",
       "title": "Jazz Flute Cm7",
@@ -361,30 +313,6 @@
       ],
       "key": "C minor",
       "durationSec": 12.71
-    },
-    {
-      "id": "wikimediacommons:Carl_Philipp_Emanuel_Bach-_Flute_Concerto_Gmaj_-_1._Allegro.ogg",
-      "provider": "wikimediacommons",
-      "title": "Carl Philipp Emanuel Bach- Flute Concerto Gmaj - 1. Allegro",
-      "category": "woodwind",
-      "url": "https://commons.wikimedia.org/wiki/File:Carl_Philipp_Emanuel_Bach-_Flute_Concerto_Gmaj_-_1._Allegro.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/3e/Carl_Philipp_Emanuel_Bach-_Flute_Concerto_Gmaj_-_1._Allegro.ogg/Carl_Philipp_Emanuel_Bach-_Flute_Concerto_Gmaj_-_1._Allegro.ogg.mp3",
-      "downloadable": true,
-      "author": "Advent Chamber Orchestra with Constance Schoepflin (flute)",
-      "license": {
-        "id": "CC-BY-SA-2.0",
-        "name": "CC BY-SA 2.0",
-        "url": "https://creativecommons.org/licenses/by-sa/2.0/",
-        "verdict": "restricted",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "key": "G major",
-      "durationSec": 759.609
     },
     {
       "id": "wikimediacommons:Native-American-flute©Marc-Lautenbacher_music_Guy-Simard_flute.ogg",
@@ -594,6 +522,77 @@
         "ogg"
       ],
       "durationSec": 55.751
+    },
+    {
+      "id": "wikimediacommons:Johann_Sebastian_Bach_-_Partita_for_flute_alone.ogg",
+      "provider": "wikimediacommons",
+      "title": "Johann Sebastian Bach - Partita for flute alone",
+      "category": "woodwind",
+      "url": "https://commons.wikimedia.org/wiki/File:Johann_Sebastian_Bach_-_Partita_for_flute_alone.ogg",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e0/Johann_Sebastian_Bach_-_Partita_for_flute_alone.ogg/Johann_Sebastian_Bach_-_Partita_for_flute_alone.ogg.mp3",
+      "downloadable": true,
+      "author": "musicians: Alex Murray, traverso; Martha Goldstein , harpsichord; composer: Johann Sebastian Bach",
+      "license": {
+        "id": "CC-BY-SA-2.0",
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "verdict": "restricted",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "ogg",
+        "mp3"
+      ],
+      "durationSec": 739.95
+    },
+    {
+      "id": "wikimediacommons:Bach_-_Flute_Sonata_Emin_-_3._Andante.ogg",
+      "provider": "wikimediacommons",
+      "title": "Bach - Flute Sonata Emin - 3. Andante",
+      "category": "woodwind",
+      "url": "https://commons.wikimedia.org/wiki/File:Bach_-_Flute_Sonata_Emin_-_3._Andante.ogg",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b3/Bach_-_Flute_Sonata_Emin_-_3._Andante.ogg/Bach_-_Flute_Sonata_Emin_-_3._Andante.ogg.mp3",
+      "downloadable": true,
+      "author": "Alex Murray (traverso) and Martha Goldstein (harpsichord)",
+      "license": {
+        "id": "CC-BY-SA-2.0",
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "verdict": "restricted",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "ogg",
+        "mp3"
+      ],
+      "key": "E minor",
+      "durationSec": 219.784
+    },
+    {
+      "id": "wikimediacommons:Flute_Music_Mithadka_Vijeth.wav",
+      "provider": "wikimediacommons",
+      "title": "Flute Music Mithadka Vijeth",
+      "category": "woodwind",
+      "url": "https://commons.wikimedia.org/wiki/File:Flute_Music_Mithadka_Vijeth.wav",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/51/Flute_Music_Mithadka_Vijeth.wav/Flute_Music_Mithadka_Vijeth.wav.mp3",
+      "downloadable": true,
+      "author": "Bharathesha Alasandemajalu",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "verdict": "restricted",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3",
+        "ogg"
+      ],
+      "durationSec": 220.75
     }
   ]
 }

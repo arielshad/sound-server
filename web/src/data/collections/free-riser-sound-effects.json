@@ -6,7 +6,7 @@
       "fx.riser"
     ]
   },
-  "updatedAt": "2026-12-16T00:47:33.195Z",
+  "updatedAt": "2026-12-18T10:52:25.722Z",
   "samples": [
     {
       "id": "orangefreesounds:58887",
@@ -782,29 +782,6 @@
       "formats": [
         "wav"
       ]
-    },
-    {
-      "id": "wikimediacommons:The_Rise_and_Fall_and_Rise_of_Klonoa.ogg",
-      "provider": "wikimediacommons",
-      "title": "The Rise and Fall and Rise of Klonoa",
-      "category": "fx.riser",
-      "url": "https://commons.wikimedia.org/wiki/File:The_Rise_and_Fall_and_Rise_of_Klonoa.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/76/The_Rise_and_Fall_and_Rise_of_Klonoa.ogg/The_Rise_and_Fall_and_Rise_of_Klonoa.ogg.mp3",
-      "downloadable": true,
-      "author": "Video Game Story Time",
-      "license": {
-        "id": "CC-BY-3.0",
-        "name": "CC BY 3.0",
-        "url": "https://creativecommons.org/licenses/by/3.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 347.371
     }
   ]
 }
