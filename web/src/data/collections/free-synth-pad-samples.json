@@ -6,7 +6,7 @@
       "synth.pad"
     ]
   },
-  "updatedAt": "2026-12-16T00:47:50.232Z",
+  "updatedAt": "2026-12-19T10:22:03.189Z",
   "samples": [
     {
       "id": "orangefreesounds:56930",
@@ -755,27 +755,22 @@
       "durationSec": 3.779
     },
     {
-      "id": "wikimediacommons:Patro_nia_(PAD).ogg",
-      "provider": "wikimediacommons",
-      "title": "Patro nia (PAD)",
+      "id": "opengameart:spherator-fm-vst-vst3-audio-unit-4-operator-frequency-modulation-synthesizer-leads-pads",
+      "provider": "opengameart",
+      "title": "Spherator FM VST VST3 Audio Unit. 4-Operator Frequency Modulation Synthesizer: Leads, Pads, Basses, Keys, Atmos Textures",
       "category": "synth.pad",
-      "url": "https://commons.wikimedia.org/wiki/File:Patro_nia_(PAD).ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/74/Patro_nia_%28PAD%29.ogg/Patro_nia_%28PAD%29.ogg.mp3",
+      "url": "https://opengameart.org/content/spherator-fm-vst-vst3-audio-unit-4-operator-frequency-modulation-synthesizer-leads-pads",
+      "previewUrl": "https://opengameart.org/sites/default/files/spheratorfm-37-pad-gravitational-waves.mp3",
       "downloadable": true,
-      "author": "Petr Adam Dohnálek",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/audio_preview/spheratorfm-37-pad-gravitational-waves.mp3.png",
       "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
+        "id": "LicenseRef-OpenGameArt-per-item-licence",
+        "name": "OpenGameArt per-item licence",
+        "url": "https://opengameart.org/content/faq",
+        "verdict": "check-terms"
       },
       "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 32.824
+      "key": "F major"
     }
   ]
 }

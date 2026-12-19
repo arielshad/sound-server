@@ -6,7 +6,7 @@
       "fx.riser"
     ]
   },
-  "updatedAt": "2026-12-18T10:52:25.722Z",
+  "updatedAt": "2026-12-19T10:21:44.134Z",
   "samples": [
     {
       "id": "orangefreesounds:58887",
@@ -665,123 +665,6 @@
       ],
       "bpm": 126,
       "durationSec": 24.766
-    },
-    {
-      "id": "wikimediacommons:Phonk_Riser_(1)_Sample.wav",
-      "provider": "wikimediacommons",
-      "title": "Phonk Riser (1) Sample",
-      "category": "fx.riser",
-      "url": "https://commons.wikimedia.org/wiki/File:Phonk_Riser_(1)_Sample.wav",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d2/Phonk_Riser_%281%29_Sample.wav/Phonk_Riser_%281%29_Sample.wav.mp3",
-      "downloadable": true,
-      "form": "one-shot",
-      "author": "UnKnownrNone",
-      "license": {
-        "id": "CC0-1.0",
-        "name": "CC0 1.0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "wav",
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 10.8
-    },
-    {
-      "id": "wikimediacommons:Evan_Schaeffer_-_04_-_Riser.ogg",
-      "provider": "wikimediacommons",
-      "title": "Evan Schaeffer - 04 - Riser",
-      "category": "fx.riser",
-      "url": "https://commons.wikimedia.org/wiki/File:Evan_Schaeffer_-_04_-_Riser.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/31/Evan_Schaeffer_-_04_-_Riser.ogg/Evan_Schaeffer_-_04_-_Riser.ogg.mp3",
-      "downloadable": true,
-      "author": "Evan Schaeffer",
-      "license": {
-        "id": "CC-BY-4.0",
-        "name": "CC BY 4.0",
-        "url": "https://creativecommons.org/licenses/by/4.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 184.234
-    },
-    {
-      "id": "ghosthack:cinematic-essentials-risers-volume-2",
-      "provider": "ghosthack",
-      "title": "Cinematic Essentials - Risers Volume 2",
-      "category": "fx.riser",
-      "url": "https://www.ghosthack.de/cinematic-essentials-risers-volume-2",
-      "previewUrl": "https://www.ghosthack.de/media/50/2f/77/1725364857/Ghosthack_Cinematic_Essentials_-_Risers_Vol_2.mp3",
-      "downloadable": false,
-      "form": "pack",
-      "thumbnailUrl": "https://www.ghosthack.de/media/84/da/a8/1725281767/cinematic-essentials-risers-volume-2.jpg",
-      "author": "Ghosthack",
-      "license": {
-        "id": "LicenseRef-Ghosthack-licence",
-        "name": "Ghosthack licence",
-        "url": "https://www.ghosthack.de/Information/General-Terms-Conditions/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": false,
-      "formats": [
-        "wav"
-      ]
-    },
-    {
-      "id": "wikimediacommons:Kevin_MacLeod_-_Early_Riser.ogg",
-      "provider": "wikimediacommons",
-      "title": "Kevin MacLeod - Early Riser",
-      "category": "fx.riser",
-      "url": "https://commons.wikimedia.org/wiki/File:Kevin_MacLeod_-_Early_Riser.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d7/Kevin_MacLeod_-_Early_Riser.ogg/Kevin_MacLeod_-_Early_Riser.ogg.mp3",
-      "downloadable": true,
-      "author": "Kevin MacLeod",
-      "license": {
-        "id": "CC-BY-3.0",
-        "name": "CC BY 3.0",
-        "url": "https://creativecommons.org/licenses/by/3.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 173.897
-    },
-    {
-      "id": "ghosthack:cinematic-essentials-risers",
-      "provider": "ghosthack",
-      "title": "Cinematic Essentials - Risers",
-      "category": "fx.riser",
-      "url": "https://www.ghosthack.de/cinematic-essentials-risers",
-      "previewUrl": "https://www.ghosthack.de/media/80/c8/9e/1666953154/cinematic-essentials-riser_demo0.mp3",
-      "downloadable": false,
-      "form": "pack",
-      "thumbnailUrl": "https://www.ghosthack.de/media/7a/c9/ab/1687278315/cinematic_essentials_-_risers_Product_trans.jpg",
-      "author": "Ghosthack",
-      "license": {
-        "id": "LicenseRef-Ghosthack-licence",
-        "name": "Ghosthack licence",
-        "url": "https://www.ghosthack.de/Information/General-Terms-Conditions/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": false,
-      "formats": [
-        "wav"
-      ]
     }
   ]
 }

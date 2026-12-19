@@ -6,7 +6,7 @@
       "drums.hat.open"
     ]
   },
-  "updatedAt": "2026-12-14T21:42:51.369Z",
+  "updatedAt": "2026-12-19T10:21:23.167Z",
   "samples": [
     {
       "id": "strudel:tidal-drum-machines/AkaiLinn_oh/0",
@@ -582,6 +582,231 @@
         "wav"
       ],
       "durationSec": 0.424
+    },
+    {
+      "id": "wikimediacommons:Phonk_Open_Hat_(10).wav",
+      "provider": "wikimediacommons",
+      "title": "Phonk Open Hat (10)",
+      "category": "drums.hat.open",
+      "url": "https://commons.wikimedia.org/wiki/File:Phonk_Open_Hat_(10).wav",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c2/Phonk_Open_Hat_%2810%29.wav/Phonk_Open_Hat_%2810%29.wav.mp3",
+      "downloadable": true,
+      "form": "one-shot",
+      "author": "UnKnownrNone",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3",
+        "ogg"
+      ],
+      "durationSec": 0.442
+    },
+    {
+      "id": "wikimediacommons:Phonk_Open_Hat_(8).wav",
+      "provider": "wikimediacommons",
+      "title": "Phonk Open Hat (8)",
+      "category": "drums.hat.open",
+      "url": "https://commons.wikimedia.org/wiki/File:Phonk_Open_Hat_(8).wav",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/52/Phonk_Open_Hat_%288%29.wav/Phonk_Open_Hat_%288%29.wav.mp3",
+      "downloadable": true,
+      "form": "one-shot",
+      "author": "UnKnownrNone",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3",
+        "ogg"
+      ],
+      "durationSec": 0.221
+    },
+    {
+      "id": "wikimediacommons:Phonk_Open_Hat_(5).wav",
+      "provider": "wikimediacommons",
+      "title": "Phonk Open Hat (5)",
+      "category": "drums.hat.open",
+      "url": "https://commons.wikimedia.org/wiki/File:Phonk_Open_Hat_(5).wav",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/72/Phonk_Open_Hat_%285%29.wav/Phonk_Open_Hat_%285%29.wav.mp3",
+      "downloadable": true,
+      "form": "one-shot",
+      "author": "UnKnownrNone",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3",
+        "ogg"
+      ],
+      "durationSec": 0.326
+    },
+    {
+      "id": "wikimediacommons:Phonk_Open_Hat_(9).wav",
+      "provider": "wikimediacommons",
+      "title": "Phonk Open Hat (9)",
+      "category": "drums.hat.open",
+      "url": "https://commons.wikimedia.org/wiki/File:Phonk_Open_Hat_(9).wav",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c9/Phonk_Open_Hat_%289%29.wav/Phonk_Open_Hat_%289%29.wav.mp3",
+      "downloadable": true,
+      "form": "one-shot",
+      "author": "UnKnownrNone",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3",
+        "ogg"
+      ],
+      "durationSec": 0.942
+    },
+    {
+      "id": "wikimediacommons:Phonk_Open_Hat_(12).wav",
+      "provider": "wikimediacommons",
+      "title": "Phonk Open Hat (12)",
+      "category": "drums.hat.open",
+      "url": "https://commons.wikimedia.org/wiki/File:Phonk_Open_Hat_(12).wav",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/75/Phonk_Open_Hat_%2812%29.wav/Phonk_Open_Hat_%2812%29.wav.mp3",
+      "downloadable": true,
+      "form": "one-shot",
+      "author": "UnKnownrNone",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3",
+        "ogg"
+      ],
+      "durationSec": 1.175
+    },
+    {
+      "id": "wikimediacommons:Phonk_Open_Hat_(13).wav",
+      "provider": "wikimediacommons",
+      "title": "Phonk Open Hat (13)",
+      "category": "drums.hat.open",
+      "url": "https://commons.wikimedia.org/wiki/File:Phonk_Open_Hat_(13).wav",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/95/Phonk_Open_Hat_%2813%29.wav/Phonk_Open_Hat_%2813%29.wav.mp3",
+      "downloadable": true,
+      "form": "one-shot",
+      "author": "UnKnownrNone",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3",
+        "ogg"
+      ],
+      "durationSec": 0.944
+    },
+    {
+      "id": "wikimediacommons:Phonk_Open_Hat_(4).wav",
+      "provider": "wikimediacommons",
+      "title": "Phonk Open Hat (4)",
+      "category": "drums.hat.open",
+      "url": "https://commons.wikimedia.org/wiki/File:Phonk_Open_Hat_(4).wav",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/2f/Phonk_Open_Hat_%284%29.wav/Phonk_Open_Hat_%284%29.wav.mp3",
+      "downloadable": true,
+      "form": "one-shot",
+      "author": "UnKnownrNone",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3",
+        "ogg"
+      ],
+      "durationSec": 0.86
+    },
+    {
+      "id": "wikimediacommons:Phonk_Open_Hat_(7).wav",
+      "provider": "wikimediacommons",
+      "title": "Phonk Open Hat (7)",
+      "category": "drums.hat.open",
+      "url": "https://commons.wikimedia.org/wiki/File:Phonk_Open_Hat_(7).wav",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/ce/Phonk_Open_Hat_%287%29.wav/Phonk_Open_Hat_%287%29.wav.mp3",
+      "downloadable": true,
+      "form": "one-shot",
+      "author": "UnKnownrNone",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3",
+        "ogg"
+      ],
+      "durationSec": 0.25
+    },
+    {
+      "id": "wikimediacommons:Phonk_Open_Hat_(2).wav",
+      "provider": "wikimediacommons",
+      "title": "Phonk Open Hat (2)",
+      "category": "drums.hat.open",
+      "url": "https://commons.wikimedia.org/wiki/File:Phonk_Open_Hat_(2).wav",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/9b/Phonk_Open_Hat_%282%29.wav/Phonk_Open_Hat_%282%29.wav.mp3",
+      "downloadable": true,
+      "form": "one-shot",
+      "author": "UnKnownrNone",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3",
+        "ogg"
+      ],
+      "durationSec": 0.457
     }
   ]
 }

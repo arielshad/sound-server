@@ -6,7 +6,7 @@
       "keys"
     ]
   },
-  "updatedAt": "2026-12-16T00:47:17.984Z",
+  "updatedAt": "2026-12-19T10:21:30.419Z",
   "samples": [
     {
       "id": "openverse:2c51e4eb-dbe7-468c-ba6c-d1c85a1b71ae",
@@ -748,29 +748,6 @@
       "durationSec": 78
     },
     {
-      "id": "ghosthack:producer-essentials-piano-loops",
-      "provider": "ghosthack",
-      "title": "Producer Essentials - Piano Loops",
-      "category": "keys",
-      "url": "https://www.ghosthack.de/producer-essentials-piano-loops",
-      "previewUrl": "https://www.ghosthack.de/media/f6/2b/51/1709235348/producer-essentials-piano-loops-demo.mp3",
-      "downloadable": false,
-      "form": "pack",
-      "thumbnailUrl": "https://www.ghosthack.de/media/51/0d/5c/1708526127/producer-essentials-piano-loops.jpg",
-      "author": "Ghosthack",
-      "license": {
-        "id": "LicenseRef-Ghosthack-licence",
-        "name": "Ghosthack licence",
-        "url": "https://www.ghosthack.de/Information/General-Terms-Conditions/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": false,
-      "formats": [
-        "wav"
-      ]
-    },
-    {
       "id": "strudel:piano/piano/4",
       "provider": "strudel",
       "title": "Salamander Grand Piano · piano A1 · 4",
@@ -835,6 +812,29 @@
       "formats": [
         "mp3"
       ]
+    },
+    {
+      "id": "wikimediacommons:Outing-_Chinese_kids'_Piano_Song_-_Junjun's_edition_(selected_from_real_piano_lesson).ogg",
+      "provider": "wikimediacommons",
+      "title": "Outing- Chinese kids' Piano Song - Junjun's edition (selected from real piano lesson)",
+      "category": "keys",
+      "url": "https://commons.wikimedia.org/wiki/File:Outing-_Chinese_kids%27_Piano_Song_-_Junjun%27s_edition_(selected_from_real_piano_lesson).ogg",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/41/Outing-_Chinese_kids%27_Piano_Song_-_Junjun%27s_edition_%28selected_from_real_piano_lesson%29.ogg/Outing-_Chinese_kids%27_Piano_Song_-_Junjun%27s_edition_%28selected_from_real_piano_lesson%29.ogg.mp3",
+      "downloadable": true,
+      "author": "Jason M. C., Han",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "verdict": "restricted",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "ogg",
+        "mp3"
+      ],
+      "durationSec": 81.196
     }
   ]
 }

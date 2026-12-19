@@ -9,7 +9,7 @@
       "one-shot"
     ]
   },
-  "updatedAt": "2026-12-16T15:40:09.908Z",
+  "updatedAt": "2026-12-19T10:20:48.000Z",
   "samples": [
     {
       "id": "openverse:b6e0691b-820d-4e19-95c9-c3816d5f9071",
@@ -588,6 +588,241 @@
       "formats": [
         "wav"
       ]
+    },
+    {
+      "id": "wikimediacommons:Wikipedia_guitar_solo.ogg",
+      "provider": "wikimediacommons",
+      "title": "Wikipedia guitar solo",
+      "category": "guitar",
+      "url": "https://commons.wikimedia.org/wiki/File:Wikipedia_guitar_solo.ogg",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b6/Wikipedia_guitar_solo.ogg/Wikipedia_guitar_solo.ogg.mp3",
+      "downloadable": true,
+      "author": "Leechfoot",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "ogg",
+        "mp3"
+      ],
+      "durationSec": 42.005
+    },
+    {
+      "id": "wikimediacommons:Guitar_amp_feedback_-_low_rumble.ogg",
+      "provider": "wikimediacommons",
+      "title": "Guitar amp feedback - low rumble",
+      "category": "guitar",
+      "url": "https://commons.wikimedia.org/wiki/File:Guitar_amp_feedback_-_low_rumble.ogg",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/3c/Guitar_amp_feedback_-_low_rumble.ogg/Guitar_amp_feedback_-_low_rumble.ogg.mp3",
+      "downloadable": true,
+      "author": "Skimel",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "ogg",
+        "mp3"
+      ],
+      "durationSec": 20.859
+    },
+    {
+      "id": "wikimediacommons:Electric_guitar_lick_in_the_style_of_Chuck_Berry.wav",
+      "provider": "wikimediacommons",
+      "title": "Electric guitar lick in the style of Chuck Berry",
+      "category": "guitar",
+      "url": "https://commons.wikimedia.org/wiki/File:Electric_guitar_lick_in_the_style_of_Chuck_Berry.wav",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/91/Electric_guitar_lick_in_the_style_of_Chuck_Berry.wav/Electric_guitar_lick_in_the_style_of_Chuck_Berry.wav.mp3",
+      "downloadable": true,
+      "author": "Include.aliment",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "verdict": "restricted",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3",
+        "ogg"
+      ],
+      "durationSec": 5.619
+    },
+    {
+      "id": "wikimediacommons:Steel_guitar_solo_in_Ryūkōka.ogg",
+      "provider": "wikimediacommons",
+      "title": "Steel guitar solo in Ryūkōka",
+      "category": "guitar",
+      "url": "https://commons.wikimedia.org/wiki/File:Steel_guitar_solo_in_Ry%C5%ABk%C5%8Dka.ogg",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/88/Steel_guitar_solo_in_Ry%C5%ABk%C5%8Dka.ogg/Steel_guitar_solo_in_Ry%C5%ABk%C5%8Dka.ogg.mp3",
+      "downloadable": true,
+      "author": "Gasybeaugosse2020",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "ogg",
+        "mp3"
+      ],
+      "durationSec": 10.042
+    },
+    {
+      "id": "wikimediacommons:Double_tracked_distorted_electric_guitar_playing_chords.ogg",
+      "provider": "wikimediacommons",
+      "title": "Double tracked distorted electric guitar playing chords",
+      "category": "guitar",
+      "url": "https://commons.wikimedia.org/wiki/File:Double_tracked_distorted_electric_guitar_playing_chords.ogg",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/36/Double_tracked_distorted_electric_guitar_playing_chords.ogg/Double_tracked_distorted_electric_guitar_playing_chords.ogg.mp3",
+      "downloadable": true,
+      "author": "Skimel",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "verdict": "restricted",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "ogg",
+        "mp3"
+      ],
+      "durationSec": 14.378
+    },
+    {
+      "id": "wikimediacommons:Audio_files_of_spanish_guitar_chords_29.wav",
+      "provider": "wikimediacommons",
+      "title": "Audio files of spanish guitar chords 29",
+      "category": "guitar",
+      "url": "https://commons.wikimedia.org/wiki/File:Audio_files_of_spanish_guitar_chords_29.wav",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/94/Audio_files_of_spanish_guitar_chords_29.wav/Audio_files_of_spanish_guitar_chords_29.wav.mp3",
+      "downloadable": true,
+      "author": "Wilfredo Rodríguez (Wilfredor)",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3",
+        "ogg"
+      ],
+      "durationSec": 65.252
+    },
+    {
+      "id": "wikimediacommons:Audio_files_of_spanish_guitar_chords_05.wav",
+      "provider": "wikimediacommons",
+      "title": "Audio files of spanish guitar chords 05",
+      "category": "guitar",
+      "url": "https://commons.wikimedia.org/wiki/File:Audio_files_of_spanish_guitar_chords_05.wav",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7c/Audio_files_of_spanish_guitar_chords_05.wav/Audio_files_of_spanish_guitar_chords_05.wav.mp3",
+      "downloadable": true,
+      "author": "Wilfredo Rodríguez (Wilfredor)",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3",
+        "ogg"
+      ],
+      "durationSec": 56.377
+    },
+    {
+      "id": "wikimediacommons:Audio_files_of_spanish_guitar_chords_14.wav",
+      "provider": "wikimediacommons",
+      "title": "Audio files of spanish guitar chords 14",
+      "category": "guitar",
+      "url": "https://commons.wikimedia.org/wiki/File:Audio_files_of_spanish_guitar_chords_14.wav",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/eb/Audio_files_of_spanish_guitar_chords_14.wav/Audio_files_of_spanish_guitar_chords_14.wav.mp3",
+      "downloadable": true,
+      "author": "Wilfredo Rodríguez (Wilfredor)",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3",
+        "ogg"
+      ],
+      "durationSec": 7.721
+    },
+    {
+      "id": "wikimediacommons:Electric_guitar_neck_humbucker_(hotrail)_-_full_vs_split.ogg",
+      "provider": "wikimediacommons",
+      "title": "Electric guitar neck humbucker (hotrail) - full vs split",
+      "category": "guitar",
+      "url": "https://commons.wikimedia.org/wiki/File:Electric_guitar_neck_humbucker_(hotrail)_-_full_vs_split.ogg",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/ee/Electric_guitar_neck_humbucker_%28hotrail%29_-_full_vs_split.ogg/Electric_guitar_neck_humbucker_%28hotrail%29_-_full_vs_split.ogg.mp3",
+      "downloadable": true,
+      "author": "Skimel",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "verdict": "restricted",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "ogg",
+        "mp3"
+      ],
+      "durationSec": 6.5
+    },
+    {
+      "id": "wikimediacommons:Audio_files_of_spanish_guitar_chords_21.wav",
+      "provider": "wikimediacommons",
+      "title": "Audio files of spanish guitar chords 21",
+      "category": "guitar",
+      "url": "https://commons.wikimedia.org/wiki/File:Audio_files_of_spanish_guitar_chords_21.wav",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/ea/Audio_files_of_spanish_guitar_chords_21.wav/Audio_files_of_spanish_guitar_chords_21.wav.mp3",
+      "downloadable": true,
+      "author": "Wilfredo Rodríguez (Wilfredor)",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3",
+        "ogg"
+      ],
+      "durationSec": 32.021
     }
   ]
 }

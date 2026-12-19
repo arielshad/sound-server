@@ -6,7 +6,7 @@
       "fx.transition"
     ]
   },
-  "updatedAt": "2026-12-17T11:18:54.974Z",
+  "updatedAt": "2026-12-19T10:22:17.042Z",
   "samples": [
     {
       "id": "orangefreesounds:58903",
@@ -698,50 +698,142 @@
       "durationSec": 10
     },
     {
-      "id": "ghosthack:cinematic-essentials-transitions-volume-2",
-      "provider": "ghosthack",
-      "title": "Cinematic Essentials - Transitions Volume 2",
+      "id": "wikimediacommons:Sheffield_Indymedia_-_2011-07-09_Transition_Network_Conference_2011_-ttcon2011_-_5_Transition_and_Activism.vorb.oga",
+      "provider": "wikimediacommons",
+      "title": "Sheffield Indymedia - 2011-07-09 Transition Network Conference 2011 -ttcon2011 - 5 Transition and Activism.vorb",
       "category": "fx.transition",
-      "url": "https://www.ghosthack.de/cinematic-essentials-transitions-volume-2",
-      "previewUrl": "https://www.ghosthack.de/media/cd/4e/77/1716818476/cinematic-essentials-transitions-vol-2_demo0.mp3",
-      "downloadable": false,
-      "form": "pack",
-      "thumbnailUrl": "https://www.ghosthack.de/media/a1/19/96/1716817024/cinematic-essentials-transitions-vol-2.jpg",
-      "author": "Ghosthack",
+      "url": "https://commons.wikimedia.org/wiki/File:Sheffield_Indymedia_-_2011-07-09_Transition_Network_Conference_2011_-ttcon2011_-_5_Transition_and_Activism.vorb.oga",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a4/Sheffield_Indymedia_-_2011-07-09_Transition_Network_Conference_2011_-ttcon2011_-_5_Transition_and_Activism.vorb.oga/Sheffield_Indymedia_-_2011-07-09_Transition_Network_Conference_2011_-ttcon2011_-_5_Transition_and_Activism.vorb.oga.mp3",
+      "downloadable": true,
+      "author": "Sheffield Indymedia",
       "license": {
-        "id": "LicenseRef-Ghosthack-licence",
-        "name": "Ghosthack licence",
-        "url": "https://www.ghosthack.de/Information/General-Terms-Conditions/",
+        "id": "CC-PDM-1.0",
+        "name": "Public domain",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
         "verdict": "yes",
         "attributionRequired": false
       },
-      "free": false,
+      "free": true,
       "formats": [
-        "wav"
-      ]
+        "ogg",
+        "mp3"
+      ],
+      "durationSec": 4310.988
     },
     {
-      "id": "ghosthack:cinematic-essentials-transitions",
-      "provider": "ghosthack",
-      "title": "Cinematic Essentials - Transitions",
+      "id": "wikimediacommons:Sheffield_Indymedia_-_2011-07-09_Transition_Network_Conference_2011_-ttcon2011_-_6_Leadership_in_the_Transition_Movement.vorb.oga",
+      "provider": "wikimediacommons",
+      "title": "Sheffield Indymedia - 2011-07-09 Transition Network Conference 2011 -ttcon2011 - 6 Leadership in the Transition Movement.vorb",
       "category": "fx.transition",
-      "url": "https://www.ghosthack.de/cinematic-essentials-transitions",
-      "previewUrl": "https://www.ghosthack.de/media/05/86/8c/1666953101/cinematic-essentials-transitions_demo0.mp3",
-      "downloadable": false,
-      "form": "pack",
-      "thumbnailUrl": "https://www.ghosthack.de/media/08/d0/67/1687278336/Cinematic_Essentials_-_TransitionsProduct3.jpg",
-      "author": "Ghosthack",
+      "url": "https://commons.wikimedia.org/wiki/File:Sheffield_Indymedia_-_2011-07-09_Transition_Network_Conference_2011_-ttcon2011_-_6_Leadership_in_the_Transition_Movement.vorb.oga",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/ff/Sheffield_Indymedia_-_2011-07-09_Transition_Network_Conference_2011_-ttcon2011_-_6_Leadership_in_the_Transition_Movement.vorb.oga/Sheffield_Indymedia_-_2011-07-09_Transition_Network_Conference_2011_-ttcon2011_-_6_Leadership_in_the_Transition_Movement.vorb.oga.mp3",
+      "downloadable": true,
+      "author": "Sheffield Indymedia",
       "license": {
-        "id": "LicenseRef-Ghosthack-licence",
-        "name": "Ghosthack licence",
-        "url": "https://www.ghosthack.de/Information/General-Terms-Conditions/",
+        "id": "CC-PDM-1.0",
+        "name": "Public domain",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
         "verdict": "yes",
         "attributionRequired": false
       },
-      "free": false,
+      "free": true,
       "formats": [
-        "wav"
-      ]
+        "ogg",
+        "mp3"
+      ],
+      "durationSec": 5100.513
+    },
+    {
+      "id": "wikimediacommons:Sheffield_Indymedia_-_2010-06-12_Transition_Network_Conference_2010_-_1_Opening_Session.vorb.oga",
+      "provider": "wikimediacommons",
+      "title": "Sheffield Indymedia - 2010-06-12 Transition Network Conference 2010 - 1 Opening Session.vorb",
+      "category": "fx.transition",
+      "url": "https://commons.wikimedia.org/wiki/File:Sheffield_Indymedia_-_2010-06-12_Transition_Network_Conference_2010_-_1_Opening_Session.vorb.oga",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d5/Sheffield_Indymedia_-_2010-06-12_Transition_Network_Conference_2010_-_1_Opening_Session.vorb.oga/Sheffield_Indymedia_-_2010-06-12_Transition_Network_Conference_2010_-_1_Opening_Session.vorb.oga.mp3",
+      "downloadable": true,
+      "author": "Sheffield Indymedia",
+      "license": {
+        "id": "CC-PDM-1.0",
+        "name": "Public domain",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "ogg",
+        "mp3"
+      ],
+      "durationSec": 1760.653
+    },
+    {
+      "id": "wikimediacommons:Sheffield_Indymedia_-_2011-07-09_Transition_Network_Conference_2011_-ttcon2011_-_7_Wild.vorb.oga",
+      "provider": "wikimediacommons",
+      "title": "Sheffield Indymedia - 2011-07-09 Transition Network Conference 2011 -ttcon2011 - 7 Wild.vorb",
+      "category": "fx.transition",
+      "url": "https://commons.wikimedia.org/wiki/File:Sheffield_Indymedia_-_2011-07-09_Transition_Network_Conference_2011_-ttcon2011_-_7_Wild.vorb.oga",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/12/Sheffield_Indymedia_-_2011-07-09_Transition_Network_Conference_2011_-ttcon2011_-_7_Wild.vorb.oga/Sheffield_Indymedia_-_2011-07-09_Transition_Network_Conference_2011_-ttcon2011_-_7_Wild.vorb.oga.mp3",
+      "downloadable": true,
+      "author": "Sheffield Indymedia",
+      "license": {
+        "id": "CC-PDM-1.0",
+        "name": "Public domain",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "ogg",
+        "mp3"
+      ],
+      "durationSec": 3157.368
+    },
+    {
+      "id": "wikimediacommons:Sheffield_Indymedia_-_2010-06-13_What_is_the_future_context_for_Transition_-_Sophy_Banks.vorb.oga",
+      "provider": "wikimediacommons",
+      "title": "Sheffield Indymedia - 2010-06-13 What is the future context for Transition - Sophy Banks.vorb",
+      "category": "fx.transition",
+      "url": "https://commons.wikimedia.org/wiki/File:Sheffield_Indymedia_-_2010-06-13_What_is_the_future_context_for_Transition_-_Sophy_Banks.vorb.oga",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b0/Sheffield_Indymedia_-_2010-06-13_What_is_the_future_context_for_Transition_-_Sophy_Banks.vorb.oga/Sheffield_Indymedia_-_2010-06-13_What_is_the_future_context_for_Transition_-_Sophy_Banks.vorb.oga.mp3",
+      "downloadable": true,
+      "author": "Sheffield Indymedia",
+      "license": {
+        "id": "CC-PDM-1.0",
+        "name": "Public domain",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "ogg",
+        "mp3"
+      ],
+      "durationSec": 1922.691
+    },
+    {
+      "id": "wikimediacommons:Sheffield_Indymedia_-_2010-06-13_Transition_as_a_Pattern_Language_-_Rob_Hopkins.vorb.oga",
+      "provider": "wikimediacommons",
+      "title": "Sheffield Indymedia - 2010-06-13 Transition as a Pattern Language - Rob Hopkins.vorb",
+      "category": "fx.transition",
+      "url": "https://commons.wikimedia.org/wiki/File:Sheffield_Indymedia_-_2010-06-13_Transition_as_a_Pattern_Language_-_Rob_Hopkins.vorb.oga",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/cc/Sheffield_Indymedia_-_2010-06-13_Transition_as_a_Pattern_Language_-_Rob_Hopkins.vorb.oga/Sheffield_Indymedia_-_2010-06-13_Transition_as_a_Pattern_Language_-_Rob_Hopkins.vorb.oga.mp3",
+      "downloadable": true,
+      "author": "Sheffield Indymedia",
+      "license": {
+        "id": "CC-PDM-1.0",
+        "name": "Public domain",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "ogg",
+        "mp3"
+      ],
+      "durationSec": 2983.549
     }
   ]
 }

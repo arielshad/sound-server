@@ -6,7 +6,7 @@
       "synth.pluck"
     ]
   },
-  "updatedAt": "2026-12-18T10:53:35.983Z",
+  "updatedAt": "2026-12-19T10:22:04.996Z",
   "samples": [
     {
       "id": "strudel:dirt-samples/pluck/0",
@@ -439,29 +439,6 @@
         "verdict": "check-terms"
       },
       "free": true,
-      "formats": [
-        "wav"
-      ]
-    },
-    {
-      "id": "ghosthack:producer-essentials-pluck-loops",
-      "provider": "ghosthack",
-      "title": "Producer Essentials - Pluck Loops",
-      "category": "synth.pluck",
-      "url": "https://www.ghosthack.de/producer-essentials-pluck-loops",
-      "previewUrl": "https://www.ghosthack.de/media/88/85/e1/1716292864/producer-essentials-pluck-loops_demo0.mp3",
-      "downloadable": false,
-      "form": "pack",
-      "thumbnailUrl": "https://www.ghosthack.de/media/ff/2b/a0/1715868352/producer-essentials-pluck-loops.jpg",
-      "author": "Ghosthack",
-      "license": {
-        "id": "LicenseRef-Ghosthack-licence",
-        "name": "Ghosthack licence",
-        "url": "https://www.ghosthack.de/Information/General-Terms-Conditions/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": false,
       "formats": [
         "wav"
       ]

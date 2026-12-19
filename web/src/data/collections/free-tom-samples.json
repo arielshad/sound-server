@@ -6,7 +6,7 @@
       "drums.tom"
     ]
   },
-  "updatedAt": "2026-12-18T10:53:50.751Z",
+  "updatedAt": "2026-12-19T10:22:09.667Z",
   "samples": [
     {
       "id": "opengameart:wgs-music-40-vs-tom-2-loops",
@@ -508,29 +508,6 @@
       "durationSec": 5.599
     },
     {
-      "id": "ghosthack:producer-essentials-toms",
-      "provider": "ghosthack",
-      "title": "Producer Essentials - Toms",
-      "category": "drums.tom",
-      "url": "https://www.ghosthack.de/producer-essentials-toms",
-      "previewUrl": "https://www.ghosthack.de/media/12/84/c8/1704465209/producer-essentials-toms-fills.mp3",
-      "downloadable": false,
-      "form": "pack",
-      "thumbnailUrl": "https://www.ghosthack.de/media/63/bf/5d/1702307133/producer-essentials-toms.jpg",
-      "author": "Ghosthack",
-      "license": {
-        "id": "LicenseRef-Ghosthack-licence",
-        "name": "Ghosthack licence",
-        "url": "https://www.ghosthack.de/Information/General-Terms-Conditions/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": false,
-      "formats": [
-        "wav"
-      ]
-    },
-    {
       "id": "openverse:acdfcb33-6d1c-4850-934f-c4bcf9fec159",
       "provider": "openverse",
       "title": "Tom High.wav",
@@ -810,6 +787,29 @@
         "mp3"
       ],
       "durationSec": 108.727
+    },
+    {
+      "id": "wikimediacommons:Tom_Tugendhat_on_the_War_in_Afghanistan.ogg",
+      "provider": "wikimediacommons",
+      "title": "Tom Tugendhat on the War in Afghanistan",
+      "category": "drums.tom",
+      "url": "https://commons.wikimedia.org/wiki/File:Tom_Tugendhat_on_the_War_in_Afghanistan.ogg",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a4/Tom_Tugendhat_on_the_War_in_Afghanistan.ogg/Tom_Tugendhat_on_the_War_in_Afghanistan.ogg.mp3",
+      "downloadable": true,
+      "author": "Northampton High School technology department",
+      "license": {
+        "id": "CC-BY-3.0",
+        "name": "CC BY 3.0",
+        "url": "https://creativecommons.org/licenses/by/3.0/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "ogg",
+        "mp3"
+      ],
+      "durationSec": 70.891
     }
   ]
 }

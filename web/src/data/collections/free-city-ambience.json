@@ -6,7 +6,7 @@
       "ambience"
     ]
   },
-  "updatedAt": "2026-12-18T10:49:17.853Z",
+  "updatedAt": "2026-12-19T10:20:18.488Z",
   "samples": [
     {
       "id": "soundbible:1266-City-Ambiance",
@@ -773,27 +773,26 @@
       "durationSec": 269.6
     },
     {
-      "id": "wikimediacommons:Video_of_the_attack_in_crocus_city_hall_in_Moscow.ogg",
-      "provider": "wikimediacommons",
-      "title": "Video of the attack in crocus city hall in Moscow",
+      "id": "orangefreesounds:61344",
+      "provider": "orangefreesounds",
+      "title": "Pedestrian Zone City Street Ambience Sound Effect",
       "category": "ambience",
-      "url": "https://commons.wikimedia.org/wiki/File:Video_of_the_attack_in_crocus_city_hall_in_Moscow.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c7/Video_of_the_attack_in_crocus_city_hall_in_Moscow.ogg/Video_of_the_attack_in_crocus_city_hall_in_Moscow.ogg.mp3",
+      "url": "https://orangefreesounds.com/pedestrian-zone-city-street-ambience-sound-effect/",
+      "previewUrl": "https://orangefreesounds.com/wp-content/uploads/2026/12/Pedestrian-zone-city-street-ambience-sound-effect.mp3",
       "downloadable": true,
-      "author": "ModernMediia",
+      "author": "Alexander",
       "license": {
-        "id": "CC0-1.0",
-        "name": "CC0 1.0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
+        "id": "CC-BY-NC-4.0",
+        "name": "CC BY-NC 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "verdict": "no",
+        "attributionRequired": true
       },
       "free": true,
       "formats": [
-        "ogg",
         "mp3"
       ],
-      "durationSec": 17.488
+      "durationSec": 44
     }
   ]
 }

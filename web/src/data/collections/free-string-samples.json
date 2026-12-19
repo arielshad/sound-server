@@ -6,7 +6,7 @@
       "strings"
     ]
   },
-  "updatedAt": "2026-12-16T15:41:09.785Z",
+  "updatedAt": "2026-12-19T10:21:55.798Z",
   "samples": [
     {
       "id": "strudel:vcsl/harp/0",
@@ -501,144 +501,6 @@
       "durationSec": 13.241
     },
     {
-      "id": "ghosthack:keys-and-strings-volume-3",
-      "provider": "ghosthack",
-      "title": "Keys and Strings Volume 3",
-      "category": "strings",
-      "url": "https://www.ghosthack.de/keys-and-strings-volume-3",
-      "previewUrl": "https://www.ghosthack.de/media/9b/64/8d/1707224167/keys-and-strings-3_demo0-90.mp3",
-      "downloadable": false,
-      "form": "pack",
-      "thumbnailUrl": "https://www.ghosthack.de/media/10/27/32/1707219087/keys-and-strings-vol-3.jpg",
-      "author": "Ghosthack",
-      "license": {
-        "id": "LicenseRef-Ghosthack-licence",
-        "name": "Ghosthack licence",
-        "url": "https://www.ghosthack.de/Information/General-Terms-Conditions/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": false,
-      "formats": [
-        "wav"
-      ]
-    },
-    {
-      "id": "ghosthack:grand-sonata",
-      "provider": "ghosthack",
-      "title": "Grand Sonata No.1 - Keys & Strings",
-      "category": "strings",
-      "url": "https://www.ghosthack.de/grand-sonata",
-      "previewUrl": "https://www.ghosthack.de/media/b5/cf/60/1666953163/grand-sonata-keys-strings_demo0.mp3",
-      "downloadable": false,
-      "form": "pack",
-      "thumbnailUrl": "https://www.ghosthack.de/media/07/4c/71/1687278306/grand_sonata_Product_trans.jpg",
-      "author": "Ghosthack",
-      "license": {
-        "id": "LicenseRef-Ghosthack-licence",
-        "name": "Ghosthack licence",
-        "url": "https://www.ghosthack.de/Information/General-Terms-Conditions/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": false,
-      "formats": [
-        "wav"
-      ]
-    },
-    {
-      "id": "ghosthack:keys-and-strings",
-      "provider": "ghosthack",
-      "title": "Keys & Strings",
-      "category": "strings",
-      "url": "https://www.ghosthack.de/keys-and-strings",
-      "previewUrl": "https://www.ghosthack.de/media/bc/73/0e/1666953266/keys-and-strings_demo0.mp3",
-      "downloadable": false,
-      "form": "pack",
-      "thumbnailUrl": "https://www.ghosthack.de/media/73/ab/ee/1687278232/Keys_and_Strings_Product_trans.jpg",
-      "author": "Ghosthack",
-      "license": {
-        "id": "LicenseRef-Ghosthack-licence",
-        "name": "Ghosthack licence",
-        "url": "https://www.ghosthack.de/Information/General-Terms-Conditions/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": false,
-      "formats": [
-        "wav"
-      ]
-    },
-    {
-      "id": "ghosthack:keys-and-strings-2",
-      "provider": "ghosthack",
-      "title": "Keys & Strings Volume 2",
-      "category": "strings",
-      "url": "https://www.ghosthack.de/keys-and-strings-2",
-      "previewUrl": "https://www.ghosthack.de/media/2f/b3/13/1666953158/keys-and-strings-2_demo0.mp3",
-      "downloadable": false,
-      "form": "pack",
-      "thumbnailUrl": "https://www.ghosthack.de/media/0b/2d/5e/1687278311/Keys_and_Strings_vol_2_Product_trans.jpg",
-      "author": "Ghosthack",
-      "license": {
-        "id": "LicenseRef-Ghosthack-licence",
-        "name": "Ghosthack licence",
-        "url": "https://www.ghosthack.de/Information/General-Terms-Conditions/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": false,
-      "formats": [
-        "wav"
-      ]
-    },
-    {
-      "id": "ghosthack:cello-atmospheres",
-      "provider": "ghosthack",
-      "title": "Cello Atmospheres",
-      "category": "strings",
-      "url": "https://www.ghosthack.de/cello-atmospheres",
-      "previewUrl": "https://www.ghosthack.de/media/87/36/97/1717496827/cello-atmospheres_demo0.mp3",
-      "downloadable": false,
-      "form": "pack",
-      "thumbnailUrl": "https://www.ghosthack.de/media/8e/ac/af/1716817038/cello-atmospheres.jpg",
-      "author": "Ghosthack",
-      "license": {
-        "id": "LicenseRef-Ghosthack-licence",
-        "name": "Ghosthack licence",
-        "url": "https://www.ghosthack.de/Information/General-Terms-Conditions/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": false,
-      "formats": [
-        "wav"
-      ]
-    },
-    {
-      "id": "ghosthack:inspiring-orchestral-construction-kits",
-      "provider": "ghosthack",
-      "title": "Inspiring Orchestral Construction Kits",
-      "category": "strings",
-      "url": "https://www.ghosthack.de/inspiring-orchestral-construction-kits",
-      "previewUrl": "https://www.ghosthack.de/media/9b/d3/ce/1772707812/sonuscore-inspiring-orchestral-construction-kits.mp3",
-      "downloadable": false,
-      "form": "pack",
-      "thumbnailUrl": "https://www.ghosthack.de/media/a9/6e/bf/1772199846/sonuscore-inspiring-orchestral-construction-kits.jpg",
-      "author": "Ghosthack",
-      "license": {
-        "id": "LicenseRef-Ghosthack-licence",
-        "name": "Ghosthack licence",
-        "url": "https://www.ghosthack.de/Information/General-Terms-Conditions/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": false,
-      "formats": [
-        "wav"
-      ]
-    },
-    {
       "id": "openverse:a9432f2b-d590-496f-bcaa-0ff1001b02b5",
       "provider": "openverse",
       "title": "long string su 51.wav",
@@ -662,29 +524,6 @@
       "durationSec": 62.972
     },
     {
-      "id": "ghosthack:orchestral-essentials",
-      "provider": "ghosthack",
-      "title": "Orchestral Essentials",
-      "category": "strings",
-      "url": "https://www.ghosthack.de/orchestral-essentials",
-      "previewUrl": "https://www.ghosthack.de/media/7e/c0/0c/1666953483/orchestral-essentials_demo1.mp3",
-      "downloadable": false,
-      "form": "pack",
-      "thumbnailUrl": "https://www.ghosthack.de/media/85/d3/6e/1687278092/Orchestral_Essentials_Product_trans.jpg",
-      "author": "Ghosthack",
-      "license": {
-        "id": "LicenseRef-Ghosthack-licence",
-        "name": "Ghosthack licence",
-        "url": "https://www.ghosthack.de/Information/General-Terms-Conditions/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": false,
-      "formats": [
-        "wav"
-      ]
-    },
-    {
       "id": "openverse:248c9e35-96df-46e5-9707-ddfc80d1a8a2",
       "provider": "openverse",
       "title": "Emotional String",
@@ -706,29 +545,6 @@
         "wav"
       ],
       "durationSec": 29.548
-    },
-    {
-      "id": "ghosthack:inspiring-orchestral-loops",
-      "provider": "ghosthack",
-      "title": "Inspiring Orchestral Loops",
-      "category": "strings",
-      "url": "https://www.ghosthack.de/inspiring-orchestral-loops",
-      "previewUrl": "https://www.ghosthack.de/media/53/3a/ca/1772452391/inspiring-orchestral-loops-demotrack.mp3",
-      "downloadable": false,
-      "form": "pack",
-      "thumbnailUrl": "https://www.ghosthack.de/media/a6/09/28/1772199846/sonuscore-orchestral-loops.jpg",
-      "author": "Ghosthack",
-      "license": {
-        "id": "LicenseRef-Ghosthack-licence",
-        "name": "Ghosthack licence",
-        "url": "https://www.ghosthack.de/Information/General-Terms-Conditions/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": false,
-      "formats": [
-        "wav"
-      ]
     },
     {
       "id": "openverse:fd8c95dc-2bb7-48bd-a308-b7d112a0e1f1",
