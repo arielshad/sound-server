@@ -6,7 +6,7 @@
       "drums.tom"
     ]
   },
-  "updatedAt": "2026-12-19T10:22:09.667Z",
+  "updatedAt": "2026-12-20T10:27:40.101Z",
   "samples": [
     {
       "id": "opengameart:wgs-music-40-vs-tom-2-loops",
@@ -674,142 +674,27 @@
       "durationSec": 1.4
     },
     {
-      "id": "wikimediacommons:Tom_Kenny_The_SpongeBob_Musical_interview.ogg",
-      "provider": "wikimediacommons",
-      "title": "Tom Kenny The SpongeBob Musical interview",
+      "id": "ghosthack:producer-essentials-toms",
+      "provider": "ghosthack",
+      "title": "Producer Essentials - Toms",
       "category": "drums.tom",
-      "url": "https://commons.wikimedia.org/wiki/File:Tom_Kenny_The_SpongeBob_Musical_interview.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/3f/Tom_Kenny_The_SpongeBob_Musical_interview.ogg/Tom_Kenny_The_SpongeBob_Musical_interview.ogg.mp3",
-      "downloadable": true,
-      "author": "Crazy Amanda Reacts!",
+      "url": "https://www.ghosthack.de/producer-essentials-toms",
+      "previewUrl": "https://www.ghosthack.de/media/12/84/c8/1704465209/producer-essentials-toms-fills.mp3",
+      "downloadable": false,
+      "form": "pack",
+      "thumbnailUrl": "https://www.ghosthack.de/media/63/bf/5d/1702307133/producer-essentials-toms.jpg",
+      "author": "Ghosthack",
       "license": {
-        "id": "CC-BY-3.0",
-        "name": "CC BY 3.0",
-        "url": "https://creativecommons.org/licenses/by/3.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 83.066
-    },
-    {
-      "id": "wikimediacommons:Tom_Scott_-_TEDx_Liverpool.ogg",
-      "provider": "wikimediacommons",
-      "title": "Tom Scott - TEDx Liverpool",
-      "category": "drums.tom",
-      "url": "https://commons.wikimedia.org/wiki/File:Tom_Scott_-_TEDx_Liverpool.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/fe/Tom_Scott_-_TEDx_Liverpool.ogg/Tom_Scott_-_TEDx_Liverpool.ogg.mp3",
-      "downloadable": true,
-      "author": "TEDxLiverpool",
-      "license": {
-        "id": "CC-BY-3.0",
-        "name": "CC BY 3.0",
-        "url": "https://creativecommons.org/licenses/by/3.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 12.647
-    },
-    {
-      "id": "wikimediacommons:Tom_Suozzi_speaks_on_recognizing_victims_of_the_Iran_Hostage_Crisis.ogg",
-      "provider": "wikimediacommons",
-      "title": "Tom Suozzi speaks on recognizing victims of the Iran Hostage Crisis",
-      "category": "drums.tom",
-      "url": "https://commons.wikimedia.org/wiki/File:Tom_Suozzi_speaks_on_recognizing_victims_of_the_Iran_Hostage_Crisis.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/63/Tom_Suozzi_speaks_on_recognizing_victims_of_the_Iran_Hostage_Crisis.ogg/Tom_Suozzi_speaks_on_recognizing_victims_of_the_Iran_Hostage_Crisis.ogg.mp3",
-      "downloadable": true,
-      "author": "U.S. House of Representatives",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "id": "LicenseRef-Ghosthack-licence",
+        "name": "Ghosthack licence",
+        "url": "https://www.ghosthack.de/Information/General-Terms-Conditions/",
         "verdict": "yes",
         "attributionRequired": false
       },
-      "free": true,
+      "free": false,
       "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 104.406
-    },
-    {
-      "id": "wikimediacommons:Tom,_Tom,_the_Piper's_Son.ogg",
-      "provider": "wikimediacommons",
-      "title": "Tom, Tom, the Piper's Son",
-      "category": "drums.tom",
-      "url": "https://commons.wikimedia.org/wiki/File:Tom,_Tom,_the_Piper%27s_Son.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/64/Tom%2C_Tom%2C_the_Piper%27s_Son.ogg/Tom%2C_Tom%2C_the_Piper%27s_Son.ogg.mp3",
-      "downloadable": true,
-      "author": "CambridgeBayWeather",
-      "license": {
-        "id": "CC-BY-SA-3.0",
-        "name": "CC BY-SA 3.0",
-        "url": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "verdict": "restricted",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 7.967
-    },
-    {
-      "id": "wikimediacommons:Tom_Cotton_floor_remarks_on_the_opening_of_William_Howard_Ballpark.ogg",
-      "provider": "wikimediacommons",
-      "title": "Tom Cotton floor remarks on the opening of William Howard Ballpark",
-      "category": "drums.tom",
-      "url": "https://commons.wikimedia.org/wiki/File:Tom_Cotton_floor_remarks_on_the_opening_of_William_Howard_Ballpark.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/5a/Tom_Cotton_floor_remarks_on_the_opening_of_William_Howard_Ballpark.ogg/Tom_Cotton_floor_remarks_on_the_opening_of_William_Howard_Ballpark.ogg.mp3",
-      "downloadable": true,
-      "author": "Tom Cotton",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 108.727
-    },
-    {
-      "id": "wikimediacommons:Tom_Tugendhat_on_the_War_in_Afghanistan.ogg",
-      "provider": "wikimediacommons",
-      "title": "Tom Tugendhat on the War in Afghanistan",
-      "category": "drums.tom",
-      "url": "https://commons.wikimedia.org/wiki/File:Tom_Tugendhat_on_the_War_in_Afghanistan.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a4/Tom_Tugendhat_on_the_War_in_Afghanistan.ogg/Tom_Tugendhat_on_the_War_in_Afghanistan.ogg.mp3",
-      "downloadable": true,
-      "author": "Northampton High School technology department",
-      "license": {
-        "id": "CC-BY-3.0",
-        "name": "CC BY 3.0",
-        "url": "https://creativecommons.org/licenses/by/3.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 70.891
+        "wav"
+      ]
     }
   ]
 }

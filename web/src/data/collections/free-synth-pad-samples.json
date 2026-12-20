@@ -6,7 +6,7 @@
       "synth.pad"
     ]
   },
-  "updatedAt": "2026-12-19T10:22:03.189Z",
+  "updatedAt": "2026-12-20T10:27:23.515Z",
   "samples": [
     {
       "id": "orangefreesounds:56930",
@@ -755,22 +755,27 @@
       "durationSec": 3.779
     },
     {
-      "id": "opengameart:spherator-fm-vst-vst3-audio-unit-4-operator-frequency-modulation-synthesizer-leads-pads",
-      "provider": "opengameart",
-      "title": "Spherator FM VST VST3 Audio Unit. 4-Operator Frequency Modulation Synthesizer: Leads, Pads, Basses, Keys, Atmos Textures",
+      "id": "ghosthack:cinematic-essentials-pads",
+      "provider": "ghosthack",
+      "title": "Cinematic Essentials - Pads",
       "category": "synth.pad",
-      "url": "https://opengameart.org/content/spherator-fm-vst-vst3-audio-unit-4-operator-frequency-modulation-synthesizer-leads-pads",
-      "previewUrl": "https://opengameart.org/sites/default/files/spheratorfm-37-pad-gravitational-waves.mp3",
-      "downloadable": true,
-      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/audio_preview/spheratorfm-37-pad-gravitational-waves.mp3.png",
+      "url": "https://www.ghosthack.de/cinematic-essentials-pads",
+      "previewUrl": "https://www.ghosthack.de/media/64/a9/70/1709832970/cinematic-essentials-pads_demo.mp3",
+      "downloadable": false,
+      "form": "pack",
+      "thumbnailUrl": "https://www.ghosthack.de/media/54/a2/29/1709825061/cinematic-essentials-pads.jpg",
+      "author": "Ghosthack",
       "license": {
-        "id": "LicenseRef-OpenGameArt-per-item-licence",
-        "name": "OpenGameArt per-item licence",
-        "url": "https://opengameart.org/content/faq",
-        "verdict": "check-terms"
+        "id": "LicenseRef-Ghosthack-licence",
+        "name": "Ghosthack licence",
+        "url": "https://www.ghosthack.de/Information/General-Terms-Conditions/",
+        "verdict": "yes",
+        "attributionRequired": false
       },
-      "free": true,
-      "key": "F major"
+      "free": false,
+      "formats": [
+        "wav"
+      ]
     }
   ]
 }
