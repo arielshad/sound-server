@@ -6,7 +6,7 @@
       "foley"
     ]
   },
-  "updatedAt": "2026-12-17T11:16:45.140Z",
+  "updatedAt": "2026-12-21T12:24:00.849Z",
   "samples": [
     {
       "id": "openverse:43427866-ed2f-4318-bdcd-ada3662177d5",
@@ -286,28 +286,6 @@
         "wav",
         "mp3"
       ]
-    },
-    {
-      "id": "orangefreesounds:57402",
-      "provider": "orangefreesounds",
-      "title": "Subway Train Door Closing Warning Beep Sound Effect",
-      "category": "foley",
-      "url": "https://orangefreesounds.com/subway-train-door-closing-warning-beep-sound-effect/",
-      "previewUrl": "https://orangefreesounds.com/wp-content/uploads/2026/07/Subway-train-door-closing-warning-beep-sound-effect.mp3",
-      "downloadable": true,
-      "author": "Alexander",
-      "license": {
-        "id": "CC-BY-NC-4.0",
-        "name": "CC BY-NC 4.0",
-        "url": "https://creativecommons.org/licenses/by-nc/4.0/",
-        "verdict": "no",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "mp3"
-      ],
-      "durationSec": 4
     },
     {
       "id": "opengameart:items-door-fire-weapon-hits",
@@ -763,6 +741,30 @@
         "verdict": "check-terms"
       },
       "free": true
+    },
+    {
+      "id": "openverse:132a382d-5a82-4d69-8fb8-11b174fb35a4",
+      "provider": "openverse",
+      "title": "Door - Creak.wav",
+      "category": "foley",
+      "url": "https://freesound.org/people/JarredGibb/sounds/219499",
+      "previewUrl": "https://cdn.freesound.org/previews/219/219499_4056007-hq.mp3",
+      "downloadable": true,
+      "form": "one-shot",
+      "author": "JarredGibb",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "mp3",
+        "wav"
+      ],
+      "durationSec": 0.959
     }
   ]
 }
