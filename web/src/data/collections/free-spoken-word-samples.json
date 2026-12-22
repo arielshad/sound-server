@@ -6,7 +6,7 @@
       "vocals.spoken"
     ]
   },
-  "updatedAt": "2026-12-21T12:28:37.081Z",
+  "updatedAt": "2026-12-22T12:13:18.793Z",
   "samples": [
     {
       "id": "strudel:dirt-samples/speech/0",
@@ -541,6 +541,53 @@
         "flac"
       ],
       "durationSec": 14.642
+    },
+    {
+      "id": "wikimediacommons:South–North_Meeting_(1948)_–_Speech_of_Kim_Ku.opus",
+      "provider": "wikimediacommons",
+      "title": "South–North Meeting (1948) – Speech of Kim Ku",
+      "category": "vocals.spoken",
+      "url": "https://commons.wikimedia.org/wiki/File:South%E2%80%93North_Meeting_(1948)_%E2%80%93_Speech_of_Kim_Ku.opus",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/fd/South%E2%80%93North_Meeting_%281948%29_%E2%80%93_Speech_of_Kim_Ku.opus/South%E2%80%93North_Meeting_%281948%29_%E2%80%93_Speech_of_Kim_Ku.opus.mp3",
+      "downloadable": true,
+      "author": "국립영화촬영소(북한)",
+      "license": {
+        "id": "CC-PDM-1.0",
+        "name": "Public domain",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "opus",
+        "mp3",
+        "ogg"
+      ],
+      "durationSec": 61.721
+    },
+    {
+      "id": "wikimediacommons:Emperor_Haile_Selassie_I's_1968_Speech_to_the_United_Nations.ogg",
+      "provider": "wikimediacommons",
+      "title": "Emperor Haile Selassie I's 1968 Speech to the United Nations",
+      "category": "vocals.spoken",
+      "url": "https://commons.wikimedia.org/wiki/File:Emperor_Haile_Selassie_I%27s_1968_Speech_to_the_United_Nations.ogg",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/af/Emperor_Haile_Selassie_I%27s_1968_Speech_to_the_United_Nations.ogg/Emperor_Haile_Selassie_I%27s_1968_Speech_to_the_United_Nations.ogg.mp3",
+      "downloadable": true,
+      "author": "Ethiopian Empire Government/UN",
+      "license": {
+        "id": "CC-PDM-1.0",
+        "name": "Public domain",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "ogg",
+        "mp3"
+      ],
+      "durationSec": 678.742
     }
   ]
 }
