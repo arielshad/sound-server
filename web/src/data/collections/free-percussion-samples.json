@@ -6,7 +6,7 @@
       "drums.perc"
     ]
   },
-  "updatedAt": "2026-12-20T10:26:42.581Z",
+  "updatedAt": "2026-12-23T11:52:12.239Z",
   "samples": [
     {
       "id": "strudel:tidal-drum-machines/AJKPercusyn_cb/0",
@@ -348,6 +348,190 @@
       ],
       "bpm": 120,
       "durationSec": 8
+    },
+    {
+      "id": "wikimediacommons:LatinTriangle.ogg",
+      "provider": "wikimediacommons",
+      "title": "LatinTriangle",
+      "category": "drums.perc",
+      "url": "https://commons.wikimedia.org/wiki/File:LatinTriangle.ogg",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/2e/LatinTriangle.ogg/LatinTriangle.ogg.mp3",
+      "downloadable": true,
+      "author": "http://en.wikipedia.org/wiki/User:Freddythehat",
+      "license": {
+        "id": "CC-PDM-1.0",
+        "name": "Public domain",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "ogg",
+        "mp3"
+      ],
+      "durationSec": 16.128
+    },
+    {
+      "id": "wikimediacommons:Tambourine.ogg",
+      "provider": "wikimediacommons",
+      "title": "Tambourine",
+      "category": "drums.perc",
+      "url": "https://commons.wikimedia.org/wiki/File:Tambourine.ogg",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/74/Tambourine.ogg/Tambourine.ogg.mp3",
+      "downloadable": true,
+      "author": "Freddythehat at English Wikipedia",
+      "license": {
+        "id": "CC-PDM-1.0",
+        "name": "Public domain",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "ogg",
+        "mp3"
+      ],
+      "durationSec": 16.068
+    },
+    {
+      "id": "wikimediacommons:Guiro.ogg",
+      "provider": "wikimediacommons",
+      "title": "Guiro",
+      "category": "drums.perc",
+      "url": "https://commons.wikimedia.org/wiki/File:Guiro.ogg",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/01/Guiro.ogg/Guiro.ogg.mp3",
+      "downloadable": true,
+      "author": "Freddythehat at English Wikipedia",
+      "license": {
+        "id": "CC-PDM-1.0",
+        "name": "Public domain",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "ogg",
+        "mp3"
+      ],
+      "durationSec": 8.034
+    },
+    {
+      "id": "wikimediacommons:Clave_pattern.ogg",
+      "provider": "wikimediacommons",
+      "title": "Clave pattern",
+      "category": "drums.perc",
+      "url": "https://commons.wikimedia.org/wiki/File:Clave_pattern.ogg",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/76/Clave_pattern.ogg/Clave_pattern.ogg.mp3",
+      "downloadable": true,
+      "author": "Freddythehat at English Wikipedia",
+      "license": {
+        "id": "CC-PDM-1.0",
+        "name": "Public domain",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "ogg",
+        "mp3"
+      ],
+      "durationSec": 10.124
+    },
+    {
+      "id": "wikimediacommons:02_Taiko2_(short).oga",
+      "provider": "wikimediacommons",
+      "title": "02 Taiko2 (short)",
+      "category": "drums.perc",
+      "url": "https://commons.wikimedia.org/wiki/File:02_Taiko2_(short).oga",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/97/02_Taiko2_%28short%29.oga/02_Taiko2_%28short%29.oga.mp3",
+      "downloadable": true,
+      "author": "English: Scott Harding's Taiko performed live by the Singapore Wind Symphony's Percussion Ensemble. Original uploader wa",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "ogg",
+        "mp3"
+      ],
+      "durationSec": 25.2
+    },
+    {
+      "id": "wikimediacommons:Agogo.ogg",
+      "provider": "wikimediacommons",
+      "title": "Agogo",
+      "category": "drums.perc",
+      "url": "https://commons.wikimedia.org/wiki/File:Agogo.ogg",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e7/Agogo.ogg/Agogo.ogg.mp3",
+      "downloadable": true,
+      "author": "Freddythehat at English Wikipedia",
+      "license": {
+        "id": "CC-PDM-1.0",
+        "name": "Public domain",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "ogg",
+        "mp3"
+      ],
+      "durationSec": 8.136
+    },
+    {
+      "id": "wikimediacommons:Africanagogosound.ogg",
+      "provider": "wikimediacommons",
+      "title": "Africanagogosound",
+      "category": "drums.perc",
+      "url": "https://commons.wikimedia.org/wiki/File:Africanagogosound.ogg",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/3d/Africanagogosound.ogg/Africanagogosound.ogg.mp3",
+      "downloadable": true,
+      "author": "Freddythehat ( talk ) ( Uploads )",
+      "license": {
+        "id": "CC-PDM-1.0",
+        "name": "Public domain",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "ogg",
+        "mp3"
+      ],
+      "durationSec": 12.133
+    },
+    {
+      "id": "wikimediacommons:Cowbell.ogg",
+      "provider": "wikimediacommons",
+      "title": "Cowbell",
+      "category": "drums.perc",
+      "url": "https://commons.wikimedia.org/wiki/File:Cowbell.ogg",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/ab/Cowbell.ogg/Cowbell.ogg.mp3",
+      "downloadable": true,
+      "author": "Freddythehat at English Wikipedia",
+      "license": {
+        "id": "CC-PDM-1.0",
+        "name": "Public domain",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "ogg",
+        "mp3"
+      ],
+      "durationSec": 10.124
     }
   ]
 }
