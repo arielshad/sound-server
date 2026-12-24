@@ -6,7 +6,7 @@
       "vocals.choir"
     ]
   },
-  "updatedAt": "2026-12-23T11:51:09.216Z",
+  "updatedAt": "2026-12-24T11:57:50.917Z",
   "samples": [
     {
       "id": "openverse:f985da86-d8bb-4a4f-8ddc-248abd7a1dfd",
@@ -468,6 +468,322 @@
         "wav"
       ],
       "durationSec": 31.584
+    },
+    {
+      "id": "wikimediacommons:Difficult_Decision_Choir_01.ogg",
+      "provider": "wikimediacommons",
+      "title": "Difficult Decision Choir 01",
+      "category": "vocals.choir",
+      "url": "https://commons.wikimedia.org/wiki/File:Difficult_Decision_Choir_01.ogg",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/eb/Difficult_Decision_Choir_01.ogg/Difficult_Decision_Choir_01.ogg.mp3",
+      "downloadable": true,
+      "author": "Miguel Ángel Zaragozá de León",
+      "license": {
+        "id": "CC-BY-3.0",
+        "name": "CC BY 3.0",
+        "url": "https://creativecommons.org/licenses/by/3.0/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "ogg",
+        "mp3"
+      ],
+      "durationSec": 19.4
+    },
+    {
+      "id": "wikimediacommons:Choir_Test.wav",
+      "provider": "wikimediacommons",
+      "title": "Choir Test",
+      "category": "vocals.choir",
+      "url": "https://commons.wikimedia.org/wiki/File:Choir_Test.wav",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/20/Choir_Test.wav/Choir_Test.wav.mp3",
+      "downloadable": true,
+      "author": "Jitoli",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "verdict": "restricted",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3",
+        "ogg"
+      ],
+      "durationSec": 64.505
+    },
+    {
+      "id": "wikimediacommons:Radio_Choir_of_RA-_Miss_my_homeland.wav",
+      "provider": "wikimediacommons",
+      "title": "Radio Choir of RA- Miss my homeland",
+      "category": "vocals.choir",
+      "url": "https://commons.wikimedia.org/wiki/File:Radio_Choir_of_RA-_Miss_my_homeland.wav",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/86/Radio_Choir_of_RA-_Miss_my_homeland.wav/Radio_Choir_of_RA-_Miss_my_homeland.wav.mp3",
+      "downloadable": true,
+      "author": "Alschoir92",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "verdict": "restricted",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "wav",
+        "mp3",
+        "ogg"
+      ],
+      "durationSec": 176
+    },
+    {
+      "id": "wikimediacommons:Gwahoddiad_-_The_Phoenix_(Male_Choir).ogg",
+      "provider": "wikimediacommons",
+      "title": "Gwahoddiad - The Phoenix (Male Choir)",
+      "category": "vocals.choir",
+      "url": "https://commons.wikimedia.org/wiki/File:Gwahoddiad_-_The_Phoenix_(Male_Choir).ogg",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f8/Gwahoddiad_-_The_Phoenix_%28Male_Choir%29.ogg/Gwahoddiad_-_The_Phoenix_%28Male_Choir%29.ogg.mp3",
+      "downloadable": true,
+      "license": {
+        "id": "CC-BY-SA-3.0",
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "verdict": "restricted",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "ogg",
+        "mp3"
+      ],
+      "durationSec": 30
+    },
+    {
+      "id": "wikimediacommons:Cwm_Rhondda_-_The_Phoenix_(Male_Choir).ogg",
+      "provider": "wikimediacommons",
+      "title": "Cwm Rhondda - The Phoenix (Male Choir)",
+      "category": "vocals.choir",
+      "url": "https://commons.wikimedia.org/wiki/File:Cwm_Rhondda_-_The_Phoenix_(Male_Choir).ogg",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/bd/Cwm_Rhondda_-_The_Phoenix_%28Male_Choir%29.ogg/Cwm_Rhondda_-_The_Phoenix_%28Male_Choir%29.ogg.mp3",
+      "downloadable": true,
+      "license": {
+        "id": "CC-BY-SA-3.0",
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "verdict": "restricted",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "ogg",
+        "mp3"
+      ],
+      "durationSec": 30
+    },
+    {
+      "id": "wikimediacommons:Gwahoddiad_-_Pendyrus_Choir-cory_Band.ogg",
+      "provider": "wikimediacommons",
+      "title": "Gwahoddiad - Pendyrus Choir/cory Band",
+      "category": "vocals.choir",
+      "url": "https://commons.wikimedia.org/wiki/File:Gwahoddiad_-_Pendyrus_Choir-cory_Band.ogg",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/86/Gwahoddiad_-_Pendyrus_Choir-cory_Band.ogg/Gwahoddiad_-_Pendyrus_Choir-cory_Band.ogg.mp3",
+      "downloadable": true,
+      "license": {
+        "id": "CC-BY-SA-3.0",
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "verdict": "restricted",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "ogg",
+        "mp3"
+      ],
+      "durationSec": 30
+    },
+    {
+      "id": "wikimediacommons:Radio_Choir_of_RA-Shorora.ogg",
+      "provider": "wikimediacommons",
+      "title": "Radio Choir of RA-Shorora",
+      "category": "vocals.choir",
+      "url": "https://commons.wikimedia.org/wiki/File:Radio_Choir_of_RA-Shorora.ogg",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/56/Radio_Choir_of_RA-Shorora.ogg/Radio_Choir_of_RA-Shorora.ogg.mp3",
+      "downloadable": true,
+      "author": "Alschoir92",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "verdict": "restricted",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "ogg",
+        "mp3"
+      ],
+      "durationSec": 86.347
+    },
+    {
+      "id": "wikimediacommons:Calon_Lan_-_The_Phoenix_(Male_Choir).ogg",
+      "provider": "wikimediacommons",
+      "title": "Calon Lan - The Phoenix (Male Choir)",
+      "category": "vocals.choir",
+      "url": "https://commons.wikimedia.org/wiki/File:Calon_Lan_-_The_Phoenix_(Male_Choir).ogg",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e0/Calon_Lan_-_The_Phoenix_%28Male_Choir%29.ogg/Calon_Lan_-_The_Phoenix_%28Male_Choir%29.ogg.mp3",
+      "downloadable": true,
+      "license": {
+        "id": "CC-BY-SA-3.0",
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "verdict": "restricted",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "ogg",
+        "mp3"
+      ],
+      "durationSec": 30
+    },
+    {
+      "id": "wikimediacommons:Simple_Gifts_-_Pendyrus_Choir-cory_Band.ogg",
+      "provider": "wikimediacommons",
+      "title": "Simple Gifts - Pendyrus Choir/cory Band",
+      "category": "vocals.choir",
+      "url": "https://commons.wikimedia.org/wiki/File:Simple_Gifts_-_Pendyrus_Choir-cory_Band.ogg",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/16/Simple_Gifts_-_Pendyrus_Choir-cory_Band.ogg/Simple_Gifts_-_Pendyrus_Choir-cory_Band.ogg.mp3",
+      "downloadable": true,
+      "license": {
+        "id": "CC-BY-SA-3.0",
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "verdict": "restricted",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "ogg",
+        "mp3"
+      ],
+      "durationSec": 30
+    },
+    {
+      "id": "wikimediacommons:Carol_concert_practice_by_The_University_of_Greenwich_Choir_(2018).ogg",
+      "provider": "wikimediacommons",
+      "title": "Carol concert practice by The University of Greenwich Choir (2018)",
+      "category": "vocals.choir",
+      "url": "https://commons.wikimedia.org/wiki/File:Carol_concert_practice_by_The_University_of_Greenwich_Choir_(2018).ogg",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/2c/Carol_concert_practice_by_The_University_of_Greenwich_Choir_%282018%29.ogg/Carol_concert_practice_by_The_University_of_Greenwich_Choir_%282018%29.ogg.mp3",
+      "downloadable": true,
+      "author": "University of Greenwich",
+      "license": {
+        "id": "CC-PDM-1.0",
+        "name": "Public domain",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "ogg",
+        "mp3"
+      ],
+      "durationSec": 50.62
+    },
+    {
+      "id": "wikimediacommons:U_of_Iowa_University_Choir-_Debussy_-_Trois_Chansons-_Yver,_vous_n'este_qu'un_villain!.ogg",
+      "provider": "wikimediacommons",
+      "title": "U of Iowa University Choir- Debussy - Trois Chansons- Yver, vous n'este qu'un villain!",
+      "category": "vocals.choir",
+      "url": "https://commons.wikimedia.org/wiki/File:U_of_Iowa_University_Choir-_Debussy_-_Trois_Chansons-_Yver,_vous_n%27este_qu%27un_villain!.ogg",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a8/U_of_Iowa_University_Choir-_Debussy_-_Trois_Chansons-_Yver%2C_vous_n%27este_qu%27un_villain%21.ogg/U_of_Iowa_University_Choir-_Debussy_-_Trois_Chansons-_Yver%2C_vous_n%27este_qu%27un_villain%21.ogg.mp3",
+      "downloadable": true,
+      "author": "University of Iowa School of Music",
+      "license": {
+        "id": "CC-BY-3.0",
+        "name": "CC BY 3.0",
+        "url": "https://creativecommons.org/licenses/by/3.0/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "ogg",
+        "mp3"
+      ],
+      "durationSec": 138.995
+    },
+    {
+      "id": "wikimediacommons:Deep_Harmony_-_Pendyrus_Choir-cory_Band.ogg",
+      "provider": "wikimediacommons",
+      "title": "Deep Harmony - Pendyrus Choir/cory Band",
+      "category": "vocals.choir",
+      "url": "https://commons.wikimedia.org/wiki/File:Deep_Harmony_-_Pendyrus_Choir-cory_Band.ogg",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/8d/Deep_Harmony_-_Pendyrus_Choir-cory_Band.ogg/Deep_Harmony_-_Pendyrus_Choir-cory_Band.ogg.mp3",
+      "downloadable": true,
+      "license": {
+        "id": "CC-BY-SA-3.0",
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "verdict": "restricted",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "ogg",
+        "mp3"
+      ],
+      "durationSec": 30
+    },
+    {
+      "id": "wikimediacommons:Pypedau_-_Choir_Of_Glan_Clwyd_School.ogg",
+      "provider": "wikimediacommons",
+      "title": "Pypedau - Choir Of Glan Clwyd School",
+      "category": "vocals.choir",
+      "url": "https://commons.wikimedia.org/wiki/File:Pypedau_-_Choir_Of_Glan_Clwyd_School.ogg",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/47/Pypedau_-_Choir_Of_Glan_Clwyd_School.ogg/Pypedau_-_Choir_Of_Glan_Clwyd_School.ogg.mp3",
+      "downloadable": true,
+      "license": {
+        "id": "CC-BY-SA-3.0",
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "verdict": "restricted",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "ogg",
+        "mp3"
+      ],
+      "durationSec": 30
+    },
+    {
+      "id": "wikimediacommons:Hwiangerdd_Nadolig_-_Choir_Of_Glan_Clwyd_School.ogg",
+      "provider": "wikimediacommons",
+      "title": "Hwiangerdd Nadolig - Choir Of Glan Clwyd School",
+      "category": "vocals.choir",
+      "url": "https://commons.wikimedia.org/wiki/File:Hwiangerdd_Nadolig_-_Choir_Of_Glan_Clwyd_School.ogg",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b6/Hwiangerdd_Nadolig_-_Choir_Of_Glan_Clwyd_School.ogg/Hwiangerdd_Nadolig_-_Choir_Of_Glan_Clwyd_School.ogg.mp3",
+      "downloadable": true,
+      "license": {
+        "id": "CC-BY-SA-3.0",
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "verdict": "restricted",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "ogg",
+        "mp3"
+      ],
+      "durationSec": 30
     }
   ]
 }

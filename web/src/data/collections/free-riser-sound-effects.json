@@ -6,7 +6,7 @@
       "fx.riser"
     ]
   },
-  "updatedAt": "2026-12-23T11:52:29.418Z",
+  "updatedAt": "2026-12-24T11:59:10.387Z",
   "samples": [
     {
       "id": "orangefreesounds:58887",
@@ -711,77 +711,6 @@
       "formats": [
         "wav"
       ]
-    },
-    {
-      "id": "wikimediacommons:Phonk_Riser_(1)_Sample.wav",
-      "provider": "wikimediacommons",
-      "title": "Phonk Riser (1) Sample",
-      "category": "fx.riser",
-      "url": "https://commons.wikimedia.org/wiki/File:Phonk_Riser_(1)_Sample.wav",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d2/Phonk_Riser_%281%29_Sample.wav/Phonk_Riser_%281%29_Sample.wav.mp3",
-      "downloadable": true,
-      "form": "one-shot",
-      "author": "UnKnownrNone",
-      "license": {
-        "id": "CC0-1.0",
-        "name": "CC0 1.0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "wav",
-        "mp3",
-        "ogg"
-      ],
-      "durationSec": 10.8
-    },
-    {
-      "id": "wikimediacommons:Evan_Schaeffer_-_04_-_Riser.ogg",
-      "provider": "wikimediacommons",
-      "title": "Evan Schaeffer - 04 - Riser",
-      "category": "fx.riser",
-      "url": "https://commons.wikimedia.org/wiki/File:Evan_Schaeffer_-_04_-_Riser.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/31/Evan_Schaeffer_-_04_-_Riser.ogg/Evan_Schaeffer_-_04_-_Riser.ogg.mp3",
-      "downloadable": true,
-      "author": "Evan Schaeffer",
-      "license": {
-        "id": "CC-BY-4.0",
-        "name": "CC BY 4.0",
-        "url": "https://creativecommons.org/licenses/by/4.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 184.234
-    },
-    {
-      "id": "wikimediacommons:Kevin_MacLeod_-_Early_Riser.ogg",
-      "provider": "wikimediacommons",
-      "title": "Kevin MacLeod - Early Riser",
-      "category": "fx.riser",
-      "url": "https://commons.wikimedia.org/wiki/File:Kevin_MacLeod_-_Early_Riser.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d7/Kevin_MacLeod_-_Early_Riser.ogg/Kevin_MacLeod_-_Early_Riser.ogg.mp3",
-      "downloadable": true,
-      "author": "Kevin MacLeod",
-      "license": {
-        "id": "CC-BY-3.0",
-        "name": "CC BY 3.0",
-        "url": "https://creativecommons.org/licenses/by/3.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 173.897
     }
   ]
 }
