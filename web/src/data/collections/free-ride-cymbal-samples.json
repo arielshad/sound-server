@@ -6,7 +6,7 @@
       "drums.cymbal.ride"
     ]
   },
-  "updatedAt": "2026-12-22T12:12:22.519Z",
+  "updatedAt": "2026-12-25T11:50:48.928Z",
   "samples": [
     {
       "id": "opengameart:riverside-ride",
@@ -662,98 +662,6 @@
         "wav"
       ],
       "durationSec": 5.027
-    },
-    {
-      "id": "wikimediacommons:Jazz_ride_pattern.ogg",
-      "provider": "wikimediacommons",
-      "title": "Jazz ride pattern",
-      "category": "drums.cymbal.ride",
-      "url": "https://commons.wikimedia.org/wiki/File:Jazz_ride_pattern.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7b/Jazz_ride_pattern.ogg/Jazz_ride_pattern.ogg.mp3",
-      "downloadable": true,
-      "author": "Kakofonous",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 12.769
-    },
-    {
-      "id": "wikimediacommons:Ride_of_the_Valkyries.ogg",
-      "provider": "wikimediacommons",
-      "title": "Ride of the Valkyries",
-      "category": "drums.cymbal.ride",
-      "url": "https://commons.wikimedia.org/wiki/File:Ride_of_the_Valkyries.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/91/Ride_of_the_Valkyries.ogg/Ride_of_the_Valkyries.ogg.mp3",
-      "downloadable": true,
-      "author": "Conducted by Philip Milman ► https://pmmusic.pro/ Funded By Ludwig ► https://www.youtube.com/c/Ludwigahgren Schlatt ► ht",
-      "license": {
-        "id": "CC-BY-3.0",
-        "name": "CC BY 3.0",
-        "url": "https://creativecommons.org/licenses/by/3.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 139.636
-    },
-    {
-      "id": "wikimediacommons:Ride_cymbal.ogg",
-      "provider": "wikimediacommons",
-      "title": "Ride cymbal",
-      "category": "drums.cymbal.ride",
-      "url": "https://commons.wikimedia.org/wiki/File:Ride_cymbal.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/be/Ride_cymbal.ogg/Ride_cymbal.ogg.mp3",
-      "downloadable": true,
-      "author": "Clngre",
-      "license": {
-        "id": "CC-BY-SA-3.0",
-        "name": "CC BY-SA 3.0",
-        "url": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "verdict": "restricted",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 5.967
-    },
-    {
-      "id": "wikimediacommons:Inverted_ride_pattern.ogg",
-      "provider": "wikimediacommons",
-      "title": "Inverted ride pattern",
-      "category": "drums.cymbal.ride",
-      "url": "https://commons.wikimedia.org/wiki/File:Inverted_ride_pattern.ogg",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/63/Inverted_ride_pattern.ogg/Inverted_ride_pattern.ogg.mp3",
-      "downloadable": true,
-      "author": "Kakofonous",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "ogg",
-        "mp3"
-      ],
-      "durationSec": 12.269
     }
   ]
 }
