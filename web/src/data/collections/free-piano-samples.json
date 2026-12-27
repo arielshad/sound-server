@@ -6,7 +6,7 @@
       "keys"
     ]
   },
-  "updatedAt": "2026-12-22T12:11:30.352Z",
+  "updatedAt": "2026-12-27T11:29:04.146Z",
   "samples": [
     {
       "id": "openverse:2c51e4eb-dbe7-468c-ba6c-d1c85a1b71ae",
@@ -216,29 +216,6 @@
       ],
       "bpm": 116,
       "durationSec": 52
-    },
-    {
-      "id": "orangefreesounds:54647",
-      "provider": "orangefreesounds",
-      "title": "Free O Christmas Tree – Relaxing Solo Piano",
-      "category": "keys",
-      "url": "https://orangefreesounds.com/free-o-christmas-tree-relaxing-solo-piano/",
-      "previewUrl": "https://orangefreesounds.com/wp-content/uploads/2025/12/Free-o-christmas-tree-relaxing-solo-piano.mp3",
-      "downloadable": true,
-      "form": "phrase",
-      "author": "Alexander Blu",
-      "license": {
-        "id": "CC-BY-4.0",
-        "name": "CC BY 4.0",
-        "url": "https://creativecommons.org/licenses/by/4.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "mp3"
-      ],
-      "durationSec": 85
     },
     {
       "id": "openverse:3e162ca1-5e4f-4ff8-bbeb-87c73ace1bfa",
@@ -835,6 +812,29 @@
       "formats": [
         "wav"
       ]
+    },
+    {
+      "id": "orangefreesounds:61393",
+      "provider": "orangefreesounds",
+      "title": "Festive Christmas Piano Intro Music",
+      "category": "keys",
+      "url": "https://orangefreesounds.com/festive-christmas-piano-intro-music/",
+      "previewUrl": "https://orangefreesounds.com/wp-content/uploads/2026/12/Festive-christmas-piano-intro-music.mp3",
+      "downloadable": true,
+      "form": "phrase",
+      "author": "Alexander",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "mp3"
+      ],
+      "durationSec": 25
     }
   ]
 }
