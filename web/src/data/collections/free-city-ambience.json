@@ -6,7 +6,7 @@
       "ambience"
     ]
   },
-  "updatedAt": "2026-12-19T10:20:18.488Z",
+  "updatedAt": "2026-12-28T13:43:00.253Z",
   "samples": [
     {
       "id": "soundbible:1266-City-Ambiance",
@@ -237,28 +237,6 @@
         "mp3"
       ],
       "durationSec": 88
-    },
-    {
-      "id": "orangefreesounds:55407",
-      "provider": "orangefreesounds",
-      "title": "Deep Thunder Strike & City Rain Ambience",
-      "category": "ambience",
-      "url": "https://orangefreesounds.com/deep-thunder-strike-city-rain-ambience/",
-      "previewUrl": "https://orangefreesounds.com/wp-content/uploads/2026/02/Deep-thunder-strike-city-rain-ambience.mp3",
-      "downloadable": true,
-      "author": "Alexander",
-      "license": {
-        "id": "CC-BY-NC-4.0",
-        "name": "CC BY-NC 4.0",
-        "url": "https://creativecommons.org/licenses/by-nc/4.0/",
-        "verdict": "no",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "mp3"
-      ],
-      "durationSec": 15
     },
     {
       "id": "orangefreesounds:56100",
@@ -793,6 +771,28 @@
         "mp3"
       ],
       "durationSec": 44
+    },
+    {
+      "id": "orangefreesounds:61232",
+      "provider": "orangefreesounds",
+      "title": "Church Bells Ringing In A European City Square Sound Effect",
+      "category": "ambience",
+      "url": "https://orangefreesounds.com/church-bells-ringing-in-a-european-city-square-sound-effect/",
+      "previewUrl": "https://orangefreesounds.com/wp-content/uploads/2026/12/Church-bells-ringing-in-a-european-city-square-sound-effect.mp3",
+      "downloadable": true,
+      "author": "Alexander",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "mp3"
+      ],
+      "durationSec": 78
     }
   ]
 }
