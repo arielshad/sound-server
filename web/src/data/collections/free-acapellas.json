@@ -6,7 +6,7 @@
       "vocals.acapella"
     ]
   },
-  "updatedAt": "2026-12-29T13:06:35.920Z",
+  "updatedAt": "2026-12-30T12:19:23.803Z",
   "samples": [
     {
       "id": "openverse:813e4610-7b81-4371-b8bb-87b5bdd7aa65",
@@ -407,29 +407,6 @@
       "formats": [
         "wav"
       ]
-    },
-    {
-      "id": "openverse:796acb15-8b52-4643-8abc-05414cdb0332",
-      "provider": "openverse",
-      "title": "Acapella Himne F.C. Barcelona",
-      "category": "vocals.acapella",
-      "url": "https://commons.wikimedia.org/w/index.php?curid=178076147",
-      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/7/74/Acapella_Himne_F.C._Barcelona.ogg",
-      "downloadable": true,
-      "form": "phrase",
-      "author": "Tailsandshadow",
-      "license": {
-        "id": "CC0-1.0",
-        "name": "CC0 1.0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "ogg"
-      ],
-      "durationSec": 83.646
     },
     {
       "id": "wikimediacommons:Acapella_Himne_F.C._Barcelona.ogg",
